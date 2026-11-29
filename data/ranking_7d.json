@@ -45,8 +45,8 @@
     "diff_pct": 28.95
   },
   {
-    "ean": "2020000000006",
-    "nombre": "arandanos en bandeja",
+    "ean": "2030920000000",
+    "nombre": "puerro x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 3990.0,
     "precio_hoy": 4990.0,
@@ -54,8 +54,8 @@
     "diff_pct": 25.06
   },
   {
-    "ean": "2030920000000",
-    "nombre": "puerro x kg.",
+    "ean": "2020000000006",
+    "nombre": "arandanos en bandeja",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 3990.0,
     "precio_hoy": 4990.0,
@@ -135,8 +135,8 @@
     "diff_pct": 12.5
   },
   {
-    "ean": "883314621648",
-    "nombre": "frasco blue co tapa x 1 litro",
+    "ean": "883314621686",
+    "nombre": "frasco  pink con tapa x 1 litro",
     "categoria": "Limpieza",
     "precio_antes": 5456.0,
     "precio_hoy": 6138.0,
@@ -144,8 +144,8 @@
     "diff_pct": 12.5
   },
   {
-    "ean": "883314621686",
-    "nombre": "frasco  pink con tapa x 1 litro",
+    "ean": "883314621648",
+    "nombre": "frasco blue co tapa x 1 litro",
     "categoria": "Limpieza",
     "precio_antes": 5456.0,
     "precio_hoy": 6138.0,

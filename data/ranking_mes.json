@@ -1,14 +1,5 @@
 [
   {
-    "ean": "2020000000006",
-    "nombre": "arandanos en bandeja",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2190.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2800.0,
-    "diff_pct": 127.85
-  },
-  {
     "ean": "2019960000003",
     "nombre": "albahaca x paquete",
     "categoria": "Frutas Y Verduras",
@@ -18,13 +9,13 @@
     "diff_pct": 100.67
   },
   {
-    "ean": "2019970000000",
-    "nombre": "alcauciles x unidad",
+    "ean": "2020000000006",
+    "nombre": "arandanos en bandeja",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 790.0,
-    "precio_hoy": 1490.0,
-    "diff_abs": 700.0,
-    "diff_pct": 88.61
+    "precio_antes": 2490.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2500.0,
+    "diff_pct": 100.4
   },
   {
     "ean": "2022010000007",
@@ -54,6 +45,15 @@
     "diff_pct": 60.01
   },
   {
+    "ean": "7790189743999",
+    "nombre": "vino el ultimo tramo x 750 ml cabernet sauvignon",
+    "categoria": "Bebidas",
+    "precio_antes": 9287.0,
+    "precio_hoy": 14859.0,
+    "diff_abs": 5572.0,
+    "diff_pct": 60.0
+  },
+  {
     "ean": "7790189744040",
     "nombre": "vino el ultimo tramo x 750 ml naranjo torrontes",
     "categoria": "Bebidas",
@@ -65,15 +65,6 @@
   {
     "ean": "7790189743982",
     "nombre": "vino el ultimo tramo x 750 ml malbec",
-    "categoria": "Bebidas",
-    "precio_antes": 9287.0,
-    "precio_hoy": 14859.0,
-    "diff_abs": 5572.0,
-    "diff_pct": 60.0
-  },
-  {
-    "ean": "7790189743999",
-    "nombre": "vino el ultimo tramo x 750 ml cabernet sauvignon",
     "categoria": "Bebidas",
     "precio_antes": 9287.0,
     "precio_hoy": 14859.0,
@@ -178,5 +169,14 @@
     "precio_hoy": 6113.0,
     "diff_abs": 1236.0,
     "diff_pct": 25.34
+  },
+  {
+    "ean": "7790380025085",
+    "nombre": "chocolate georgalos full mani x 90 gm",
+    "categoria": "Almacen",
+    "precio_antes": 3063.0,
+    "precio_hoy": 3839.0,
+    "diff_abs": 776.0,
+    "diff_pct": 25.33
   }
 ]
