@@ -1,24 +1,24 @@
 {
-  "fecha": "20261129",
-  "total_productos": 7120,
-  "variacion_dia": 0.0,
-  "variacion_7d": -0.17,
-  "variacion_mes": 0.63,
+  "fecha": "20261201",
+  "total_productos": 7118,
+  "variacion_dia": 0.05,
+  "variacion_7d": -0.12,
+  "variacion_mes": 0.64,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
-      "productos_bajaron": 0,
-      "total_productos": 1614
+      "variacion_pct_promedio": 0.34,
+      "productos_subieron": 145,
+      "productos_bajaron": 6,
+      "total_productos": 1607
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
-      "productos_bajaron": 0,
-      "total_productos": 1236
+      "variacion_pct_promedio": -0.18,
+      "productos_subieron": 22,
+      "productos_bajaron": 101,
+      "total_productos": 1231
     },
     {
       "categoria": "Congelados",
@@ -32,116 +32,116 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 898
+      "total_productos": 897
     },
     {
       "categoria": "Cuidado Personal",
-      "variacion_pct_promedio": 0.0,
+      "variacion_pct_promedio": -0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 0,
-      "total_productos": 994
+      "productos_bajaron": 5,
+      "total_productos": 991
     },
     {
       "categoria": "Almacen",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
+      "variacion_pct_promedio": 0.01,
+      "productos_subieron": 2,
       "productos_bajaron": 0,
-      "total_productos": 2122
+      "total_productos": 2116
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "7790310985830",
-      "nombre": "3ds queso x 85 gr.",
-      "categoria": "Almacen",
-      "precio_antes": 3981.0,
-      "precio_hoy": 3981.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2022090000003",
+      "nombre": "sandia x kilo",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 1490.0,
+      "precio_hoy": 990.0,
+      "diff_abs": -500.0,
+      "diff_pct": -33.56
     },
     {
-      "ean": "7790310985137",
-      "nombre": "3ds queso x143gr.",
-      "categoria": "Almacen",
-      "precio_antes": 5545.0,
-      "precio_hoy": 5545.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2025600000005",
+      "nombre": "puchero de aguja ternera x kg.",
+      "categoria": "Carniceria",
+      "precio_antes": 5000.0,
+      "precio_hoy": 3900.0,
+      "diff_abs": -1100.0,
+      "diff_pct": -22.0
     },
     {
-      "ean": "7790310985113",
-      "nombre": "3ds sabor queso x 43 gm",
-      "categoria": "Almacen",
-      "precio_antes": 2370.0,
-      "precio_hoy": 2370.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2025590000009",
+      "nombre": "puchero caracu ternera x kg.",
+      "categoria": "Carniceria",
+      "precio_antes": 5000.0,
+      "precio_hoy": 3900.0,
+      "diff_abs": -1100.0,
+      "diff_pct": -22.0
     },
     {
-      "ean": "7791728246629",
-      "nombre": "ac. de oliva zuccardi x 500 ml coratina",
-      "categoria": "Almacen",
-      "precio_antes": 24484.0,
-      "precio_hoy": 24484.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2019000000000",
+      "nombre": "salamin tandilero lario x kg.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 37151.0,
+      "precio_hoy": 29256.0,
+      "diff_abs": -7895.0,
+      "diff_pct": -21.25
     },
     {
-      "ean": "763571722428",
-      "nombre": "ac.de coco entrenuts x200virg.",
-      "categoria": "Almacen",
-      "precio_antes": 9564.0,
-      "precio_hoy": 9564.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2018990000007",
+      "nombre": "salamin lario x kg.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 37151.0,
+      "precio_hoy": 29256.0,
+      "diff_abs": -7895.0,
+      "diff_pct": -21.25
     },
     {
-      "ean": "7798080520657",
-      "nombre": "ac.ol.l.toscana x250ml.ajo",
-      "categoria": "Almacen",
-      "precio_antes": 10398.0,
-      "precio_hoy": 10398.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2021320000004",
+      "nombre": "melon rocio de miel x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 4990.0,
+      "precio_hoy": 3990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -20.04
     },
     {
-      "ean": "7798080520534",
-      "nombre": "ac.ol.l.toscana x250ml.albahac",
-      "categoria": "Almacen",
-      "precio_antes": 10398.0,
-      "precio_hoy": 10398.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "7790625005285",
+      "nombre": "salame lario fuet ev.x150gr.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 6924.0,
+      "precio_hoy": 5560.0,
+      "diff_abs": -1364.0,
+      "diff_pct": -19.7
     },
     {
-      "ean": "7791728246612",
-      "nombre": "ac.ol.zuccardi x250ml.coratina",
-      "categoria": "Almacen",
-      "precio_antes": 14282.0,
-      "precio_hoy": 14282.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2018930000005",
+      "nombre": "salame lario tip ochacra en grasa",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 43854.0,
+      "precio_hoy": 35213.0,
+      "diff_abs": -8641.0,
+      "diff_pct": -19.7
     },
     {
-      "ean": "7791728246575",
-      "nombre": "ac.ol.zuccardi x250ml.picual",
-      "categoria": "Almacen",
-      "precio_antes": 14282.0,
-      "precio_hoy": 14282.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2018710000003",
+      "nombre": "lomo a las finas hierbas lario x kg.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 40155.0,
+      "precio_hoy": 32434.0,
+      "diff_abs": -7721.0,
+      "diff_pct": -19.23
     },
     {
-      "ean": "7791728241181",
-      "nombre": "ac.ol.zuelo x500ml.bot.intenso",
-      "categoria": "Almacen",
-      "precio_antes": 19077.0,
-      "precio_hoy": 19077.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2029300000006",
+      "nombre": "salame lario 12 metro picado grueso x kilo",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 40822.0,
+      "precio_hoy": 34319.0,
+      "diff_abs": -6503.0,
+      "diff_pct": -15.93
     }
   ],
-  "productos_subieron_dia": 0,
-  "productos_bajaron_dia": 0,
-  "productos_sin_cambio_dia": 7120
+  "productos_subieron_dia": 169,
+  "productos_bajaron_dia": 112,
+  "productos_sin_cambio_dia": 6817
 }

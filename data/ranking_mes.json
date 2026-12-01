@@ -36,40 +36,13 @@
     "diff_pct": 66.89
   },
   {
-    "ean": "7791250003424",
-    "nombre": "espumante navarro correa x 750 ml spritz",
-    "categoria": "Bebidas",
-    "precio_antes": 9627.0,
-    "precio_hoy": 15404.0,
-    "diff_abs": 5777.0,
-    "diff_pct": 60.01
-  },
-  {
-    "ean": "7790189743999",
-    "nombre": "vino el ultimo tramo x 750 ml cabernet sauvignon",
-    "categoria": "Bebidas",
-    "precio_antes": 9287.0,
-    "precio_hoy": 14859.0,
-    "diff_abs": 5572.0,
-    "diff_pct": 60.0
-  },
-  {
-    "ean": "7790189744040",
-    "nombre": "vino el ultimo tramo x 750 ml naranjo torrontes",
-    "categoria": "Bebidas",
-    "precio_antes": 9287.0,
-    "precio_hoy": 14859.0,
-    "diff_abs": 5572.0,
-    "diff_pct": 60.0
-  },
-  {
-    "ean": "7790189743982",
-    "nombre": "vino el ultimo tramo x 750 ml malbec",
-    "categoria": "Bebidas",
-    "precio_antes": 9287.0,
-    "precio_hoy": 14859.0,
-    "diff_abs": 5572.0,
-    "diff_pct": 60.0
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2490.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1500.0,
+    "diff_pct": 60.24
   },
   {
     "ean": "2021950000009",
@@ -108,6 +81,24 @@
     "diff_pct": 47.03
   },
   {
+    "ean": "7790580151843",
+    "nombre": "caramelos arcor x 200 gm mas calabaza plastica",
+    "categoria": "Almacen",
+    "precio_antes": 13275.0,
+    "precio_hoy": 17697.0,
+    "diff_abs": 4422.0,
+    "diff_pct": 33.31
+  },
+  {
+    "ean": "7790580118952",
+    "nombre": "caramelos mogul extreme x 80 gm palotes pinta lengua",
+    "categoria": "Almacen",
+    "precio_antes": 1177.0,
+    "precio_hoy": 1567.0,
+    "diff_abs": 390.0,
+    "diff_pct": 33.14
+  },
+  {
     "ean": "8501110080248",
     "nombre": "ron havana club x750ml.3anos",
     "categoria": "Bebidas",
@@ -130,18 +121,18 @@
     "nombre": "manteca la paulina x 100 gr.",
     "categoria": "Lacteos Y Frescos",
     "precio_antes": 1655.0,
-    "precio_hoy": 2118.0,
-    "diff_abs": 463.0,
-    "diff_pct": 27.98
+    "precio_hoy": 2108.0,
+    "diff_abs": 453.0,
+    "diff_pct": 27.37
   },
   {
     "ean": "7790398100088",
     "nombre": "manteca la paulina x 200 gr.",
     "categoria": "Lacteos Y Frescos",
     "precio_antes": 3180.0,
-    "precio_hoy": 4042.0,
-    "diff_abs": 862.0,
-    "diff_pct": 27.11
+    "precio_hoy": 4023.0,
+    "diff_abs": 843.0,
+    "diff_pct": 26.51
   },
   {
     "ean": "7790380025078",
@@ -178,5 +169,14 @@
     "precio_hoy": 3839.0,
     "diff_abs": 776.0,
     "diff_pct": 25.33
+  },
+  {
+    "ean": "2022030000001",
+    "nombre": "repollitos de brusellas en bandeja",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
   }
 ]
