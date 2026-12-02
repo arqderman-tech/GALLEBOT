@@ -1,7 +1,7 @@
 [
   {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
+    "ean": "2020960000009",
+    "nombre": "lechuga repollada x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
@@ -9,8 +9,17 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "2020920000001",
-    "nombre": "lechuga mantecosa x kg.",
+    "ean": "2025550000001",
+    "nombre": "carne picada comun ternera x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 7900.0,
+    "precio_hoy": 9900.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 25.32
+  },
+  {
+    "ean": "2020410000009",
+    "nombre": "choclo elegido x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 3990.0,
     "precio_hoy": 4990.0,
@@ -18,165 +27,156 @@
     "diff_pct": 25.06
   },
   {
-    "ean": "2025530000007",
-    "nombre": "picada ternera x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 12900.0,
-    "precio_hoy": 15900.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 23.26
-  },
-  {
-    "ean": "7798051300189",
-    "nombre": "vino omnium cabernet sauvignon x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 5421.0,
-    "precio_hoy": 6531.0,
-    "diff_abs": 1110.0,
-    "diff_pct": 20.48
-  },
-  {
-    "ean": "7790950610581",
-    "nombre": "aperitivo pronto bitt x 473 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 2415.0,
-    "precio_hoy": 2897.0,
-    "diff_abs": 482.0,
-    "diff_pct": 19.96
-  },
-  {
-    "ean": "2021120000006",
-    "nombre": "mandarina murcot x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1890.0,
-    "precio_hoy": 2190.0,
-    "diff_abs": 300.0,
-    "diff_pct": 15.87
-  },
-  {
-    "ean": "7790950136609",
-    "nombre": "amargo tres torres pomelo rosado x 1,5 lt.",
-    "categoria": "Bebidas",
-    "precio_antes": 1526.0,
-    "precio_hoy": 1722.0,
-    "diff_abs": 196.0,
-    "diff_pct": 12.84
-  },
-  {
-    "ean": "7790950003437",
-    "nombre": "amargo tres torres x 1,5 lt. blanco",
-    "categoria": "Bebidas",
-    "precio_antes": 1526.0,
-    "precio_hoy": 1722.0,
-    "diff_abs": 196.0,
-    "diff_pct": 12.84
-  },
-  {
-    "ean": "7790150619995",
-    "nombre": "lomo de atun alicante x 170 gr en aceite",
+    "ean": "7794513000291",
+    "nombre": "semillas de lino nueva estrella x 100 gr.",
     "categoria": "Almacen",
-    "precio_antes": 5713.0,
-    "precio_hoy": 6348.0,
-    "diff_abs": 635.0,
-    "diff_pct": 11.12
+    "precio_antes": 787.0,
+    "precio_hoy": 964.0,
+    "diff_abs": 177.0,
+    "diff_pct": 22.49
   },
   {
-    "ean": "7790150619988",
-    "nombre": "lomo de atun alicante x 170 gr al natural",
+    "ean": "7798264430154",
+    "nombre": "bizcochitos alem x 170 gr lino y chia",
+    "categoria": "Perfumeria",
+    "precio_antes": 2246.0,
+    "precio_hoy": 2549.0,
+    "diff_abs": 303.0,
+    "diff_pct": 13.49
+  },
+  {
+    "ean": "7798264430130",
+    "nombre": "bizcochitos alem x 170 gr clasico",
+    "categoria": "Perfumeria",
+    "precio_antes": 2246.0,
+    "precio_hoy": 2549.0,
+    "diff_abs": 303.0,
+    "diff_pct": 13.49
+  },
+  {
+    "ean": "7798264430147",
+    "nombre": "bizcochitos alem x 170 gr queso",
+    "categoria": "Perfumeria",
+    "precio_antes": 2246.0,
+    "precio_hoy": 2549.0,
+    "diff_abs": 303.0,
+    "diff_pct": 13.49
+  },
+  {
+    "ean": "2011770000006",
+    "nombre": "almendras sin cascara x kg.",
     "categoria": "Almacen",
-    "precio_antes": 5713.0,
-    "precio_hoy": 6348.0,
-    "diff_abs": 635.0,
-    "diff_pct": 11.12
+    "precio_antes": 40254.0,
+    "precio_hoy": 45084.0,
+    "diff_abs": 4830.0,
+    "diff_pct": 12.0
   },
   {
-    "ean": "7790950134117",
-    "nombre": "aperitivo pineral x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 12961.0,
-    "precio_hoy": 14292.0,
-    "diff_abs": 1331.0,
-    "diff_pct": 10.27
+    "ean": "2032000000009",
+    "nombre": "mix line premium x kilo la nueva estrella",
+    "categoria": "Almacen",
+    "precio_antes": 36589.0,
+    "precio_hoy": 40979.0,
+    "diff_abs": 4390.0,
+    "diff_pct": 12.0
   },
   {
-    "ean": "7790950000191",
-    "nombre": "americano gancia x 450 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 5698.0,
-    "precio_hoy": 6276.0,
-    "diff_abs": 578.0,
-    "diff_pct": 10.14
+    "ean": "7794513000321",
+    "nombre": "almendras sin cascara la nueva estrella x 80 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 4286.0,
+    "precio_hoy": 4800.0,
+    "diff_abs": 514.0,
+    "diff_pct": 11.99
   },
   {
-    "ean": "2024860000008",
-    "nombre": "asado mar del plata ternera x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 22000.0,
-    "precio_hoy": 24000.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 9.09
+    "ean": "7794513000338",
+    "nombre": "semillas de girasol peladas la nueva estrella x 10",
+    "categoria": "Almacen",
+    "precio_antes": 993.0,
+    "precio_hoy": 1093.0,
+    "diff_abs": 100.0,
+    "diff_pct": 10.07
   },
   {
-    "ean": "7790950142921",
-    "nombre": "americano gancia lima limon x 473 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 3000.0,
-    "precio_hoy": 3227.0,
-    "diff_abs": 227.0,
-    "diff_pct": 7.57
+    "ean": "7798046440067",
+    "nombre": "pebete estadio  x 160 gm salame y queso",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 4775.0,
+    "precio_hoy": 5253.0,
+    "diff_abs": 478.0,
+    "diff_pct": 10.01
   },
   {
-    "ean": "2038320000002",
-    "nombre": "parrillada la gallega x kg envasada",
-    "categoria": "Carniceria",
-    "precio_antes": 27900.0,
-    "precio_hoy": 30000.0,
-    "diff_abs": 2100.0,
-    "diff_pct": 7.53
+    "ean": "7798046440104",
+    "nombre": "sandwiches estadio  x 160 gm jamon crudo y queso en pan blan",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 5373.0,
+    "precio_hoy": 5911.0,
+    "diff_abs": 538.0,
+    "diff_pct": 10.01
   },
   {
-    "ean": "7790950144055",
-    "nombre": "aperitivo dr. lemon mojito x 473 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 2542.0,
-    "precio_hoy": 2724.0,
-    "diff_abs": 182.0,
-    "diff_pct": 7.16
+    "ean": "7798046440036",
+    "nombre": "sandwich estadio triples x 160 gm jamon y queso pan blanco",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 4578.0,
+    "precio_hoy": 5036.0,
+    "diff_abs": 458.0,
+    "diff_pct": 10.0
   },
   {
-    "ean": "7790950807271",
-    "nombre": "bebida doctor lemon lata x 473 ml green apple",
-    "categoria": "Bebidas",
-    "precio_antes": 2542.0,
-    "precio_hoy": 2724.0,
-    "diff_abs": 182.0,
-    "diff_pct": 7.16
+    "ean": "7798046440074",
+    "nombre": "tostado estadio x 250 gm",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 8259.0,
+    "precio_hoy": 9085.0,
+    "diff_abs": 826.0,
+    "diff_pct": 10.0
   },
   {
-    "ean": "7790950202823",
-    "nombre": "dr.lemon x473ml.vodka",
-    "categoria": "Bebidas",
-    "precio_antes": 2542.0,
-    "precio_hoy": 2724.0,
-    "diff_abs": 182.0,
-    "diff_pct": 7.16
+    "ean": "7798046440135",
+    "nombre": "sandwiches estadio triple x 360 gm jamon y queso",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 10352.0,
+    "precio_hoy": 11387.0,
+    "diff_abs": 1035.0,
+    "diff_pct": 10.0
   },
   {
-    "ean": "7790950202816",
-    "nombre": "dr. lemon x 473 ml. limon",
-    "categoria": "Bebidas",
-    "precio_antes": 2542.0,
-    "precio_hoy": 2724.0,
-    "diff_abs": 182.0,
-    "diff_pct": 7.16
+    "ean": "2032010000006",
+    "nombre": "semillas de zapallo premium x kilo la nueva estrella",
+    "categoria": "Almacen",
+    "precio_antes": 25549.0,
+    "precio_hoy": 28104.0,
+    "diff_abs": 2555.0,
+    "diff_pct": 10.0
   },
   {
-    "ean": "7790950148848",
-    "nombre": "bebida doctor lemon lata x 473 ml red berries",
-    "categoria": "Bebidas",
-    "precio_antes": 2542.0,
-    "precio_hoy": 2724.0,
-    "diff_abs": 182.0,
-    "diff_pct": 7.16
+    "ean": "7798046440043",
+    "nombre": "sandwiches estadio x 160 gm jhm y aceituna",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 5492.0,
+    "precio_hoy": 6041.0,
+    "diff_abs": 549.0,
+    "diff_pct": 10.0
+  },
+  {
+    "ean": "7798046440746",
+    "nombre": "sandwiches estadio x 160 gm ruculapollo y queso",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 5492.0,
+    "precio_hoy": 6041.0,
+    "diff_abs": 549.0,
+    "diff_pct": 10.0
+  },
+  {
+    "ean": "7798046441408",
+    "nombre": "carlito estadio x 250 gm",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 8259.0,
+    "precio_hoy": 9085.0,
+    "diff_abs": 826.0,
+    "diff_pct": 10.0
   }
 ]
