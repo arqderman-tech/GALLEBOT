@@ -4,27 +4,27 @@
     "nombre": "lechuga de hoja x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
+  },
+  {
+    "ean": "2020920000001",
+    "nombre": "lechuga mantecosa x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 5990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 50.13
+  },
+  {
+    "ean": "2020960000009",
+    "nombre": "lechuga repollada x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
     "diff_abs": 1000.0,
     "diff_pct": 33.44
-  },
-  {
-    "ean": "8501110080248",
-    "nombre": "ron havana club x750ml.3anos",
-    "categoria": "Bebidas",
-    "precio_antes": 18132.0,
-    "precio_hoy": 23626.0,
-    "diff_abs": 5494.0,
-    "diff_pct": 30.3
-  },
-  {
-    "ean": "2025550000001",
-    "nombre": "carne picada comun ternera x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 7900.0,
-    "precio_hoy": 9900.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 25.32
   },
   {
     "ean": "2019880000008",
@@ -36,22 +36,13 @@
     "diff_pct": 25.32
   },
   {
-    "ean": "2020920000001",
-    "nombre": "lechuga mantecosa x kg.",
+    "ean": "2020410000009",
+    "nombre": "choclo elegido x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 3990.0,
     "precio_hoy": 4990.0,
     "diff_abs": 1000.0,
     "diff_pct": 25.06
-  },
-  {
-    "ean": "2025530000007",
-    "nombre": "picada ternera x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 12900.0,
-    "precio_hoy": 15900.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 23.26
   },
   {
     "ean": "7794513000291",
@@ -63,15 +54,6 @@
     "diff_pct": 22.49
   },
   {
-    "ean": "2020960000009",
-    "nombre": "lechuga repollada x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3290.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 700.0,
-    "diff_pct": 21.28
-  },
-  {
     "ean": "7798051300189",
     "nombre": "vino omnium cabernet sauvignon x 750 ml.",
     "categoria": "Bebidas",
@@ -79,24 +61,6 @@
     "precio_hoy": 6531.0,
     "diff_abs": 1110.0,
     "diff_pct": 20.48
-  },
-  {
-    "ean": "2022010000007",
-    "nombre": "remolacha x paquete",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1790.0,
-    "diff_abs": 300.0,
-    "diff_pct": 20.13
-  },
-  {
-    "ean": "2021820000009",
-    "nombre": "pimiento rojo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 20.04
   },
   {
     "ean": "7790950610581",
@@ -108,51 +72,6 @@
     "diff_pct": 19.96
   },
   {
-    "ean": "7312040551668",
-    "nombre": "vodka absolut x 700 ml lime",
-    "categoria": "Bebidas",
-    "precio_antes": 29631.0,
-    "precio_hoy": 35421.0,
-    "diff_abs": 5790.0,
-    "diff_pct": 19.54
-  },
-  {
-    "ean": "7791560132838",
-    "nombre": "espumante mumm cuvee reserve sweet x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 12162.0,
-    "precio_hoy": 14267.0,
-    "diff_abs": 2105.0,
-    "diff_pct": 17.31
-  },
-  {
-    "ean": "7792410008228",
-    "nombre": "licor cusenier x 700 ml. blue curacao",
-    "categoria": "Bebidas",
-    "precio_antes": 8093.0,
-    "precio_hoy": 9493.0,
-    "diff_abs": 1400.0,
-    "diff_pct": 17.3
-  },
-  {
-    "ean": "7792410008655",
-    "nombre": "licor cusenier x700ml.frutilla",
-    "categoria": "Bebidas",
-    "precio_antes": 8093.0,
-    "precio_hoy": 9493.0,
-    "diff_abs": 1400.0,
-    "diff_pct": 17.3
-  },
-  {
-    "ean": "2029100000008",
-    "nombre": "batata zanahoria x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 5790.0,
-    "diff_abs": 800.0,
-    "diff_pct": 16.03
-  },
-  {
     "ean": "2021120000006",
     "nombre": "mandarina murcot x kg.",
     "categoria": "Frutas Y Verduras",
@@ -160,6 +79,24 @@
     "precio_hoy": 2190.0,
     "diff_abs": 300.0,
     "diff_pct": 15.87
+  },
+  {
+    "ean": "7798264430154",
+    "nombre": "bizcochitos alem x 170 gr lino y chia",
+    "categoria": "Perfumeria",
+    "precio_antes": 2246.0,
+    "precio_hoy": 2549.0,
+    "diff_abs": 303.0,
+    "diff_pct": 13.49
+  },
+  {
+    "ean": "7798264430147",
+    "nombre": "bizcochitos alem x 170 gr queso",
+    "categoria": "Perfumeria",
+    "precio_antes": 2246.0,
+    "precio_hoy": 2549.0,
+    "diff_abs": 303.0,
+    "diff_pct": 13.49
   },
   {
     "ean": "7798264430130",
@@ -171,12 +108,75 @@
     "diff_pct": 13.49
   },
   {
-    "ean": "7798264430154",
-    "nombre": "bizcochitos alem x 170 gr lino y chia",
-    "categoria": "Perfumeria",
-    "precio_antes": 2246.0,
-    "precio_hoy": 2549.0,
-    "diff_abs": 303.0,
-    "diff_pct": 13.49
+    "ean": "7790950136609",
+    "nombre": "amargo tres torres pomelo rosado x 1,5 lt.",
+    "categoria": "Bebidas",
+    "precio_antes": 1526.0,
+    "precio_hoy": 1722.0,
+    "diff_abs": 196.0,
+    "diff_pct": 12.84
+  },
+  {
+    "ean": "7790950003437",
+    "nombre": "amargo tres torres x 1,5 lt. blanco",
+    "categoria": "Bebidas",
+    "precio_antes": 1526.0,
+    "precio_hoy": 1722.0,
+    "diff_abs": 196.0,
+    "diff_pct": 12.84
+  },
+  {
+    "ean": "883314621662",
+    "nombre": "frasco pink con tapa x 0.75 litros",
+    "categoria": "Limpieza",
+    "precio_antes": 4614.0,
+    "precio_hoy": 5191.0,
+    "diff_abs": 577.0,
+    "diff_pct": 12.51
+  },
+  {
+    "ean": "883314621686",
+    "nombre": "frasco  pink con tapa x 1 litro",
+    "categoria": "Limpieza",
+    "precio_antes": 5456.0,
+    "precio_hoy": 6138.0,
+    "diff_abs": 682.0,
+    "diff_pct": 12.5
+  },
+  {
+    "ean": "883314621648",
+    "nombre": "frasco blue co tapa x 1 litro",
+    "categoria": "Limpieza",
+    "precio_antes": 5456.0,
+    "precio_hoy": 6138.0,
+    "diff_abs": 682.0,
+    "diff_pct": 12.5
+  },
+  {
+    "ean": "883314621655",
+    "nombre": "frasco purple x 1 litro",
+    "categoria": "Limpieza",
+    "precio_antes": 5456.0,
+    "precio_hoy": 6138.0,
+    "diff_abs": 682.0,
+    "diff_pct": 12.5
+  },
+  {
+    "ean": "2011770000006",
+    "nombre": "almendras sin cascara x kg.",
+    "categoria": "Almacen",
+    "precio_antes": 40254.0,
+    "precio_hoy": 45084.0,
+    "diff_abs": 4830.0,
+    "diff_pct": 12.0
+  },
+  {
+    "ean": "7790703205293",
+    "nombre": "vino blanco new age x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 5134.0,
+    "precio_hoy": 5750.0,
+    "diff_abs": 616.0,
+    "diff_pct": 12.0
   }
 ]

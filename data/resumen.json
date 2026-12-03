@@ -1,147 +1,147 @@
 {
-  "fecha": "20261202",
-  "total_productos": 7119,
-  "variacion_dia": 0.17,
-  "variacion_7d": 0.08,
-  "variacion_mes": 0.81,
+  "fecha": "20261203",
+  "total_productos": 7122,
+  "variacion_dia": 0.01,
+  "variacion_7d": -0.03,
+  "variacion_mes": 0.68,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": 0.25,
-      "productos_subieron": 125,
-      "productos_bajaron": 1,
-      "total_productos": 1608
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 1601
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": 0.39,
-      "productos_subieron": 98,
-      "productos_bajaron": 9,
-      "total_productos": 1234
+      "variacion_pct_promedio": 0.04,
+      "productos_subieron": 5,
+      "productos_bajaron": 6,
+      "total_productos": 1232
     },
     {
       "categoria": "Congelados",
-      "variacion_pct_promedio": 0.32,
-      "productos_subieron": 14,
-      "productos_bajaron": 1,
-      "total_productos": 255
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 254
     },
     {
       "categoria": "Limpieza",
       "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
-      "productos_bajaron": 0,
-      "total_productos": 900
+      "productos_subieron": 2,
+      "productos_bajaron": 1,
+      "total_productos": 901
     },
     {
       "categoria": "Cuidado Personal",
-      "variacion_pct_promedio": 0.09,
-      "productos_subieron": 11,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 988
+      "total_productos": 990
     },
     {
       "categoria": "Almacen",
-      "variacion_pct_promedio": 0.07,
-      "productos_subieron": 14,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 2109
+      "total_productos": 2101
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "2018610000004",
-      "nombre": "fiambre de cerdo lario x kg.",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 15639.0,
-      "precio_hoy": 13642.0,
-      "diff_abs": -1997.0,
-      "diff_pct": -12.77
+      "ean": "2025550000001",
+      "nombre": "carne picada comun ternera x kg.",
+      "categoria": "Carniceria",
+      "precio_antes": 9900.0,
+      "precio_hoy": 6900.0,
+      "diff_abs": -3000.0,
+      "diff_pct": -30.3
     },
     {
-      "ean": "2021680000003",
-      "nombre": "zapallo brasilero x kg.",
+      "ean": "2021660000009",
+      "nombre": "zapallito redondo x kg.",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 3990.0,
-      "precio_hoy": 3490.0,
-      "diff_abs": -500.0,
-      "diff_pct": -12.53
+      "precio_antes": 990.0,
+      "precio_hoy": 790.0,
+      "diff_abs": -200.0,
+      "diff_pct": -20.2
     },
     {
-      "ean": "2020290000007",
-      "nombre": "cebolla blanca x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 4990.0,
-      "precio_hoy": 4490.0,
-      "diff_abs": -500.0,
-      "diff_pct": -10.02
+      "ean": "2025530000007",
+      "nombre": "picada ternera x kg.",
+      "categoria": "Carniceria",
+      "precio_antes": 15900.0,
+      "precio_hoy": 12900.0,
+      "diff_abs": -3000.0,
+      "diff_pct": -18.87
     },
     {
       "ean": "2020330000004",
       "nombre": "cereza x kg",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 19990.0,
-      "precio_hoy": 17990.0,
+      "precio_antes": 17990.0,
+      "precio_hoy": 15990.0,
       "diff_abs": -2000.0,
-      "diff_pct": -10.01
+      "diff_pct": -11.12
     },
     {
-      "ean": "2020260000006",
-      "nombre": "camote colorado x kg.",
+      "ean": "2021500000008",
+      "nombre": "papa negra suelta x kilo",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 4390.0,
-      "precio_hoy": 3990.0,
-      "diff_abs": -400.0,
-      "diff_pct": -9.11
+      "precio_antes": 2790.0,
+      "precio_hoy": 2490.0,
+      "diff_abs": -300.0,
+      "diff_pct": -10.75
     },
     {
-      "ean": "2018630000008",
-      "nombre": "jamon cocido lario premium x kilo x kg.",
+      "ean": "2021470000008",
+      "nombre": "papa elegida red x kilo",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 2990.0,
+      "precio_hoy": 2690.0,
+      "diff_abs": -300.0,
+      "diff_pct": -10.03
+    },
+    {
+      "ean": "7798093290189",
+      "nombre": "tender",
+      "categoria": "Limpieza",
+      "precio_antes": 45900.0,
+      "precio_hoy": 44431.0,
+      "diff_abs": -1469.0,
+      "diff_pct": -3.2
+    },
+    {
+      "ean": "7798060853119",
+      "nombre": "queso untable tonadita dip cheddar x 180 gr.",
       "categoria": "Lacteos Y Frescos",
-      "precio_antes": 28429.0,
-      "precio_hoy": 26581.0,
-      "diff_abs": -1848.0,
-      "diff_pct": -6.5
+      "precio_antes": 2573.0,
+      "precio_hoy": 2573.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2018560000000",
-      "nombre": "cantimpalo lario x kg.",
+      "ean": "7794990184491",
+      "nombre": "queso untable ricrem clasico x 180 gr",
       "categoria": "Lacteos Y Frescos",
-      "precio_antes": 30699.0,
-      "precio_hoy": 29075.0,
-      "diff_abs": -1624.0,
-      "diff_pct": -5.29
+      "precio_antes": 1821.0,
+      "precio_hoy": 1821.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2029320000000",
-      "nombre": "bondiola lario x kg.",
+      "ean": "7790070621863",
+      "nombre": "rav.la saltena x450gr.4quesos",
       "categoria": "Lacteos Y Frescos",
-      "precio_antes": 41669.0,
-      "precio_hoy": 39907.0,
-      "diff_abs": -1762.0,
-      "diff_pct": -4.23
-    },
-    {
-      "ean": "2018840000003",
-      "nombre": "salame de milan lario x kg.",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 30549.0,
-      "precio_hoy": 29509.0,
-      "diff_abs": -1040.0,
-      "diff_pct": -3.4
-    },
-    {
-      "ean": "7797906055144",
-      "nombre": "papas mc cain golazo x 700 gr",
-      "categoria": "Congelados",
-      "precio_antes": 15147.0,
-      "precio_hoy": 15047.0,
-      "diff_abs": -100.0,
-      "diff_pct": -0.66
+      "precio_antes": 4552.0,
+      "precio_hoy": 4552.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     }
   ],
-  "productos_subieron_dia": 262,
-  "productos_bajaron_dia": 11,
-  "productos_sin_cambio_dia": 6821
+  "productos_subieron_dia": 7,
+  "productos_bajaron_dia": 7,
+  "productos_sin_cambio_dia": 7065
 }

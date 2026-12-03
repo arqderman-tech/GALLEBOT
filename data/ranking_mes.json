@@ -27,6 +27,15 @@
     "diff_pct": 80.81
   },
   {
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
+  },
+  {
     "ean": "2021020000007",
     "nombre": "hinojo x kg.",
     "categoria": "Frutas Y Verduras",
@@ -36,15 +45,6 @@
     "diff_pct": 66.89
   },
   {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2490.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 1500.0,
-    "diff_pct": 60.24
-  },
-  {
     "ean": "2021950000009",
     "nombre": "radicheta x paquete",
     "categoria": "Frutas Y Verduras",
@@ -52,15 +52,6 @@
     "precio_hoy": 1490.0,
     "diff_abs": 500.0,
     "diff_pct": 50.51
-  },
-  {
-    "ean": "7790380018056",
-    "nombre": "chocolate toddy x 50 gm aireado mix",
-    "categoria": "Almacen",
-    "precio_antes": 2581.0,
-    "precio_hoy": 3872.0,
-    "diff_abs": 1291.0,
-    "diff_pct": 50.02
   },
   {
     "ean": "7790079025655",
@@ -81,22 +72,22 @@
     "diff_pct": 47.03
   },
   {
-    "ean": "7790580151843",
-    "nombre": "caramelos arcor x 200 gm mas calabaza plastica",
-    "categoria": "Almacen",
-    "precio_antes": 13275.0,
-    "precio_hoy": 17697.0,
-    "diff_abs": 4422.0,
-    "diff_pct": 33.31
+    "ean": "2022040000008",
+    "nombre": "repollo blanco x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1490.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 500.0,
+    "diff_pct": 33.56
   },
   {
-    "ean": "7790580118952",
-    "nombre": "caramelos mogul extreme x 80 gm palotes pinta lengua",
-    "categoria": "Almacen",
-    "precio_antes": 1177.0,
-    "precio_hoy": 1567.0,
-    "diff_abs": 390.0,
-    "diff_pct": 33.14
+    "ean": "2022060000002",
+    "nombre": "repollo colorado x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1490.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 500.0,
+    "diff_pct": 33.56
   },
   {
     "ean": "8501110080248",
@@ -135,48 +126,57 @@
     "diff_pct": 26.51
   },
   {
-    "ean": "7790380025078",
-    "nombre": "chocolate full mani x 100 gr relleno de pasta de mani",
-    "categoria": "Almacen",
-    "precio_antes": 3445.0,
-    "precio_hoy": 4319.0,
-    "diff_abs": 874.0,
-    "diff_pct": 25.37
-  },
-  {
-    "ean": "7790380025283",
-    "nombre": "chocolate full mani x 500 gr mega",
-    "categoria": "Almacen",
-    "precio_antes": 15172.0,
-    "precio_hoy": 19018.0,
-    "diff_abs": 3846.0,
-    "diff_pct": 25.35
-  },
-  {
-    "ean": "7790380025108",
-    "nombre": "chocolate georgalos full mani x 150 gm",
-    "categoria": "Almacen",
-    "precio_antes": 4877.0,
-    "precio_hoy": 6113.0,
-    "diff_abs": 1236.0,
-    "diff_pct": 25.34
-  },
-  {
-    "ean": "7790380025085",
-    "nombre": "chocolate georgalos full mani x 90 gm",
-    "categoria": "Almacen",
-    "precio_antes": 3063.0,
-    "precio_hoy": 3839.0,
-    "diff_abs": 776.0,
-    "diff_pct": 25.33
-  },
-  {
-    "ean": "2025550000001",
-    "nombre": "carne picada comun ternera x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 7900.0,
-    "precio_hoy": 9900.0,
-    "diff_abs": 2000.0,
+    "ean": "2019880000008",
+    "nombre": "acelga x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 790.0,
+    "precio_hoy": 990.0,
+    "diff_abs": 200.0,
     "diff_pct": 25.32
+  },
+  {
+    "ean": "2030920000000",
+    "nombre": "puerro x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
+  },
+  {
+    "ean": "2022030000001",
+    "nombre": "repollitos de brusellas en bandeja",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
+  },
+  {
+    "ean": "2020530000002",
+    "nombre": "durazno x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 7990.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 25.03
+  },
+  {
+    "ean": "7790079022647",
+    "nombre": "salame tipo milan paladini fetas + finas x 180 gr.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 5284.0,
+    "precio_hoy": 6530.0,
+    "diff_abs": 1246.0,
+    "diff_pct": 23.58
+  },
+  {
+    "ean": "7794990879557",
+    "nombre": "manteca la paulina x 500 gr.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 7599.0,
+    "precio_hoy": 9385.0,
+    "diff_abs": 1786.0,
+    "diff_pct": 23.5
   }
 ]

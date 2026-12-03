@@ -1,25 +1,34 @@
 [
   {
-    "ean": "2020960000009",
-    "nombre": "lechuga repollada x kg.",
+    "ean": "2022130000000",
+    "nombre": "tomate cherry x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 33.44
+    "precio_antes": 6990.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 42.92
   },
   {
-    "ean": "2025550000001",
-    "nombre": "carne picada comun ternera x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 7900.0,
-    "precio_hoy": 9900.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 25.32
+    "ean": "2022040000008",
+    "nombre": "repollo blanco x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1490.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 500.0,
+    "diff_pct": 33.56
   },
   {
-    "ean": "2020410000009",
-    "nombre": "choclo elegido x kg.",
+    "ean": "2022060000002",
+    "nombre": "repollo colorado x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1490.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 500.0,
+    "diff_pct": 33.56
+  },
+  {
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 3990.0,
     "precio_hoy": 4990.0,
@@ -27,156 +36,147 @@
     "diff_pct": 25.06
   },
   {
-    "ean": "7794513000291",
-    "nombre": "semillas de lino nueva estrella x 100 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 787.0,
-    "precio_hoy": 964.0,
-    "diff_abs": 177.0,
-    "diff_pct": 22.49
+    "ean": "2020920000001",
+    "nombre": "lechuga mantecosa x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 5990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 20.04
   },
   {
-    "ean": "7798264430154",
-    "nombre": "bizcochitos alem x 170 gr lino y chia",
-    "categoria": "Perfumeria",
-    "precio_antes": 2246.0,
-    "precio_hoy": 2549.0,
-    "diff_abs": 303.0,
-    "diff_pct": 13.49
+    "ean": "7798093290141",
+    "nombre": "sillon emperador aluminio colores varios",
+    "categoria": "Limpieza",
+    "precio_antes": 81757.0,
+    "precio_hoy": 84234.0,
+    "diff_abs": 2477.0,
+    "diff_pct": 3.03
   },
   {
-    "ean": "7798264430130",
-    "nombre": "bizcochitos alem x 170 gr clasico",
-    "categoria": "Perfumeria",
-    "precio_antes": 2246.0,
-    "precio_hoy": 2549.0,
-    "diff_abs": 303.0,
-    "diff_pct": 13.49
+    "ean": "7798093290165",
+    "nombre": "reposera carioca aluminio",
+    "categoria": "Limpieza",
+    "precio_antes": 69897.0,
+    "precio_hoy": 72016.0,
+    "diff_abs": 2119.0,
+    "diff_pct": 3.03
   },
   {
-    "ean": "7798264430147",
-    "nombre": "bizcochitos alem x 170 gr queso",
-    "categoria": "Perfumeria",
-    "precio_antes": 2246.0,
-    "precio_hoy": 2549.0,
-    "diff_abs": 303.0,
-    "diff_pct": 13.49
-  },
-  {
-    "ean": "2011770000006",
-    "nombre": "almendras sin cascara x kg.",
-    "categoria": "Almacen",
-    "precio_antes": 40254.0,
-    "precio_hoy": 45084.0,
-    "diff_abs": 4830.0,
-    "diff_pct": 12.0
-  },
-  {
-    "ean": "2032000000009",
-    "nombre": "mix line premium x kilo la nueva estrella",
-    "categoria": "Almacen",
-    "precio_antes": 36589.0,
-    "precio_hoy": 40979.0,
-    "diff_abs": 4390.0,
-    "diff_pct": 12.0
-  },
-  {
-    "ean": "7794513000321",
-    "nombre": "almendras sin cascara la nueva estrella x 80 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 4286.0,
-    "precio_hoy": 4800.0,
-    "diff_abs": 514.0,
-    "diff_pct": 11.99
-  },
-  {
-    "ean": "7794513000338",
-    "nombre": "semillas de girasol peladas la nueva estrella x 10",
-    "categoria": "Almacen",
-    "precio_antes": 993.0,
-    "precio_hoy": 1093.0,
-    "diff_abs": 100.0,
-    "diff_pct": 10.07
-  },
-  {
-    "ean": "7798046440067",
-    "nombre": "pebete estadio  x 160 gm salame y queso",
+    "ean": "7790070621863",
+    "nombre": "rav.la saltena x450gr.4quesos",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4775.0,
-    "precio_hoy": 5253.0,
-    "diff_abs": 478.0,
-    "diff_pct": 10.01
+    "precio_antes": 4552.0,
+    "precio_hoy": 4552.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7798046440104",
-    "nombre": "sandwiches estadio  x 160 gm jamon crudo y queso en pan blan",
+    "ean": "7794080001257",
+    "nombre": "ravioles la morocha x 500 gr. ricota y espinaca",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 5373.0,
-    "precio_hoy": 5911.0,
-    "diff_abs": 538.0,
-    "diff_pct": 10.01
+    "precio_antes": 3641.0,
+    "precio_hoy": 3641.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7798046440036",
-    "nombre": "sandwich estadio triples x 160 gm jamon y queso pan blanco",
+    "ean": "7794080001271",
+    "nombre": "ravioles la morocha x 500 gr. jamon, ricotta y moz",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4578.0,
-    "precio_hoy": 5036.0,
-    "diff_abs": 458.0,
-    "diff_pct": 10.0
+    "precio_antes": 3641.0,
+    "precio_hoy": 3641.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7798046440074",
-    "nombre": "tostado estadio x 250 gm",
+    "ean": "7794080004173",
+    "nombre": "ravioles la morocha x 500 gr. 4 quesos",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 8259.0,
-    "precio_hoy": 9085.0,
-    "diff_abs": 826.0,
-    "diff_pct": 10.0
+    "precio_antes": 3641.0,
+    "precio_hoy": 3641.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7798046440135",
-    "nombre": "sandwiches estadio triple x 360 gm jamon y queso",
+    "ean": "7794080001516",
+    "nombre": "ravioles la morocha x 1 kg. espinaca y pollo",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 10352.0,
-    "precio_hoy": 11387.0,
-    "diff_abs": 1035.0,
-    "diff_pct": 10.0
+    "precio_antes": 6612.0,
+    "precio_hoy": 6612.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "2032010000006",
-    "nombre": "semillas de zapallo premium x kilo la nueva estrella",
-    "categoria": "Almacen",
-    "precio_antes": 25549.0,
-    "precio_hoy": 28104.0,
-    "diff_abs": 2555.0,
-    "diff_pct": 10.0
-  },
-  {
-    "ean": "7798046440043",
-    "nombre": "sandwiches estadio x 160 gm jhm y aceituna",
+    "ean": "7794080001523",
+    "nombre": "ravioles la morocha x 1 kg. cuatro quesos",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 5492.0,
-    "precio_hoy": 6041.0,
-    "diff_abs": 549.0,
-    "diff_pct": 10.0
+    "precio_antes": 6612.0,
+    "precio_hoy": 6612.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7798046440746",
-    "nombre": "sandwiches estadio x 160 gm ruculapollo y queso",
+    "ean": "7798151771445",
+    "nombre": "queso untable tremblay x 180 gm por salut",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 5492.0,
-    "precio_hoy": 6041.0,
-    "diff_abs": 549.0,
-    "diff_pct": 10.0
+    "precio_antes": 2358.0,
+    "precio_hoy": 2358.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7798046441408",
-    "nombre": "carlito estadio x 250 gm",
+    "ean": "7798151771391",
+    "nombre": "queso untable tremblay x 180 gm cheddar",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 8259.0,
-    "precio_hoy": 9085.0,
-    "diff_abs": 826.0,
-    "diff_pct": 10.0
+    "precio_antes": 2358.2,
+    "precio_hoy": 2358.2,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7798151771384",
+    "nombre": "queso untable tremblay sabor queso azul x 180gm",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2358.0,
+    "precio_hoy": 2358.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7794080000458",
+    "nombre": "ravioles la morocha de carne y verdura x 500 gr.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 3641.0,
+    "precio_hoy": 3641.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7790070621887",
+    "nombre": "rav.la saltena x450gr.cye",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 4552.0,
+    "precio_hoy": 4552.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7795293106111",
+    "nombre": "ravioles don yeyo x 500 gr. carne y espinaca",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 4104.0,
+    "precio_hoy": 4104.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7795293000174",
+    "nombre": "ravioles don yeyo x 500 gr. 4 quesos",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 4112.0,
+    "precio_hoy": 4112.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   }
 ]
