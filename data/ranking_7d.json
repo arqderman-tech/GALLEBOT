@@ -9,6 +9,24 @@
     "diff_pct": 66.89
   },
   {
+    "ean": "2019950000006",
+    "nombre": "akusay x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
+  },
+  {
+    "ean": "7792260000564",
+    "nombre": "zapallos en almibar orieta x 450 gr",
+    "categoria": "Almacen",
+    "precio_antes": 6502.0,
+    "precio_hoy": 10163.0,
+    "diff_abs": 3661.0,
+    "diff_pct": 56.31
+  },
+  {
     "ean": "2020920000001",
     "nombre": "lechuga mantecosa x kg.",
     "categoria": "Frutas Y Verduras",
@@ -18,22 +36,40 @@
     "diff_pct": 50.13
   },
   {
-    "ean": "2020960000009",
-    "nombre": "lechuga repollada x kg.",
+    "ean": "2022130000000",
+    "nombre": "tomate cherry x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 33.44
+    "precio_antes": 6990.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 42.92
   },
   {
-    "ean": "2019880000008",
-    "nombre": "acelga x paquete",
+    "ean": "88850511",
+    "nombre": "bowl porcelana blanco volf 10 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 11544.0,
+    "precio_hoy": 16303.0,
+    "diff_abs": 4759.0,
+    "diff_pct": 41.22
+  },
+  {
+    "ean": "2020350000008",
+    "nombre": "chaucha ballina x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 790.0,
-    "precio_hoy": 990.0,
-    "diff_abs": 200.0,
-    "diff_pct": 25.32
+    "precio_antes": 4990.0,
+    "precio_hoy": 6990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 40.08
+  },
+  {
+    "ean": "2022060000002",
+    "nombre": "repollo colorado x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1490.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 500.0,
+    "diff_pct": 33.56
   },
   {
     "ean": "2020410000009",
@@ -63,6 +99,24 @@
     "diff_pct": 20.48
   },
   {
+    "ean": "2022080000006",
+    "nombre": "rucula x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1490.0,
+    "precio_hoy": 1790.0,
+    "diff_abs": 300.0,
+    "diff_pct": 20.13
+  },
+  {
+    "ean": "2022220000002",
+    "nombre": "tomate redondo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 5990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 20.04
+  },
+  {
     "ean": "7790950610581",
     "nombre": "aperitivo pronto bitt x 473 ml.",
     "categoria": "Bebidas",
@@ -81,13 +135,40 @@
     "diff_pct": 15.87
   },
   {
-    "ean": "7798264430154",
-    "nombre": "bizcochitos alem x 170 gr lino y chia",
-    "categoria": "Perfumeria",
-    "precio_antes": 2246.0,
-    "precio_hoy": 2549.0,
-    "diff_abs": 303.0,
-    "diff_pct": 13.49
+    "ean": "88850474",
+    "nombre": "ensaladera porcelana blanca volf 21 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 54153.0,
+    "precio_hoy": 61974.0,
+    "diff_abs": 7821.0,
+    "diff_pct": 14.44
+  },
+  {
+    "ean": "88850573",
+    "nombre": "plato playo porcelana blanco volf 26 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 22751.0,
+    "precio_hoy": 26001.0,
+    "diff_abs": 3250.0,
+    "diff_pct": 14.29
+  },
+  {
+    "ean": "7795587009371",
+    "nombre": "batidor nylon madera loekemeyer",
+    "categoria": "Limpieza",
+    "precio_antes": 6872.0,
+    "precio_hoy": 7833.0,
+    "diff_abs": 961.0,
+    "diff_pct": 13.98
+  },
+  {
+    "ean": "88850580",
+    "nombre": "plato postre porcelana blanco volf 21 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 16296.0,
+    "precio_hoy": 18551.0,
+    "diff_abs": 2255.0,
+    "diff_pct": 13.84
   },
   {
     "ean": "7798264430147",
@@ -97,86 +178,5 @@
     "precio_hoy": 2549.0,
     "diff_abs": 303.0,
     "diff_pct": 13.49
-  },
-  {
-    "ean": "7798264430130",
-    "nombre": "bizcochitos alem x 170 gr clasico",
-    "categoria": "Perfumeria",
-    "precio_antes": 2246.0,
-    "precio_hoy": 2549.0,
-    "diff_abs": 303.0,
-    "diff_pct": 13.49
-  },
-  {
-    "ean": "7790950136609",
-    "nombre": "amargo tres torres pomelo rosado x 1,5 lt.",
-    "categoria": "Bebidas",
-    "precio_antes": 1526.0,
-    "precio_hoy": 1722.0,
-    "diff_abs": 196.0,
-    "diff_pct": 12.84
-  },
-  {
-    "ean": "7790950003437",
-    "nombre": "amargo tres torres x 1,5 lt. blanco",
-    "categoria": "Bebidas",
-    "precio_antes": 1526.0,
-    "precio_hoy": 1722.0,
-    "diff_abs": 196.0,
-    "diff_pct": 12.84
-  },
-  {
-    "ean": "883314621662",
-    "nombre": "frasco pink con tapa x 0.75 litros",
-    "categoria": "Limpieza",
-    "precio_antes": 4614.0,
-    "precio_hoy": 5191.0,
-    "diff_abs": 577.0,
-    "diff_pct": 12.51
-  },
-  {
-    "ean": "883314621686",
-    "nombre": "frasco  pink con tapa x 1 litro",
-    "categoria": "Limpieza",
-    "precio_antes": 5456.0,
-    "precio_hoy": 6138.0,
-    "diff_abs": 682.0,
-    "diff_pct": 12.5
-  },
-  {
-    "ean": "883314621648",
-    "nombre": "frasco blue co tapa x 1 litro",
-    "categoria": "Limpieza",
-    "precio_antes": 5456.0,
-    "precio_hoy": 6138.0,
-    "diff_abs": 682.0,
-    "diff_pct": 12.5
-  },
-  {
-    "ean": "883314621655",
-    "nombre": "frasco purple x 1 litro",
-    "categoria": "Limpieza",
-    "precio_antes": 5456.0,
-    "precio_hoy": 6138.0,
-    "diff_abs": 682.0,
-    "diff_pct": 12.5
-  },
-  {
-    "ean": "2011770000006",
-    "nombre": "almendras sin cascara x kg.",
-    "categoria": "Almacen",
-    "precio_antes": 40254.0,
-    "precio_hoy": 45084.0,
-    "diff_abs": 4830.0,
-    "diff_pct": 12.0
-  },
-  {
-    "ean": "7790703205293",
-    "nombre": "vino blanco new age x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 5134.0,
-    "precio_hoy": 5750.0,
-    "diff_abs": 616.0,
-    "diff_pct": 12.0
   }
 ]

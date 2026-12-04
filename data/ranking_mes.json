@@ -1,5 +1,14 @@
 [
   {
+    "ean": "2022010000007",
+    "nombre": "remolacha x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 790.0,
+    "precio_hoy": 1790.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 126.58
+  },
+  {
     "ean": "2019960000003",
     "nombre": "albahaca x paquete",
     "categoria": "Frutas Y Verduras",
@@ -18,13 +27,13 @@
     "diff_pct": 100.4
   },
   {
-    "ean": "2022010000007",
-    "nombre": "remolacha x paquete",
+    "ean": "2021020000007",
+    "nombre": "hinojo x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 990.0,
-    "precio_hoy": 1790.0,
-    "diff_abs": 800.0,
-    "diff_pct": 80.81
+    "precio_antes": 2990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
   },
   {
     "ean": "2020910000004",
@@ -36,13 +45,13 @@
     "diff_pct": 66.89
   },
   {
-    "ean": "2021020000007",
-    "nombre": "hinojo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
+    "ean": "7792260000564",
+    "nombre": "zapallos en almibar orieta x 450 gr",
+    "categoria": "Almacen",
+    "precio_antes": 6252.0,
+    "precio_hoy": 10163.0,
+    "diff_abs": 3911.0,
+    "diff_pct": 62.56
   },
   {
     "ean": "2021950000009",
@@ -52,6 +61,15 @@
     "precio_hoy": 1490.0,
     "diff_abs": 500.0,
     "diff_pct": 50.51
+  },
+  {
+    "ean": "2022080000006",
+    "nombre": "rucula x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1190.0,
+    "precio_hoy": 1790.0,
+    "diff_abs": 600.0,
+    "diff_pct": 50.42
   },
   {
     "ean": "7790079025655",
@@ -72,22 +90,13 @@
     "diff_pct": 47.03
   },
   {
-    "ean": "2022040000008",
-    "nombre": "repollo blanco x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 500.0,
-    "diff_pct": 33.56
-  },
-  {
-    "ean": "2022060000002",
-    "nombre": "repollo colorado x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 500.0,
-    "diff_pct": 33.56
+    "ean": "88850511",
+    "nombre": "bowl porcelana blanco volf 10 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 11544.0,
+    "precio_hoy": 16303.0,
+    "diff_abs": 4759.0,
+    "diff_pct": 41.22
   },
   {
     "ean": "8501110080248",
@@ -169,14 +178,5 @@
     "precio_hoy": 6530.0,
     "diff_abs": 1246.0,
     "diff_pct": 23.58
-  },
-  {
-    "ean": "7794990879557",
-    "nombre": "manteca la paulina x 500 gr.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 7599.0,
-    "precio_hoy": 9385.0,
-    "diff_abs": 1786.0,
-    "diff_pct": 23.5
   }
 ]

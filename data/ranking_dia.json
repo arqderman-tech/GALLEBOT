@@ -1,43 +1,52 @@
 [
   {
-    "ean": "2022130000000",
-    "nombre": "tomate cherry x kg.",
+    "ean": "2019950000006",
+    "nombre": "akusay x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 6990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 42.92
-  },
-  {
-    "ean": "2022040000008",
-    "nombre": "repollo blanco x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 500.0,
-    "diff_pct": 33.56
-  },
-  {
-    "ean": "2022060000002",
-    "nombre": "repollo colorado x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 500.0,
-    "diff_pct": 33.56
-  },
-  {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
+    "precio_antes": 2990.0,
     "precio_hoy": 4990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 25.06
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
   },
   {
-    "ean": "2020920000001",
-    "nombre": "lechuga mantecosa x kg.",
+    "ean": "7792260000564",
+    "nombre": "zapallos en almibar orieta x 450 gr",
+    "categoria": "Almacen",
+    "precio_antes": 6502.0,
+    "precio_hoy": 10163.0,
+    "diff_abs": 3661.0,
+    "diff_pct": 56.31
+  },
+  {
+    "ean": "88850511",
+    "nombre": "bowl porcelana blanco volf 10 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 11544.0,
+    "precio_hoy": 16303.0,
+    "diff_abs": 4759.0,
+    "diff_pct": 41.22
+  },
+  {
+    "ean": "2020350000008",
+    "nombre": "chaucha ballina x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 6990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 40.08
+  },
+  {
+    "ean": "88850535",
+    "nombre": "plato para pasta porcelana blanco volf 23 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 31286.0,
+    "precio_hoy": 37858.0,
+    "diff_abs": 6572.0,
+    "diff_pct": 21.01
+  },
+  {
+    "ean": "2022220000002",
+    "nombre": "tomate redondo x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 4990.0,
     "precio_hoy": 5990.0,
@@ -45,138 +54,129 @@
     "diff_pct": 20.04
   },
   {
-    "ean": "7798093290141",
-    "nombre": "sillon emperador aluminio colores varios",
+    "ean": "88850474",
+    "nombre": "ensaladera porcelana blanca volf 21 cm",
     "categoria": "Limpieza",
-    "precio_antes": 81757.0,
-    "precio_hoy": 84234.0,
-    "diff_abs": 2477.0,
-    "diff_pct": 3.03
+    "precio_antes": 54153.0,
+    "precio_hoy": 61974.0,
+    "diff_abs": 7821.0,
+    "diff_pct": 14.44
   },
   {
-    "ean": "7798093290165",
-    "nombre": "reposera carioca aluminio",
+    "ean": "88850573",
+    "nombre": "plato playo porcelana blanco volf 26 cm",
     "categoria": "Limpieza",
-    "precio_antes": 69897.0,
-    "precio_hoy": 72016.0,
-    "diff_abs": 2119.0,
-    "diff_pct": 3.03
+    "precio_antes": 22751.0,
+    "precio_hoy": 26001.0,
+    "diff_abs": 3250.0,
+    "diff_pct": 14.29
   },
   {
-    "ean": "7790070621863",
-    "nombre": "rav.la saltena x450gr.4quesos",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4552.0,
-    "precio_hoy": 4552.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7795587009371",
+    "nombre": "batidor nylon madera loekemeyer",
+    "categoria": "Limpieza",
+    "precio_antes": 6872.0,
+    "precio_hoy": 7833.0,
+    "diff_abs": 961.0,
+    "diff_pct": 13.98
   },
   {
-    "ean": "7794080001257",
-    "nombre": "ravioles la morocha x 500 gr. ricota y espinaca",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 3641.0,
-    "precio_hoy": 3641.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "88850566",
+    "nombre": "plato de te porcelana blanco volf 15 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 10359.0,
+    "precio_hoy": 11804.0,
+    "diff_abs": 1445.0,
+    "diff_pct": 13.95
   },
   {
-    "ean": "7794080001271",
-    "nombre": "ravioles la morocha x 500 gr. jamon, ricotta y moz",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 3641.0,
-    "precio_hoy": 3641.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "88850580",
+    "nombre": "plato postre porcelana blanco volf 21 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 16296.0,
+    "precio_hoy": 18551.0,
+    "diff_abs": 2255.0,
+    "diff_pct": 13.84
   },
   {
-    "ean": "7794080004173",
-    "nombre": "ravioles la morocha x 500 gr. 4 quesos",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 3641.0,
-    "precio_hoy": 3641.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "88850504",
+    "nombre": "taza de te porcelana blanca volf",
+    "categoria": "Limpieza",
+    "precio_antes": 11373.0,
+    "precio_hoy": 12929.0,
+    "diff_abs": 1556.0,
+    "diff_pct": 13.68
   },
   {
-    "ean": "7794080001516",
-    "nombre": "ravioles la morocha x 1 kg. espinaca y pollo",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 6612.0,
-    "precio_hoy": 6612.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7891361223008",
+    "nombre": "plato postre terrazzo",
+    "categoria": "Limpieza",
+    "precio_antes": 4159.0,
+    "precio_hoy": 4713.0,
+    "diff_abs": 554.0,
+    "diff_pct": 13.32
   },
   {
-    "ean": "7794080001523",
-    "nombre": "ravioles la morocha x 1 kg. cuatro quesos",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 6612.0,
-    "precio_hoy": 6612.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "88850481",
+    "nombre": "plato de cafe porcelana blanco vollf 12 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 8317.0,
+    "precio_hoy": 9417.0,
+    "diff_abs": 1100.0,
+    "diff_pct": 13.23
   },
   {
-    "ean": "7798151771445",
-    "nombre": "queso untable tremblay x 180 gm por salut",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2358.0,
-    "precio_hoy": 2358.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7795587009364",
+    "nombre": "espumadera nylon madera loekemeyer",
+    "categoria": "Limpieza",
+    "precio_antes": 7015.0,
+    "precio_hoy": 7833.0,
+    "diff_abs": 818.0,
+    "diff_pct": 11.66
   },
   {
-    "ean": "7798151771391",
-    "nombre": "queso untable tremblay x 180 gm cheddar",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2358.2,
-    "precio_hoy": 2358.2,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2020720000003",
+    "nombre": "espinaca en bolsa",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1790.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 200.0,
+    "diff_pct": 11.17
   },
   {
-    "ean": "7798151771384",
-    "nombre": "queso untable tremblay sabor queso azul x 180gm",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2358.0,
-    "precio_hoy": 2358.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7797046004507",
+    "nombre": "vaso doppio doble vidrio x 250 ml set x 2 unidades",
+    "categoria": "Limpieza",
+    "precio_antes": 12232.0,
+    "precio_hoy": 13591.0,
+    "diff_abs": 1359.0,
+    "diff_pct": 11.11
   },
   {
-    "ean": "7794080000458",
-    "nombre": "ravioles la morocha de carne y verdura x 500 gr.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 3641.0,
-    "precio_hoy": 3641.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7797046004521",
+    "nombre": "taza latte doble vidrio 350 ml set x 2 unidades",
+    "categoria": "Limpieza",
+    "precio_antes": 15288.0,
+    "precio_hoy": 16987.0,
+    "diff_abs": 1699.0,
+    "diff_pct": 11.11
   },
   {
-    "ean": "7790070621887",
-    "nombre": "rav.la saltena x450gr.cye",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4552.0,
-    "precio_hoy": 4552.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7795587002341",
+    "nombre": "palo de amasar frances 40 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 4397.0,
+    "precio_hoy": 4839.0,
+    "diff_abs": 442.0,
+    "diff_pct": 10.05
   },
   {
-    "ean": "7795293106111",
-    "nombre": "ravioles don yeyo x 500 gr. carne y espinaca",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4104.0,
-    "precio_hoy": 4104.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
-  },
-  {
-    "ean": "7795293000174",
-    "nombre": "ravioles don yeyo x 500 gr. 4 quesos",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4112.0,
-    "precio_hoy": 4112.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "840325063980",
+    "nombre": "vaso mikonos bajo x 343 cc",
+    "categoria": "Limpieza",
+    "precio_antes": 1931.0,
+    "precio_hoy": 2102.0,
+    "diff_abs": 171.0,
+    "diff_pct": 8.86
   }
 ]

@@ -1,147 +1,147 @@
 {
-  "fecha": "20261203",
-  "total_productos": 7122,
-  "variacion_dia": 0.01,
-  "variacion_7d": -0.03,
-  "variacion_mes": 0.68,
+  "fecha": "20261204",
+  "total_productos": 7145,
+  "variacion_dia": 0.02,
+  "variacion_7d": 0.23,
+  "variacion_mes": 0.58,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
+      "variacion_pct_promedio": 0.1,
+      "productos_subieron": 37,
       "productos_bajaron": 0,
-      "total_productos": 1601
+      "total_productos": 1608
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": 0.04,
-      "productos_subieron": 5,
-      "productos_bajaron": 6,
-      "total_productos": 1232
+      "variacion_pct_promedio": -0.12,
+      "productos_subieron": 9,
+      "productos_bajaron": 14,
+      "total_productos": 1231
     },
     {
       "categoria": "Congelados",
-      "variacion_pct_promedio": 0.0,
+      "variacion_pct_promedio": -0.61,
       "productos_subieron": 0,
-      "productos_bajaron": 0,
-      "total_productos": 254
+      "productos_bajaron": 15,
+      "total_productos": 256
     },
     {
       "categoria": "Limpieza",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 2,
-      "productos_bajaron": 1,
-      "total_productos": 901
+      "variacion_pct_promedio": 0.55,
+      "productos_subieron": 69,
+      "productos_bajaron": 4,
+      "total_productos": 919
     },
     {
       "categoria": "Cuidado Personal",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
-      "productos_bajaron": 0,
-      "total_productos": 990
+      "variacion_pct_promedio": -0.22,
+      "productos_subieron": 3,
+      "productos_bajaron": 39,
+      "total_productos": 988
     },
     {
       "categoria": "Almacen",
       "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
-      "productos_bajaron": 0,
-      "total_productos": 2101
+      "productos_subieron": 21,
+      "productos_bajaron": 18,
+      "total_productos": 2102
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "2025550000001",
-      "nombre": "carne picada comun ternera x kg.",
-      "categoria": "Carniceria",
-      "precio_antes": 9900.0,
-      "precio_hoy": 6900.0,
-      "diff_abs": -3000.0,
-      "diff_pct": -30.3
-    },
-    {
-      "ean": "2021660000009",
-      "nombre": "zapallito redondo x kg.",
+      "ean": "2021480000005",
+      "nombre": "papa elegida suelta x kg.",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 990.0,
-      "precio_hoy": 790.0,
-      "diff_abs": -200.0,
-      "diff_pct": -20.2
+      "precio_antes": 2790.0,
+      "precio_hoy": 1990.0,
+      "diff_abs": -800.0,
+      "diff_pct": -28.67
     },
     {
-      "ean": "2025530000007",
-      "nombre": "picada ternera x kg.",
-      "categoria": "Carniceria",
-      "precio_antes": 15900.0,
-      "precio_hoy": 12900.0,
-      "diff_abs": -3000.0,
-      "diff_pct": -18.87
+      "ean": "2022040000008",
+      "nombre": "repollo blanco x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 1990.0,
+      "precio_hoy": 1490.0,
+      "diff_abs": -500.0,
+      "diff_pct": -25.13
+    },
+    {
+      "ean": "2020960000009",
+      "nombre": "lechuga repollada x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 3990.0,
+      "precio_hoy": 2990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -25.06
+    },
+    {
+      "ean": "2021880000001",
+      "nombre": "pomelo sanguineo x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 3990.0,
+      "precio_hoy": 2990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -25.06
+    },
+    {
+      "ean": "2020980000003",
+      "nombre": "limones x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 3990.0,
+      "precio_hoy": 2990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -25.06
     },
     {
       "ean": "2020330000004",
       "nombre": "cereza x kg",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 17990.0,
-      "precio_hoy": 15990.0,
-      "diff_abs": -2000.0,
-      "diff_pct": -11.12
+      "precio_antes": 15990.0,
+      "precio_hoy": 11990.0,
+      "diff_abs": -4000.0,
+      "diff_pct": -25.02
     },
     {
-      "ean": "2021500000008",
-      "nombre": "papa negra suelta x kilo",
+      "ean": "2020890000001",
+      "nombre": "kiwi x kg.",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 2790.0,
-      "precio_hoy": 2490.0,
-      "diff_abs": -300.0,
-      "diff_pct": -10.75
+      "precio_antes": 12990.0,
+      "precio_hoy": 9990.0,
+      "diff_abs": -3000.0,
+      "diff_pct": -23.09
     },
     {
       "ean": "2021470000008",
       "nombre": "papa elegida red x kilo",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 2990.0,
-      "precio_hoy": 2690.0,
-      "diff_abs": -300.0,
-      "diff_pct": -10.03
+      "precio_antes": 2690.0,
+      "precio_hoy": 2090.0,
+      "diff_abs": -600.0,
+      "diff_pct": -22.3
     },
     {
-      "ean": "7798093290189",
-      "nombre": "tender",
-      "categoria": "Limpieza",
-      "precio_antes": 45900.0,
-      "precio_hoy": 44431.0,
-      "diff_abs": -1469.0,
-      "diff_pct": -3.2
+      "ean": "2022280000004",
+      "nombre": "uvas negras x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 13990.0,
+      "precio_hoy": 10990.0,
+      "diff_abs": -3000.0,
+      "diff_pct": -21.44
     },
     {
-      "ean": "7798060853119",
-      "nombre": "queso untable tonadita dip cheddar x 180 gr.",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 2573.0,
-      "precio_hoy": 2573.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "7794990184491",
-      "nombre": "queso untable ricrem clasico x 180 gr",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 1821.0,
-      "precio_hoy": 1821.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "7790070621863",
-      "nombre": "rav.la saltena x450gr.4quesos",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 4552.0,
-      "precio_hoy": 4552.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2021500000008",
+      "nombre": "papa negra suelta x kilo",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 2490.0,
+      "precio_hoy": 1990.0,
+      "diff_abs": -500.0,
+      "diff_pct": -20.08
     }
   ],
-  "productos_subieron_dia": 7,
-  "productos_bajaron_dia": 7,
-  "productos_sin_cambio_dia": 7065
+  "productos_subieron_dia": 139,
+  "productos_bajaron_dia": 90,
+  "productos_sin_cambio_dia": 6875
 }
