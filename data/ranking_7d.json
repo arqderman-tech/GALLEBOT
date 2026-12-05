@@ -99,6 +99,15 @@
     "diff_pct": 20.48
   },
   {
+    "ean": "7798096031086",
+    "nombre": "lentejas secas remojadas dona pupa x 340 gm",
+    "categoria": "Almacen",
+    "precio_antes": 1102.0,
+    "precio_hoy": 1326.0,
+    "diff_abs": 224.0,
+    "diff_pct": 20.33
+  },
+  {
     "ean": "2022080000006",
     "nombre": "rucula x paquete",
     "categoria": "Frutas Y Verduras",
@@ -126,6 +135,33 @@
     "diff_pct": 19.96
   },
   {
+    "ean": "714604033646",
+    "nombre": "maple de huevos carcarana blancos x 30 unidades",
+    "categoria": "Almacen",
+    "precio_antes": 7551.0,
+    "precio_hoy": 8872.0,
+    "diff_abs": 1321.0,
+    "diff_pct": 17.49
+  },
+  {
+    "ean": "7796384060206",
+    "nombre": "sabanas soft stitch 1 plaza 12",
+    "categoria": "Limpieza",
+    "precio_antes": 52720.0,
+    "precio_hoy": 61485.0,
+    "diff_abs": 8765.0,
+    "diff_pct": 16.63
+  },
+  {
+    "ean": "7796384060831",
+    "nombre": "sabanas soft spiderman 1 plaza y 12",
+    "categoria": "Limpieza",
+    "precio_antes": 52720.0,
+    "precio_hoy": 61485.0,
+    "diff_abs": 8765.0,
+    "diff_pct": 16.63
+  },
+  {
     "ean": "2021120000006",
     "nombre": "mandarina murcot x kg.",
     "categoria": "Frutas Y Verduras",
@@ -142,41 +178,5 @@
     "precio_hoy": 61974.0,
     "diff_abs": 7821.0,
     "diff_pct": 14.44
-  },
-  {
-    "ean": "88850573",
-    "nombre": "plato playo porcelana blanco volf 26 cm",
-    "categoria": "Limpieza",
-    "precio_antes": 22751.0,
-    "precio_hoy": 26001.0,
-    "diff_abs": 3250.0,
-    "diff_pct": 14.29
-  },
-  {
-    "ean": "7795587009371",
-    "nombre": "batidor nylon madera loekemeyer",
-    "categoria": "Limpieza",
-    "precio_antes": 6872.0,
-    "precio_hoy": 7833.0,
-    "diff_abs": 961.0,
-    "diff_pct": 13.98
-  },
-  {
-    "ean": "88850580",
-    "nombre": "plato postre porcelana blanco volf 21 cm",
-    "categoria": "Limpieza",
-    "precio_antes": 16296.0,
-    "precio_hoy": 18551.0,
-    "diff_abs": 2255.0,
-    "diff_pct": 13.84
-  },
-  {
-    "ean": "7798264430147",
-    "nombre": "bizcochitos alem x 170 gr queso",
-    "categoria": "Perfumeria",
-    "precio_antes": 2246.0,
-    "precio_hoy": 2549.0,
-    "diff_abs": 303.0,
-    "diff_pct": 13.49
   }
 ]

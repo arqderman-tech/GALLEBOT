@@ -1,147 +1,147 @@
 {
-  "fecha": "20261204",
-  "total_productos": 7145,
+  "fecha": "20261205",
+  "total_productos": 7130,
   "variacion_dia": 0.02,
-  "variacion_7d": 0.23,
-  "variacion_mes": 0.58,
+  "variacion_7d": 0.25,
+  "variacion_mes": 0.62,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": 0.1,
-      "productos_subieron": 37,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 1,
       "productos_bajaron": 0,
-      "total_productos": 1608
+      "total_productos": 1614
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": -0.12,
-      "productos_subieron": 9,
-      "productos_bajaron": 14,
-      "total_productos": 1231
+      "variacion_pct_promedio": 0.06,
+      "productos_subieron": 15,
+      "productos_bajaron": 1,
+      "total_productos": 1239
     },
     {
       "categoria": "Congelados",
-      "variacion_pct_promedio": -0.61,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 15,
-      "total_productos": 256
+      "productos_bajaron": 0,
+      "total_productos": 253
     },
     {
       "categoria": "Limpieza",
-      "variacion_pct_promedio": 0.55,
-      "productos_subieron": 69,
-      "productos_bajaron": 4,
-      "total_productos": 919
+      "variacion_pct_promedio": 0.04,
+      "productos_subieron": 6,
+      "productos_bajaron": 1,
+      "total_productos": 921
     },
     {
       "categoria": "Cuidado Personal",
-      "variacion_pct_promedio": -0.22,
-      "productos_subieron": 3,
-      "productos_bajaron": 39,
-      "total_productos": 988
+      "variacion_pct_promedio": -0.01,
+      "productos_subieron": 1,
+      "productos_bajaron": 1,
+      "total_productos": 987
     },
     {
       "categoria": "Almacen",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 21,
-      "productos_bajaron": 18,
-      "total_productos": 2102
+      "variacion_pct_promedio": 0.02,
+      "productos_subieron": 3,
+      "productos_bajaron": 1,
+      "total_productos": 2107
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "2021480000005",
-      "nombre": "papa elegida suelta x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 2790.0,
-      "precio_hoy": 1990.0,
-      "diff_abs": -800.0,
-      "diff_pct": -28.67
+      "ean": "7891000421543",
+      "nombre": "cafe en capsulas nescafe dolce gusto x 10u.macaccino canela",
+      "categoria": "Perfumeria",
+      "precio_antes": 14713.0,
+      "precio_hoy": 11770.0,
+      "diff_abs": -2943.0,
+      "diff_pct": -20.0
     },
     {
-      "ean": "2022040000008",
-      "nombre": "repollo blanco x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 1990.0,
-      "precio_hoy": 1490.0,
-      "diff_abs": -500.0,
-      "diff_pct": -25.13
+      "ean": "7613037012637",
+      "nombre": "condimento maggi jugoso al sarten x 24 gr a la lena",
+      "categoria": "Almacen",
+      "precio_antes": 3455.0,
+      "precio_hoy": 2902.0,
+      "diff_abs": -553.0,
+      "diff_pct": -16.01
     },
     {
-      "ean": "2020960000009",
-      "nombre": "lechuga repollada x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 3990.0,
-      "precio_hoy": 2990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -25.06
+      "ean": "7798093290196",
+      "nombre": "tender con sogas y cano aluminio",
+      "categoria": "Limpieza",
+      "precio_antes": 66235.0,
+      "precio_hoy": 59612.0,
+      "diff_abs": -6623.0,
+      "diff_pct": -10.0
     },
     {
-      "ean": "2021880000001",
-      "nombre": "pomelo sanguineo x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 3990.0,
-      "precio_hoy": 2990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -25.06
+      "ean": "2010050000002",
+      "nombre": "queso danbo las 3 ninas x kilo",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 16062.0,
+      "precio_hoy": 15914.0,
+      "diff_abs": -148.0,
+      "diff_pct": -0.92
     },
     {
-      "ean": "2020980000003",
-      "nombre": "limones x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 3990.0,
-      "precio_hoy": 2990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -25.06
+      "ean": "7798060854482",
+      "nombre": "queso untable patagonia x 290 gm light",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 3172.4,
+      "precio_hoy": 3172.4,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2020330000004",
-      "nombre": "cereza x kg",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 15990.0,
-      "precio_hoy": 11990.0,
-      "diff_abs": -4000.0,
-      "diff_pct": -25.02
+      "ean": "7794080001516",
+      "nombre": "ravioles la morocha x 1 kg. espinaca y pollo",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 6612.0,
+      "precio_hoy": 6612.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2020890000001",
-      "nombre": "kiwi x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 12990.0,
-      "precio_hoy": 9990.0,
-      "diff_abs": -3000.0,
-      "diff_pct": -23.09
+      "ean": "7794080001523",
+      "nombre": "ravioles la morocha x 1 kg. cuatro quesos",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 6612.0,
+      "precio_hoy": 6612.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2021470000008",
-      "nombre": "papa elegida red x kilo",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 2690.0,
-      "precio_hoy": 2090.0,
-      "diff_abs": -600.0,
-      "diff_pct": -22.3
+      "ean": "7794080001622",
+      "nombre": "ravioles la morocha x 1 kg. carne y verdura",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 6612.0,
+      "precio_hoy": 6612.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2022280000004",
-      "nombre": "uvas negras x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 13990.0,
-      "precio_hoy": 10990.0,
-      "diff_abs": -3000.0,
-      "diff_pct": -21.44
+      "ean": "7794080000441",
+      "nombre": "ravioles la morocha ricota y queso x 500 gr.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 3641.0,
+      "precio_hoy": 3641.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2021500000008",
-      "nombre": "papa negra suelta x kilo",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 2490.0,
-      "precio_hoy": 1990.0,
-      "diff_abs": -500.0,
-      "diff_pct": -20.08
+      "ean": "7794080000502",
+      "nombre": "ravioles la morocha de pollo cespinaca",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 3641.0,
+      "precio_hoy": 3641.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     }
   ],
-  "productos_subieron_dia": 139,
-  "productos_bajaron_dia": 90,
-  "productos_sin_cambio_dia": 6875
+  "productos_subieron_dia": 26,
+  "productos_bajaron_dia": 4,
+  "productos_sin_cambio_dia": 7091
 }

@@ -1,182 +1,182 @@
 [
   {
-    "ean": "2019950000006",
-    "nombre": "akusay x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
-  },
-  {
-    "ean": "7792260000564",
-    "nombre": "zapallos en almibar orieta x 450 gr",
+    "ean": "7798096031079",
+    "nombre": "garbanzos secos remojados dona pupa x 340 gm",
     "categoria": "Almacen",
-    "precio_antes": 6502.0,
-    "precio_hoy": 10163.0,
-    "diff_abs": 3661.0,
-    "diff_pct": 56.31
+    "precio_antes": 1007.0,
+    "precio_hoy": 1212.0,
+    "diff_abs": 205.0,
+    "diff_pct": 20.36
   },
   {
-    "ean": "88850511",
-    "nombre": "bowl porcelana blanco volf 10 cm",
+    "ean": "7798096031086",
+    "nombre": "lentejas secas remojadas dona pupa x 340 gm",
+    "categoria": "Almacen",
+    "precio_antes": 1102.0,
+    "precio_hoy": 1326.0,
+    "diff_abs": 224.0,
+    "diff_pct": 20.33
+  },
+  {
+    "ean": "714604033646",
+    "nombre": "maple de huevos carcarana blancos x 30 unidades",
+    "categoria": "Almacen",
+    "precio_antes": 7551.0,
+    "precio_hoy": 8872.0,
+    "diff_abs": 1321.0,
+    "diff_pct": 17.49
+  },
+  {
+    "ean": "7796384060206",
+    "nombre": "sabanas soft stitch 1 plaza 12",
     "categoria": "Limpieza",
-    "precio_antes": 11544.0,
-    "precio_hoy": 16303.0,
-    "diff_abs": 4759.0,
-    "diff_pct": 41.22
+    "precio_antes": 52720.0,
+    "precio_hoy": 61485.0,
+    "diff_abs": 8765.0,
+    "diff_pct": 16.63
   },
   {
-    "ean": "2020350000008",
-    "nombre": "chaucha ballina x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 6990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 40.08
-  },
-  {
-    "ean": "88850535",
-    "nombre": "plato para pasta porcelana blanco volf 23 cm",
+    "ean": "7796384060831",
+    "nombre": "sabanas soft spiderman 1 plaza y 12",
     "categoria": "Limpieza",
-    "precio_antes": 31286.0,
-    "precio_hoy": 37858.0,
-    "diff_abs": 6572.0,
-    "diff_pct": 21.01
+    "precio_antes": 52720.0,
+    "precio_hoy": 61485.0,
+    "diff_abs": 8765.0,
+    "diff_pct": 16.63
   },
   {
-    "ean": "2022220000002",
-    "nombre": "tomate redondo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 20.04
+    "ean": "7798338291353",
+    "nombre": "crema las 3 ninas x 190 ml hongos",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2324.0,
+    "precio_hoy": 2528.0,
+    "diff_abs": 204.0,
+    "diff_pct": 8.78
   },
   {
-    "ean": "88850474",
-    "nombre": "ensaladera porcelana blanca volf 21 cm",
+    "ean": "7798338291346",
+    "nombre": "crema las 3 ninas x 190 ml 4 quesos",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2324.0,
+    "precio_hoy": 2528.0,
+    "diff_abs": 204.0,
+    "diff_pct": 8.78
+  },
+  {
+    "ean": "7798338291537",
+    "nombre": "yogur las 3 ninas y yo x 190 gm vainilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 1241.0,
+    "precio_hoy": 1345.0,
+    "diff_abs": 104.0,
+    "diff_pct": 8.38
+  },
+  {
+    "ean": "7798338291520",
+    "nombre": "yogur las 3 ninas y yo x 190 gm frutilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 1241.0,
+    "precio_hoy": 1345.0,
+    "diff_abs": 104.0,
+    "diff_pct": 8.38
+  },
+  {
+    "ean": "7798338291551",
+    "nombre": "yogur las 3 ninas y yo x 500 gm sabor frutilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2483.0,
+    "precio_hoy": 2690.0,
+    "diff_abs": 207.0,
+    "diff_pct": 8.34
+  },
+  {
+    "ean": "7798338291544",
+    "nombre": "yogur las 3 ninas y yo x 500 gm bebible sabor vainilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2483.0,
+    "precio_hoy": 2690.0,
+    "diff_abs": 207.0,
+    "diff_pct": 8.34
+  },
+  {
+    "ean": "2010060000009",
+    "nombre": "queso pategras las 3 ninas x kilo",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 17699.0,
+    "precio_hoy": 19098.0,
+    "diff_abs": 1399.0,
+    "diff_pct": 7.9
+  },
+  {
+    "ean": "5000299611104",
+    "nombre": "whisky chivas regal x 700 ml 13 anos",
+    "categoria": "Bebidas",
+    "precio_antes": 96352.0,
+    "precio_hoy": 102519.0,
+    "diff_abs": 6167.0,
+    "diff_pct": 6.4
+  },
+  {
+    "ean": "7782511643404",
+    "nombre": "set panos cocina x 4 unidades",
     "categoria": "Limpieza",
-    "precio_antes": 54153.0,
-    "precio_hoy": 61974.0,
-    "diff_abs": 7821.0,
-    "diff_pct": 14.44
+    "precio_antes": 6665.0,
+    "precio_hoy": 7057.0,
+    "diff_abs": 392.0,
+    "diff_pct": 5.88
   },
   {
-    "ean": "88850573",
-    "nombre": "plato playo porcelana blanco volf 26 cm",
+    "ean": "7798187760857",
+    "nombre": "barra de cereal zafran x 112 gr caju y semillas de zapallo",
+    "categoria": "Perfumeria",
+    "precio_antes": 5138.0,
+    "precio_hoy": 5434.0,
+    "diff_abs": 296.0,
+    "diff_pct": 5.76
+  },
+  {
+    "ean": "7797130000118",
+    "nombre": "cortina de bano eliplast linea encaje",
     "categoria": "Limpieza",
-    "precio_antes": 22751.0,
-    "precio_hoy": 26001.0,
-    "diff_abs": 3250.0,
-    "diff_pct": 14.29
+    "precio_antes": 12976.0,
+    "precio_hoy": 13625.0,
+    "diff_abs": 649.0,
+    "diff_pct": 5.0
   },
   {
-    "ean": "7795587009371",
-    "nombre": "batidor nylon madera loekemeyer",
+    "ean": "4514688",
+    "nombre": "cortina de bano dbl con protector",
     "categoria": "Limpieza",
-    "precio_antes": 6872.0,
-    "precio_hoy": 7833.0,
-    "diff_abs": 961.0,
-    "diff_pct": 13.98
+    "precio_antes": 16263.0,
+    "precio_hoy": 16768.0,
+    "diff_abs": 505.0,
+    "diff_pct": 3.11
   },
   {
-    "ean": "88850566",
-    "nombre": "plato de te porcelana blanco volf 15 cm",
-    "categoria": "Limpieza",
-    "precio_antes": 10359.0,
-    "precio_hoy": 11804.0,
-    "diff_abs": 1445.0,
-    "diff_pct": 13.95
+    "ean": "7794080001509",
+    "nombre": "noquis de semolin la morocha x 500 gm",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2898.0,
+    "precio_hoy": 2987.0,
+    "diff_abs": 89.0,
+    "diff_pct": 3.07
   },
   {
-    "ean": "88850580",
-    "nombre": "plato postre porcelana blanco volf 21 cm",
-    "categoria": "Limpieza",
-    "precio_antes": 16296.0,
-    "precio_hoy": 18551.0,
-    "diff_abs": 2255.0,
-    "diff_pct": 13.84
+    "ean": "7790236018346",
+    "nombre": "tapas para empaandas la saltena x 22 unidades hojaldradas",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 5043.0,
+    "precio_hoy": 5173.0,
+    "diff_abs": 130.0,
+    "diff_pct": 2.58
   },
   {
-    "ean": "88850504",
-    "nombre": "taza de te porcelana blanca volf",
-    "categoria": "Limpieza",
-    "precio_antes": 11373.0,
-    "precio_hoy": 12929.0,
-    "diff_abs": 1556.0,
-    "diff_pct": 13.68
-  },
-  {
-    "ean": "7891361223008",
-    "nombre": "plato postre terrazzo",
-    "categoria": "Limpieza",
-    "precio_antes": 4159.0,
-    "precio_hoy": 4713.0,
-    "diff_abs": 554.0,
-    "diff_pct": 13.32
-  },
-  {
-    "ean": "88850481",
-    "nombre": "plato de cafe porcelana blanco vollf 12 cm",
-    "categoria": "Limpieza",
-    "precio_antes": 8317.0,
-    "precio_hoy": 9417.0,
-    "diff_abs": 1100.0,
-    "diff_pct": 13.23
-  },
-  {
-    "ean": "7795587009364",
-    "nombre": "espumadera nylon madera loekemeyer",
-    "categoria": "Limpieza",
-    "precio_antes": 7015.0,
-    "precio_hoy": 7833.0,
-    "diff_abs": 818.0,
-    "diff_pct": 11.66
-  },
-  {
-    "ean": "2020720000003",
-    "nombre": "espinaca en bolsa",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1790.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 200.0,
-    "diff_pct": 11.17
-  },
-  {
-    "ean": "7797046004507",
-    "nombre": "vaso doppio doble vidrio x 250 ml set x 2 unidades",
-    "categoria": "Limpieza",
-    "precio_antes": 12232.0,
-    "precio_hoy": 13591.0,
-    "diff_abs": 1359.0,
-    "diff_pct": 11.11
-  },
-  {
-    "ean": "7797046004521",
-    "nombre": "taza latte doble vidrio 350 ml set x 2 unidades",
-    "categoria": "Limpieza",
-    "precio_antes": 15288.0,
-    "precio_hoy": 16987.0,
-    "diff_abs": 1699.0,
-    "diff_pct": 11.11
-  },
-  {
-    "ean": "7795587002341",
-    "nombre": "palo de amasar frances 40 cm",
-    "categoria": "Limpieza",
-    "precio_antes": 4397.0,
-    "precio_hoy": 4839.0,
-    "diff_abs": 442.0,
-    "diff_pct": 10.05
-  },
-  {
-    "ean": "840325063980",
-    "nombre": "vaso mikonos bajo x 343 cc",
-    "categoria": "Limpieza",
-    "precio_antes": 1931.0,
-    "precio_hoy": 2102.0,
-    "diff_abs": 171.0,
-    "diff_pct": 8.86
+    "ean": "7790070622013",
+    "nombre": "tapa para empanadas la saltena x 12 unidades hojaldradas",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2744.0,
+    "precio_hoy": 2814.0,
+    "diff_abs": 70.0,
+    "diff_pct": 2.55
   }
 ]
