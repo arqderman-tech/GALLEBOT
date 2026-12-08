@@ -1,13 +1,147 @@
 {
-  "fecha": "20261206",
-  "total_productos": 0,
-  "variacion_dia": null,
-  "variacion_7d": null,
-  "variacion_mes": null,
+  "fecha": "20261208",
+  "total_productos": 7127,
+  "variacion_dia": 0.03,
+  "variacion_7d": 0.23,
+  "variacion_mes": 0.52,
   "variacion_anio": null,
-  "categorias_dia": [],
-  "ranking_baja_dia": [],
-  "productos_subieron_dia": 0,
-  "productos_bajaron_dia": 0,
-  "productos_sin_cambio_dia": 0
+  "categorias_dia": [
+    {
+      "categoria": "Bebidas",
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 15,
+      "productos_bajaron": 8,
+      "total_productos": 1607
+    },
+    {
+      "categoria": "Frescos",
+      "variacion_pct_promedio": 0.2,
+      "productos_subieron": 85,
+      "productos_bajaron": 23,
+      "total_productos": 1233
+    },
+    {
+      "categoria": "Congelados",
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 251
+    },
+    {
+      "categoria": "Limpieza",
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 920
+    },
+    {
+      "categoria": "Cuidado Personal",
+      "variacion_pct_promedio": 0.02,
+      "productos_subieron": 5,
+      "productos_bajaron": 0,
+      "total_productos": 982
+    },
+    {
+      "categoria": "Almacen",
+      "variacion_pct_promedio": -0.03,
+      "productos_subieron": 0,
+      "productos_bajaron": 22,
+      "total_productos": 2109
+    }
+  ],
+  "ranking_baja_dia": [
+    {
+      "ean": "2022220000002",
+      "nombre": "tomate redondo x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 5990.0,
+      "precio_hoy": 4590.0,
+      "diff_abs": -1400.0,
+      "diff_pct": -23.37
+    },
+    {
+      "ean": "2021880000001",
+      "nombre": "pomelo sanguineo x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 2990.0,
+      "precio_hoy": 2490.0,
+      "diff_abs": -500.0,
+      "diff_pct": -16.72
+    },
+    {
+      "ean": "2021270000000",
+      "nombre": "manzana verde x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 6990.0,
+      "precio_hoy": 5990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -14.31
+    },
+    {
+      "ean": "2020350000008",
+      "nombre": "chaucha ballina x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 6990.0,
+      "precio_hoy": 5990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -14.31
+    },
+    {
+      "ean": "2020520000005",
+      "nombre": "damasco x kilo",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 15990.0,
+      "precio_hoy": 13990.0,
+      "diff_abs": -2000.0,
+      "diff_pct": -12.51
+    },
+    {
+      "ean": "2021720000000",
+      "nombre": "pera x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 4390.0,
+      "precio_hoy": 3990.0,
+      "diff_abs": -400.0,
+      "diff_pct": -9.11
+    },
+    {
+      "ean": "7790787172566",
+      "nombre": "leche chocolatada ilolay x 1 litro",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 3925.0,
+      "precio_hoy": 3638.0,
+      "diff_abs": -287.0,
+      "diff_pct": -7.31
+    },
+    {
+      "ean": "7790787054022",
+      "nombre": "leche chocolatada ilolay kids x 1 litro sin lactosa",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 3925.0,
+      "precio_hoy": 3638.0,
+      "diff_abs": -287.0,
+      "diff_pct": -7.31
+    },
+    {
+      "ean": "7790787087341",
+      "nombre": "flan ilolay kids vainlla, caramelo y dce de leche",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 1450.0,
+      "precio_hoy": 1349.0,
+      "diff_abs": -101.0,
+      "diff_pct": -6.97
+    },
+    {
+      "ean": "7790787087334",
+      "nombre": "flan ilolay kids vainilla con caramelo x 110 gr.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 1450.0,
+      "precio_hoy": 1349.0,
+      "diff_abs": -101.0,
+      "diff_pct": -6.97
+    }
+  ],
+  "productos_subieron_dia": 105,
+  "productos_bajaron_dia": 53,
+  "productos_sin_cambio_dia": 6944
 }

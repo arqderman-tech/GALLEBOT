@@ -1,182 +1,182 @@
 [
   {
-    "ean": "7798096031079",
-    "nombre": "garbanzos secos remojados dona pupa x 340 gm",
-    "categoria": "Almacen",
-    "precio_antes": 1007.0,
-    "precio_hoy": 1212.0,
-    "diff_abs": 205.0,
-    "diff_pct": 20.36
+    "ean": "2022090000003",
+    "nombre": "sandia x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 990.0,
+    "precio_hoy": 1290.0,
+    "diff_abs": 300.0,
+    "diff_pct": 30.3
   },
   {
-    "ean": "7798096031086",
-    "nombre": "lentejas secas remojadas dona pupa x 340 gm",
-    "categoria": "Almacen",
-    "precio_antes": 1102.0,
-    "precio_hoy": 1326.0,
-    "diff_abs": 224.0,
-    "diff_pct": 20.33
+    "ean": "2021320000004",
+    "nombre": "melon rocio de miel x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
   },
   {
-    "ean": "714604033646",
-    "nombre": "maple de huevos carcarana blancos x 30 unidades",
-    "categoria": "Almacen",
-    "precio_antes": 7551.0,
-    "precio_hoy": 8872.0,
-    "diff_abs": 1321.0,
-    "diff_pct": 17.49
+    "ean": "2023990000001",
+    "nombre": "sesos x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 3755.0,
+    "precio_hoy": 4418.0,
+    "diff_abs": 663.0,
+    "diff_pct": 17.66
   },
   {
-    "ean": "7796384060206",
-    "nombre": "sabanas soft stitch 1 plaza 12",
-    "categoria": "Limpieza",
-    "precio_antes": 52720.0,
-    "precio_hoy": 61485.0,
-    "diff_abs": 8765.0,
-    "diff_pct": 16.63
+    "ean": "2020980000003",
+    "nombre": "limones x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3490.0,
+    "diff_abs": 500.0,
+    "diff_pct": 16.72
   },
   {
-    "ean": "7796384060831",
-    "nombre": "sabanas soft spiderman 1 plaza y 12",
-    "categoria": "Limpieza",
-    "precio_antes": 52720.0,
-    "precio_hoy": 61485.0,
-    "diff_abs": 8765.0,
-    "diff_pct": 16.63
+    "ean": "2023850000004",
+    "nombre": "chinchulines x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 7735.0,
+    "precio_hoy": 8840.0,
+    "diff_abs": 1105.0,
+    "diff_pct": 14.29
   },
   {
-    "ean": "7798338291353",
-    "nombre": "crema las 3 ninas x 190 ml hongos",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2324.0,
-    "precio_hoy": 2528.0,
-    "diff_abs": 204.0,
-    "diff_pct": 8.78
+    "ean": "2025750000009",
+    "nombre": "bofe x kilo",
+    "categoria": "Carniceria",
+    "precio_antes": 1730.0,
+    "precio_hoy": 1957.0,
+    "diff_abs": 227.0,
+    "diff_pct": 13.12
   },
   {
-    "ean": "7798338291346",
-    "nombre": "crema las 3 ninas x 190 ml 4 quesos",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2324.0,
-    "precio_hoy": 2528.0,
-    "diff_abs": 204.0,
-    "diff_pct": 8.78
+    "ean": "2025180000006",
+    "nombre": "entrana fina ternera x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 26900.0,
+    "precio_hoy": 30000.0,
+    "diff_abs": 3100.0,
+    "diff_pct": 11.52
   },
   {
-    "ean": "7798338291537",
-    "nombre": "yogur las 3 ninas y yo x 190 gm vainilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 1241.0,
-    "precio_hoy": 1345.0,
-    "diff_abs": 104.0,
-    "diff_pct": 8.38
+    "ean": "2022080000006",
+    "nombre": "rucula x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1790.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 200.0,
+    "diff_pct": 11.17
   },
   {
-    "ean": "7798338291520",
-    "nombre": "yogur las 3 ninas y yo x 190 gm frutilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 1241.0,
-    "precio_hoy": 1345.0,
-    "diff_abs": 104.0,
-    "diff_pct": 8.38
+    "ean": "2023910000005",
+    "nombre": "lengua x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 14413.0,
+    "precio_hoy": 15873.0,
+    "diff_abs": 1460.0,
+    "diff_pct": 10.13
   },
   {
-    "ean": "7798338291551",
-    "nombre": "yogur las 3 ninas y yo x 500 gm sabor frutilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2483.0,
-    "precio_hoy": 2690.0,
-    "diff_abs": 207.0,
-    "diff_pct": 8.34
+    "ean": "2020260000006",
+    "nombre": "camote colorado x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4390.0,
+    "diff_abs": 400.0,
+    "diff_pct": 10.03
   },
   {
-    "ean": "7798338291544",
-    "nombre": "yogur las 3 ninas y yo x 500 gm bebible sabor vainilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2483.0,
-    "precio_hoy": 2690.0,
-    "diff_abs": 207.0,
-    "diff_pct": 8.34
+    "ean": "2025760000006",
+    "nombre": "cuajo x kilo",
+    "categoria": "Carniceria",
+    "precio_antes": 3461.0,
+    "precio_hoy": 3734.0,
+    "diff_abs": 273.0,
+    "diff_pct": 7.89
   },
   {
-    "ean": "2010060000009",
-    "nombre": "queso pategras las 3 ninas x kilo",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 17699.0,
-    "precio_hoy": 19098.0,
-    "diff_abs": 1399.0,
-    "diff_pct": 7.9
+    "ean": "2023860000001",
+    "nombre": "corazon x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 7832.0,
+    "precio_hoy": 8379.0,
+    "diff_abs": 547.0,
+    "diff_pct": 6.98
   },
   {
-    "ean": "5000299611104",
-    "nombre": "whisky chivas regal x 700 ml 13 anos",
-    "categoria": "Bebidas",
-    "precio_antes": 96352.0,
-    "precio_hoy": 102519.0,
-    "diff_abs": 6167.0,
-    "diff_pct": 6.4
+    "ean": "2023980000004",
+    "nombre": "rinones sin grasa x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 8176.0,
+    "precio_hoy": 8729.0,
+    "diff_abs": 553.0,
+    "diff_pct": 6.76
   },
   {
-    "ean": "7782511643404",
-    "nombre": "set panos cocina x 4 unidades",
-    "categoria": "Limpieza",
-    "precio_antes": 6665.0,
-    "precio_hoy": 7057.0,
-    "diff_abs": 392.0,
+    "ean": "2025790000007",
+    "nombre": "quijada x  kilo",
+    "categoria": "Carniceria",
+    "precio_antes": 7648.0,
+    "precio_hoy": 8104.0,
+    "diff_abs": 456.0,
+    "diff_pct": 5.96
+  },
+  {
+    "ean": "2024010000001",
+    "nombre": "tripa gorda x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 7519.0,
+    "precio_hoy": 7962.0,
+    "diff_abs": 443.0,
+    "diff_pct": 5.89
+  },
+  {
+    "ean": "2023900000008",
+    "nombre": "higado x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 6205.0,
+    "precio_hoy": 6570.0,
+    "diff_abs": 365.0,
     "diff_pct": 5.88
   },
   {
-    "ean": "7798187760857",
-    "nombre": "barra de cereal zafran x 112 gr caju y semillas de zapallo",
-    "categoria": "Perfumeria",
-    "precio_antes": 5138.0,
-    "precio_hoy": 5434.0,
-    "diff_abs": 296.0,
-    "diff_pct": 5.76
-  },
-  {
-    "ean": "7797130000118",
-    "nombre": "cortina de bano eliplast linea encaje",
-    "categoria": "Limpieza",
-    "precio_antes": 12976.0,
-    "precio_hoy": 13625.0,
-    "diff_abs": 649.0,
-    "diff_pct": 5.0
-  },
-  {
-    "ean": "4514688",
-    "nombre": "cortina de bano dbl con protector",
-    "categoria": "Limpieza",
-    "precio_antes": 16263.0,
-    "precio_hoy": 16768.0,
-    "diff_abs": 505.0,
-    "diff_pct": 3.11
-  },
-  {
-    "ean": "7794080001509",
-    "nombre": "noquis de semolin la morocha x 500 gm",
+    "ean": "7790787960422",
+    "nombre": "yogur ilolay firme x 120 gm vainilla",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2898.0,
-    "precio_hoy": 2987.0,
-    "diff_abs": 89.0,
-    "diff_pct": 3.07
+    "precio_antes": 956.0,
+    "precio_hoy": 995.0,
+    "diff_abs": 39.0,
+    "diff_pct": 4.08
   },
   {
-    "ean": "7790236018346",
-    "nombre": "tapas para empaandas la saltena x 22 unidades hojaldradas",
+    "ean": "7790787960378",
+    "nombre": "yogur cremoso ilolay x 120 gm vainilla",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 5043.0,
-    "precio_hoy": 5173.0,
-    "diff_abs": 130.0,
-    "diff_pct": 2.58
+    "precio_antes": 956.0,
+    "precio_hoy": 995.0,
+    "diff_abs": 39.0,
+    "diff_pct": 4.08
   },
   {
-    "ean": "7790070622013",
-    "nombre": "tapa para empanadas la saltena x 12 unidades hojaldradas",
+    "ean": "7790787960361",
+    "nombre": "yogur ilolay cremoso x 120 gm frutilla",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2744.0,
-    "precio_hoy": 2814.0,
-    "diff_abs": 70.0,
-    "diff_pct": 2.55
+    "precio_antes": 956.0,
+    "precio_hoy": 995.0,
+    "diff_abs": 39.0,
+    "diff_pct": 4.08
+  },
+  {
+    "ean": "7790787960408",
+    "nombre": "yogur ilolay  firme x 120 gm frutilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 956.0,
+    "precio_hoy": 995.0,
+    "diff_abs": 39.0,
+    "diff_pct": 4.08
   }
 ]

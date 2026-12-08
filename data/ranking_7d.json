@@ -1,14 +1,5 @@
 [
   {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
-  },
-  {
     "ean": "2019950000006",
     "nombre": "akusay x kg.",
     "categoria": "Frutas Y Verduras",
@@ -25,15 +16,6 @@
     "precio_hoy": 10163.0,
     "diff_abs": 3661.0,
     "diff_pct": 56.31
-  },
-  {
-    "ean": "2020920000001",
-    "nombre": "lechuga mantecosa x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 50.13
   },
   {
     "ean": "2022130000000",
@@ -54,15 +36,6 @@
     "diff_pct": 41.22
   },
   {
-    "ean": "2020350000008",
-    "nombre": "chaucha ballina x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 6990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 40.08
-  },
-  {
     "ean": "2022060000002",
     "nombre": "repollo colorado x kg.",
     "categoria": "Frutas Y Verduras",
@@ -70,6 +43,42 @@
     "precio_hoy": 1990.0,
     "diff_abs": 500.0,
     "diff_pct": 33.56
+  },
+  {
+    "ean": "2022080000006",
+    "nombre": "rucula x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1490.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 500.0,
+    "diff_pct": 33.56
+  },
+  {
+    "ean": "2022090000003",
+    "nombre": "sandia x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 990.0,
+    "precio_hoy": 1290.0,
+    "diff_abs": 300.0,
+    "diff_pct": 30.3
+  },
+  {
+    "ean": "2021320000004",
+    "nombre": "melon rocio de miel x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
+  },
+  {
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
   },
   {
     "ean": "2020410000009",
@@ -90,15 +99,6 @@
     "diff_pct": 22.49
   },
   {
-    "ean": "7798051300189",
-    "nombre": "vino omnium cabernet sauvignon x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 5421.0,
-    "precio_hoy": 6531.0,
-    "diff_abs": 1110.0,
-    "diff_pct": 20.48
-  },
-  {
     "ean": "7798096031086",
     "nombre": "lentejas secas remojadas dona pupa x 340 gm",
     "categoria": "Almacen",
@@ -108,17 +108,8 @@
     "diff_pct": 20.33
   },
   {
-    "ean": "2022080000006",
-    "nombre": "rucula x paquete",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1790.0,
-    "diff_abs": 300.0,
-    "diff_pct": 20.13
-  },
-  {
-    "ean": "2022220000002",
-    "nombre": "tomate redondo x kg.",
+    "ean": "2020920000001",
+    "nombre": "lechuga mantecosa x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 4990.0,
     "precio_hoy": 5990.0,
@@ -126,31 +117,22 @@
     "diff_pct": 20.04
   },
   {
-    "ean": "7790950610581",
-    "nombre": "aperitivo pronto bitt x 473 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 2415.0,
-    "precio_hoy": 2897.0,
-    "diff_abs": 482.0,
-    "diff_pct": 19.96
+    "ean": "2020350000008",
+    "nombre": "chaucha ballina x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 5990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 20.04
   },
   {
-    "ean": "714604033646",
-    "nombre": "maple de huevos carcarana blancos x 30 unidades",
-    "categoria": "Almacen",
-    "precio_antes": 7551.0,
-    "precio_hoy": 8872.0,
-    "diff_abs": 1321.0,
-    "diff_pct": 17.49
-  },
-  {
-    "ean": "7796384060206",
-    "nombre": "sabanas soft stitch 1 plaza 12",
-    "categoria": "Limpieza",
-    "precio_antes": 52720.0,
-    "precio_hoy": 61485.0,
-    "diff_abs": 8765.0,
-    "diff_pct": 16.63
+    "ean": "2023990000001",
+    "nombre": "sesos x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 3755.0,
+    "precio_hoy": 4418.0,
+    "diff_abs": 663.0,
+    "diff_pct": 17.66
   },
   {
     "ean": "7796384060831",
@@ -162,13 +144,22 @@
     "diff_pct": 16.63
   },
   {
-    "ean": "2021120000006",
-    "nombre": "mandarina murcot x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1890.0,
-    "precio_hoy": 2190.0,
-    "diff_abs": 300.0,
-    "diff_pct": 15.87
+    "ean": "7796384060206",
+    "nombre": "sabanas soft stitch 1 plaza 12",
+    "categoria": "Limpieza",
+    "precio_antes": 52720.0,
+    "precio_hoy": 61485.0,
+    "diff_abs": 8765.0,
+    "diff_pct": 16.63
+  },
+  {
+    "ean": "714604033646",
+    "nombre": "maple de huevos carcarana blancos x 30 unidades",
+    "categoria": "Almacen",
+    "precio_antes": 7551.0,
+    "precio_hoy": 8683.0,
+    "diff_abs": 1132.0,
+    "diff_pct": 14.99
   },
   {
     "ean": "88850474",
@@ -178,5 +169,14 @@
     "precio_hoy": 61974.0,
     "diff_abs": 7821.0,
     "diff_pct": 14.44
+  },
+  {
+    "ean": "88850573",
+    "nombre": "plato playo porcelana blanco volf 26 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 22751.0,
+    "precio_hoy": 26001.0,
+    "diff_abs": 3250.0,
+    "diff_pct": 14.29
   }
 ]
