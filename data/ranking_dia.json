@@ -144,17 +144,8 @@
     "diff_pct": 5.88
   },
   {
-    "ean": "7790787960422",
-    "nombre": "yogur ilolay firme x 120 gm vainilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 956.0,
-    "precio_hoy": 995.0,
-    "diff_abs": 39.0,
-    "diff_pct": 4.08
-  },
-  {
-    "ean": "7790787960378",
-    "nombre": "yogur cremoso ilolay x 120 gm vainilla",
+    "ean": "7790787960408",
+    "nombre": "yogur ilolay  firme x 120 gm frutilla",
     "categoria": "Lacteos Y Frescos",
     "precio_antes": 956.0,
     "precio_hoy": 995.0,
@@ -171,8 +162,17 @@
     "diff_pct": 4.08
   },
   {
-    "ean": "7790787960408",
-    "nombre": "yogur ilolay  firme x 120 gm frutilla",
+    "ean": "7790787004478",
+    "nombre": "yogur descremado cremoso ilolay x 120 gm vainilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 956.0,
+    "precio_hoy": 995.0,
+    "diff_abs": 39.0,
+    "diff_pct": 4.08
+  },
+  {
+    "ean": "7790787960378",
+    "nombre": "yogur cremoso ilolay x 120 gm vainilla",
     "categoria": "Lacteos Y Frescos",
     "precio_antes": 956.0,
     "precio_hoy": 995.0,

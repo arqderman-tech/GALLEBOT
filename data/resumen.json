@@ -1,6 +1,6 @@
 {
   "fecha": "20261208",
-  "total_productos": 7127,
+  "total_productos": 7152,
   "variacion_dia": 0.03,
   "variacion_7d": 0.23,
   "variacion_mes": 0.52,
@@ -11,7 +11,7 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 15,
       "productos_bajaron": 8,
-      "total_productos": 1607
+      "total_productos": 1609
     },
     {
       "categoria": "Frescos",
@@ -143,5 +143,5 @@
   ],
   "productos_subieron_dia": 105,
   "productos_bajaron_dia": 53,
-  "productos_sin_cambio_dia": 6944
+  "productos_sin_cambio_dia": 6946
 }
