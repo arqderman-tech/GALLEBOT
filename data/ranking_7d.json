@@ -18,15 +18,6 @@
     "diff_pct": 56.31
   },
   {
-    "ean": "2022130000000",
-    "nombre": "tomate cherry x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 6990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 42.92
-  },
-  {
     "ean": "88850511",
     "nombre": "bowl porcelana blanco volf 10 cm",
     "categoria": "Limpieza",
@@ -34,24 +25,6 @@
     "precio_hoy": 16303.0,
     "diff_abs": 4759.0,
     "diff_pct": 41.22
-  },
-  {
-    "ean": "2022080000006",
-    "nombre": "rucula x paquete",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 500.0,
-    "diff_pct": 33.56
-  },
-  {
-    "ean": "2022060000002",
-    "nombre": "repollo colorado x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 500.0,
-    "diff_pct": 33.56
   },
   {
     "ean": "2022090000003",
@@ -63,40 +36,49 @@
     "diff_pct": 30.3
   },
   {
-    "ean": "2020410000009",
-    "nombre": "choclo elegido x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 25.06
+    "ean": "7790717001195",
+    "nombre": "espumante novecento x 750 ml. extra dulce",
+    "categoria": "Bebidas",
+    "precio_antes": 6299.0,
+    "precio_hoy": 8000.0,
+    "diff_abs": 1701.0,
+    "diff_pct": 27.0
   },
   {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
+    "ean": "2021510000005",
+    "nombre": "papaya x kilo",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 25.06
+    "precio_antes": 7990.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 25.03
   },
   {
-    "ean": "2021320000004",
-    "nombre": "melon rocio de miel x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 25.06
-  },
-  {
-    "ean": "7794513000291",
-    "nombre": "semillas de lino nueva estrella x 100 gr.",
+    "ean": "7790645002066",
+    "nombre": "caballa caracas x 380 gm natural",
     "categoria": "Almacen",
-    "precio_antes": 787.0,
-    "precio_hoy": 964.0,
-    "diff_abs": 177.0,
-    "diff_pct": 22.49
+    "precio_antes": 7417.0,
+    "precio_hoy": 9038.0,
+    "diff_abs": 1621.0,
+    "diff_pct": 21.86
+  },
+  {
+    "ean": "88850535",
+    "nombre": "plato para pasta porcelana blanco volf 23 cm",
+    "categoria": "Limpieza",
+    "precio_antes": 31286.0,
+    "precio_hoy": 37858.0,
+    "diff_abs": 6572.0,
+    "diff_pct": 21.01
+  },
+  {
+    "ean": "7798096031079",
+    "nombre": "garbanzos secos remojados dona pupa x 340 gm",
+    "categoria": "Almacen",
+    "precio_antes": 1007.0,
+    "precio_hoy": 1212.0,
+    "diff_abs": 205.0,
+    "diff_pct": 20.36
   },
   {
     "ean": "7798096031086",
@@ -117,15 +99,6 @@
     "diff_pct": 20.04
   },
   {
-    "ean": "2020920000001",
-    "nombre": "lechuga mantecosa x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 20.04
-  },
-  {
     "ean": "2023990000001",
     "nombre": "sesos x kg.",
     "categoria": "Carniceria",
@@ -135,8 +108,8 @@
     "diff_pct": 17.66
   },
   {
-    "ean": "7796384060831",
-    "nombre": "sabanas soft spiderman 1 plaza y 12",
+    "ean": "7796384060206",
+    "nombre": "sabanas soft stitch 1 plaza 12",
     "categoria": "Limpieza",
     "precio_antes": 52720.0,
     "precio_hoy": 61485.0,
@@ -144,8 +117,8 @@
     "diff_pct": 16.63
   },
   {
-    "ean": "7796384060206",
-    "nombre": "sabanas soft stitch 1 plaza 12",
+    "ean": "7796384060831",
+    "nombre": "sabanas soft spiderman 1 plaza y 12",
     "categoria": "Limpieza",
     "precio_antes": 52720.0,
     "precio_hoy": 61485.0,
@@ -171,6 +144,24 @@
     "diff_pct": 14.44
   },
   {
+    "ean": "2020860000000",
+    "nombre": "jengibre x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 6990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 14.31
+  },
+  {
+    "ean": "2023850000004",
+    "nombre": "chinchulines x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 7735.0,
+    "precio_hoy": 8840.0,
+    "diff_abs": 1105.0,
+    "diff_pct": 14.29
+  },
+  {
     "ean": "88850573",
     "nombre": "plato playo porcelana blanco volf 26 cm",
     "categoria": "Limpieza",
@@ -178,5 +169,14 @@
     "precio_hoy": 26001.0,
     "diff_abs": 3250.0,
     "diff_pct": 14.29
+  },
+  {
+    "ean": "7795587009371",
+    "nombre": "batidor nylon madera loekemeyer",
+    "categoria": "Limpieza",
+    "precio_antes": 6872.0,
+    "precio_hoy": 7833.0,
+    "diff_abs": 961.0,
+    "diff_pct": 13.98
   }
 ]

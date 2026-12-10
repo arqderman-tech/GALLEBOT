@@ -1,147 +1,147 @@
 {
-  "fecha": "20261208",
-  "total_productos": 7152,
-  "variacion_dia": 0.03,
-  "variacion_7d": 0.23,
-  "variacion_mes": 0.52,
+  "fecha": "20261210",
+  "total_productos": 7132,
+  "variacion_dia": 0.12,
+  "variacion_7d": 0.18,
+  "variacion_mes": 0.66,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 15,
-      "productos_bajaron": 8,
-      "total_productos": 1609
+      "variacion_pct_promedio": 0.25,
+      "productos_subieron": 79,
+      "productos_bajaron": 0,
+      "total_productos": 1619
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": 0.2,
-      "productos_subieron": 85,
-      "productos_bajaron": 23,
-      "total_productos": 1233
+      "variacion_pct_promedio": 0.27,
+      "productos_subieron": 105,
+      "productos_bajaron": 3,
+      "total_productos": 1245
     },
     {
       "categoria": "Congelados",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 251
+      "total_productos": 254
     },
     {
       "categoria": "Limpieza",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 920
+      "total_productos": 919
     },
     {
       "categoria": "Cuidado Personal",
-      "variacion_pct_promedio": 0.02,
-      "productos_subieron": 5,
+      "variacion_pct_promedio": 0.03,
+      "productos_subieron": 9,
       "productos_bajaron": 0,
-      "total_productos": 982
+      "total_productos": 983
     },
     {
       "categoria": "Almacen",
-      "variacion_pct_promedio": -0.03,
-      "productos_subieron": 0,
-      "productos_bajaron": 22,
-      "total_productos": 2109
+      "variacion_pct_promedio": 0.04,
+      "productos_subieron": 13,
+      "productos_bajaron": 0,
+      "total_productos": 2112
     }
   ],
   "ranking_baja_dia": [
     {
+      "ean": "2020100000005",
+      "nombre": "berenjena morada x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 6990.0,
+      "precio_hoy": 4990.0,
+      "diff_abs": -2000.0,
+      "diff_pct": -28.61
+    },
+    {
       "ean": "2022220000002",
       "nombre": "tomate redondo x kg.",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 5990.0,
-      "precio_hoy": 4590.0,
-      "diff_abs": -1400.0,
-      "diff_pct": -23.37
-    },
-    {
-      "ean": "2021880000001",
-      "nombre": "pomelo sanguineo x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 2990.0,
-      "precio_hoy": 2490.0,
-      "diff_abs": -500.0,
-      "diff_pct": -16.72
-    },
-    {
-      "ean": "2021270000000",
-      "nombre": "manzana verde x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 6990.0,
-      "precio_hoy": 5990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -14.31
-    },
-    {
-      "ean": "2020350000008",
-      "nombre": "chaucha ballina x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 6990.0,
-      "precio_hoy": 5990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -14.31
-    },
-    {
-      "ean": "2020520000005",
-      "nombre": "damasco x kilo",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 15990.0,
-      "precio_hoy": 13990.0,
-      "diff_abs": -2000.0,
-      "diff_pct": -12.51
-    },
-    {
-      "ean": "2021720000000",
-      "nombre": "pera x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 4390.0,
+      "precio_antes": 4590.0,
       "precio_hoy": 3990.0,
-      "diff_abs": -400.0,
-      "diff_pct": -9.11
+      "diff_abs": -600.0,
+      "diff_pct": -13.07
     },
     {
-      "ean": "7790787172566",
-      "nombre": "leche chocolatada ilolay x 1 litro",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 3925.0,
-      "precio_hoy": 3638.0,
-      "diff_abs": -287.0,
-      "diff_pct": -7.31
+      "ean": "2020530000002",
+      "nombre": "durazno x kilo",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 9990.0,
+      "precio_hoy": 8990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -10.01
     },
     {
-      "ean": "7790787054022",
-      "nombre": "leche chocolatada ilolay kids x 1 litro sin lactosa",
+      "ean": "7794990184491",
+      "nombre": "queso untable ricrem clasico x 180 gr",
       "categoria": "Lacteos Y Frescos",
-      "precio_antes": 3925.0,
-      "precio_hoy": 3638.0,
-      "diff_abs": -287.0,
-      "diff_pct": -7.31
+      "precio_antes": 1821.0,
+      "precio_hoy": 1821.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "7790787087341",
-      "nombre": "flan ilolay kids vainlla, caramelo y dce de leche",
+      "ean": "7798151771438",
+      "nombre": "queso untable x 180 gm sabor salame",
       "categoria": "Lacteos Y Frescos",
-      "precio_antes": 1450.0,
-      "precio_hoy": 1349.0,
-      "diff_abs": -101.0,
-      "diff_pct": -6.97
+      "precio_antes": 2358.0,
+      "precio_hoy": 2358.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "7790787087334",
-      "nombre": "flan ilolay kids vainilla con caramelo x 110 gr.",
+      "ean": "7798151771421",
+      "nombre": "queso untable tremblay x 180 gm sabor jamon",
       "categoria": "Lacteos Y Frescos",
-      "precio_antes": 1450.0,
-      "precio_hoy": 1349.0,
-      "diff_abs": -101.0,
-      "diff_pct": -6.97
+      "precio_antes": 2358.0,
+      "precio_hoy": 2358.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7798151771414",
+      "nombre": "queso untable tremblay x 180 gm sabor finas hierbas",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 2358.0,
+      "precio_hoy": 2358.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7798151771407",
+      "nombre": "queso untable tremblay x 180 gm sabor clasico",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 2358.0,
+      "precio_hoy": 2358.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7798151771445",
+      "nombre": "queso untable tremblay x 180 gm por salut",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 2358.0,
+      "precio_hoy": 2358.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7798151771391",
+      "nombre": "queso untable tremblay x 180 gm cheddar",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 2358.2,
+      "precio_hoy": 2358.2,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     }
   ],
-  "productos_subieron_dia": 105,
-  "productos_bajaron_dia": 53,
-  "productos_sin_cambio_dia": 6946
+  "productos_subieron_dia": 206,
+  "productos_bajaron_dia": 3,
+  "productos_sin_cambio_dia": 6923
 }

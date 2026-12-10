@@ -1,182 +1,182 @@
 [
   {
-    "ean": "2022090000003",
-    "nombre": "sandia x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 990.0,
-    "precio_hoy": 1290.0,
-    "diff_abs": 300.0,
-    "diff_pct": 30.3
+    "ean": "7790717001195",
+    "nombre": "espumante novecento x 750 ml. extra dulce",
+    "categoria": "Bebidas",
+    "precio_antes": 6299.0,
+    "precio_hoy": 8000.0,
+    "diff_abs": 1701.0,
+    "diff_pct": 27.0
   },
   {
-    "ean": "2021320000004",
-    "nombre": "melon rocio de miel x kg.",
+    "ean": "2021510000005",
+    "nombre": "papaya x kilo",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 4990.0,
+    "precio_antes": 7990.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 25.03
+  },
+  {
+    "ean": "7790645002066",
+    "nombre": "caballa caracas x 380 gm natural",
+    "categoria": "Almacen",
+    "precio_antes": 7417.0,
+    "precio_hoy": 9038.0,
+    "diff_abs": 1621.0,
+    "diff_pct": 21.86
+  },
+  {
+    "ean": "2020860000000",
+    "nombre": "jengibre x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 6990.0,
+    "precio_hoy": 7990.0,
     "diff_abs": 1000.0,
-    "diff_pct": 25.06
+    "diff_pct": 14.31
   },
   {
-    "ean": "2023990000001",
-    "nombre": "sesos x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 3755.0,
-    "precio_hoy": 4418.0,
-    "diff_abs": 663.0,
-    "diff_pct": 17.66
-  },
-  {
-    "ean": "2020980000003",
-    "nombre": "limones x kg.",
+    "ean": "2021640000005",
+    "nombre": "zanahoria suelta x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 3490.0,
-    "diff_abs": 500.0,
-    "diff_pct": 16.72
+    "precio_antes": 2190.0,
+    "precio_hoy": 2490.0,
+    "diff_abs": 300.0,
+    "diff_pct": 13.7
   },
   {
-    "ean": "2023850000004",
-    "nombre": "chinchulines x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 7735.0,
-    "precio_hoy": 8840.0,
-    "diff_abs": 1105.0,
-    "diff_pct": 14.29
+    "ean": "7790645000147",
+    "nombre": "duraznos en mitades gentleman x 820 gr bajas calorias",
+    "categoria": "Almacen",
+    "precio_antes": 4642.0,
+    "precio_hoy": 5115.0,
+    "diff_abs": 473.0,
+    "diff_pct": 10.19
   },
   {
-    "ean": "2025750000009",
-    "nombre": "bofe x kilo",
-    "categoria": "Carniceria",
-    "precio_antes": 1730.0,
-    "precio_hoy": 1957.0,
-    "diff_abs": 227.0,
-    "diff_pct": 13.12
+    "ean": "7790645001120",
+    "nombre": "duraznos en mitades gentleman x 820 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 4642.0,
+    "precio_hoy": 5115.0,
+    "diff_abs": 473.0,
+    "diff_pct": 10.19
   },
   {
-    "ean": "2025180000006",
-    "nombre": "entrana fina ternera x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 26900.0,
-    "precio_hoy": 30000.0,
-    "diff_abs": 3100.0,
-    "diff_pct": 11.52
+    "ean": "7790645000857",
+    "nombre": "coctel 4 frutas gentleman x 820 gm",
+    "categoria": "Almacen",
+    "precio_antes": 5853.0,
+    "precio_hoy": 6398.0,
+    "diff_abs": 545.0,
+    "diff_pct": 9.31
   },
   {
-    "ean": "2022080000006",
-    "nombre": "rucula x paquete",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1790.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 200.0,
-    "diff_pct": 11.17
+    "ean": "7793147570262",
+    "nombre": "cerveza miller x 600 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 5920.0,
+    "precio_hoy": 6400.0,
+    "diff_abs": 480.0,
+    "diff_pct": 8.11
   },
   {
-    "ean": "2023910000005",
-    "nombre": "lengua x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 14413.0,
-    "precio_hoy": 15873.0,
-    "diff_abs": 1460.0,
-    "diff_pct": 10.13
+    "ean": "7793147572334",
+    "nombre": "cerveza salta cautiva rubia x 1 lt. retornable",
+    "categoria": "Bebidas",
+    "precio_antes": 5530.0,
+    "precio_hoy": 5950.0,
+    "diff_abs": 420.0,
+    "diff_pct": 7.59
   },
   {
-    "ean": "2020260000006",
-    "nombre": "camote colorado x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 4390.0,
+    "ean": "7793147573720",
+    "nombre": "cerveza imperial golden x 1 lt.",
+    "categoria": "Bebidas",
+    "precio_antes": 5530.0,
+    "precio_hoy": 5950.0,
+    "diff_abs": 420.0,
+    "diff_pct": 7.59
+  },
+  {
+    "ean": "7793147573737",
+    "nombre": "cerveza imperial lager x 1lt .retornable",
+    "categoria": "Bebidas",
+    "precio_antes": 5254.0,
+    "precio_hoy": 5653.0,
+    "diff_abs": 399.0,
+    "diff_pct": 7.59
+  },
+  {
+    "ean": "7798062547559",
+    "nombre": "agua mineral sin gas villa del sur x 2,25 lt.",
+    "categoria": "Bebidas",
+    "precio_antes": 2909.0,
+    "precio_hoy": 3124.0,
+    "diff_abs": 215.0,
+    "diff_pct": 7.39
+  },
+  {
+    "ean": "7793147001742",
+    "nombre": "cerveza imperial stout lata x 473 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 3499.0,
+    "precio_hoy": 3740.0,
+    "diff_abs": 241.0,
+    "diff_pct": 6.89
+  },
+  {
+    "ean": "7793147571160",
+    "nombre": "cerveza imperial lata x 473 ml apa",
+    "categoria": "Bebidas",
+    "precio_antes": 3499.0,
+    "precio_hoy": 3740.0,
+    "diff_abs": 241.0,
+    "diff_pct": 6.89
+  },
+  {
+    "ean": "7793147570743",
+    "nombre": "cerveza imperial ipa x 473 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 3499.0,
+    "precio_hoy": 3740.0,
+    "diff_abs": 241.0,
+    "diff_pct": 6.89
+  },
+  {
+    "ean": "7793147572723",
+    "nombre": "cerveza imperial roja lata x 473 ml",
+    "categoria": "Bebidas",
+    "precio_antes": 3499.0,
+    "precio_hoy": 3740.0,
+    "diff_abs": 241.0,
+    "diff_pct": 6.89
+  },
+  {
+    "ean": "7793147570330",
+    "nombre": "cerveza imperial red ipa x 1 lt. retornable",
+    "categoria": "Bebidas",
+    "precio_antes": 5900.0,
+    "precio_hoy": 6300.0,
     "diff_abs": 400.0,
-    "diff_pct": 10.03
+    "diff_pct": 6.78
   },
   {
-    "ean": "2025760000006",
-    "nombre": "cuajo x kilo",
-    "categoria": "Carniceria",
-    "precio_antes": 3461.0,
-    "precio_hoy": 3734.0,
-    "diff_abs": 273.0,
-    "diff_pct": 7.89
+    "ean": "7793147000998",
+    "nombre": "cerveza imperial cream stout x 1 lt.",
+    "categoria": "Bebidas",
+    "precio_antes": 5900.0,
+    "precio_hoy": 6300.0,
+    "diff_abs": 400.0,
+    "diff_pct": 6.78
   },
   {
-    "ean": "2023860000001",
-    "nombre": "corazon x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 7832.0,
-    "precio_hoy": 8379.0,
-    "diff_abs": 547.0,
-    "diff_pct": 6.98
-  },
-  {
-    "ean": "2023980000004",
-    "nombre": "rinones sin grasa x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 8176.0,
-    "precio_hoy": 8729.0,
-    "diff_abs": 553.0,
-    "diff_pct": 6.76
-  },
-  {
-    "ean": "2025790000007",
-    "nombre": "quijada x  kilo",
-    "categoria": "Carniceria",
-    "precio_antes": 7648.0,
-    "precio_hoy": 8104.0,
-    "diff_abs": 456.0,
-    "diff_pct": 5.96
-  },
-  {
-    "ean": "2024010000001",
-    "nombre": "tripa gorda x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 7519.0,
-    "precio_hoy": 7962.0,
-    "diff_abs": 443.0,
-    "diff_pct": 5.89
-  },
-  {
-    "ean": "2023900000008",
-    "nombre": "higado x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 6205.0,
-    "precio_hoy": 6570.0,
-    "diff_abs": 365.0,
-    "diff_pct": 5.88
-  },
-  {
-    "ean": "7790787960408",
-    "nombre": "yogur ilolay  firme x 120 gm frutilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 956.0,
-    "precio_hoy": 995.0,
-    "diff_abs": 39.0,
-    "diff_pct": 4.08
-  },
-  {
-    "ean": "7790787960361",
-    "nombre": "yogur ilolay cremoso x 120 gm frutilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 956.0,
-    "precio_hoy": 995.0,
-    "diff_abs": 39.0,
-    "diff_pct": 4.08
-  },
-  {
-    "ean": "7790787004478",
-    "nombre": "yogur descremado cremoso ilolay x 120 gm vainilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 956.0,
-    "precio_hoy": 995.0,
-    "diff_abs": 39.0,
-    "diff_pct": 4.08
-  },
-  {
-    "ean": "7790787960378",
-    "nombre": "yogur cremoso ilolay x 120 gm vainilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 956.0,
-    "precio_hoy": 995.0,
-    "diff_abs": 39.0,
-    "diff_pct": 4.08
+    "ean": "7793147572327",
+    "nombre": "cerveza salta cautiva rubia  x 473 m",
+    "categoria": "Bebidas",
+    "precio_antes": 3299.0,
+    "precio_hoy": 3520.0,
+    "diff_abs": 221.0,
+    "diff_pct": 6.7
   }
 ]
