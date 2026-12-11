@@ -1,182 +1,182 @@
 [
   {
-    "ean": "7790717001195",
-    "nombre": "espumante novecento x 750 ml. extra dulce",
-    "categoria": "Bebidas",
-    "precio_antes": 6299.0,
-    "precio_hoy": 8000.0,
-    "diff_abs": 1701.0,
-    "diff_pct": 27.0
-  },
-  {
-    "ean": "2021510000005",
-    "nombre": "papaya x kilo",
+    "ean": "2020160000007",
+    "nombre": "brocoli x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 7990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 25.03
-  },
-  {
-    "ean": "7790645002066",
-    "nombre": "caballa caracas x 380 gm natural",
-    "categoria": "Almacen",
-    "precio_antes": 7417.0,
-    "precio_hoy": 9038.0,
-    "diff_abs": 1621.0,
-    "diff_pct": 21.86
-  },
-  {
-    "ean": "2020860000000",
-    "nombre": "jengibre x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 6990.0,
+    "precio_antes": 3390.0,
     "precio_hoy": 7990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 14.31
+    "diff_abs": 4600.0,
+    "diff_pct": 135.69
   },
   {
-    "ean": "2021640000005",
-    "nombre": "zanahoria suelta x kg.",
+    "ean": "7790070761071",
+    "nombre": "espumante nieto senetiner x 750 ml grand cuvee extra brut",
+    "categoria": "Bebidas",
+    "precio_antes": 19316.0,
+    "precio_hoy": 25175.0,
+    "diff_abs": 5859.0,
+    "diff_pct": 30.33
+  },
+  {
+    "ean": "7790070509079",
+    "nombre": "yerba mate cruz de malta manzanilla x 500 gr.",
+    "categoria": "Perfumeria",
+    "precio_antes": 2441.0,
+    "precio_hoy": 3095.0,
+    "diff_abs": 654.0,
+    "diff_pct": 26.79
+  },
+  {
+    "ean": "7790070509062",
+    "nombre": "yerba mate cruz de malta boldo y menta x 500 gr.",
+    "categoria": "Perfumeria",
+    "precio_antes": 2441.0,
+    "precio_hoy": 3095.0,
+    "diff_abs": 654.0,
+    "diff_pct": 26.79
+  },
+  {
+    "ean": "7790070764010",
+    "nombre": "cocktail emilia clarea x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070764027",
+    "nombre": "cocktail emilia rose x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070764041",
+    "nombre": "cocktail emilia spritz x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070109095",
+    "nombre": "cocltail emilia x 750 ml lima",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070764034",
+    "nombre": "cocktail emilia sangria x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070412126",
+    "nombre": "arroz maximo largo fino x 1 kg.",
+    "categoria": "Almacen",
+    "precio_antes": 1951.0,
+    "precio_hoy": 2463.0,
+    "diff_abs": 512.0,
+    "diff_pct": 26.24
+  },
+  {
+    "ean": "7790070412171",
+    "nombre": "arroz maximo largo fino x 500 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1020.0,
+    "precio_hoy": 1286.0,
+    "diff_abs": 266.0,
+    "diff_pct": 26.08
+  },
+  {
+    "ean": "2021660000009",
+    "nombre": "zapallito redondo x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2190.0,
-    "precio_hoy": 2490.0,
-    "diff_abs": 300.0,
-    "diff_pct": 13.7
+    "precio_antes": 790.0,
+    "precio_hoy": 990.0,
+    "diff_abs": 200.0,
+    "diff_pct": 25.32
   },
   {
-    "ean": "7790645000147",
-    "nombre": "duraznos en mitades gentleman x 820 gr bajas calorias",
-    "categoria": "Almacen",
-    "precio_antes": 4642.0,
-    "precio_hoy": 5115.0,
-    "diff_abs": 473.0,
-    "diff_pct": 10.19
-  },
-  {
-    "ean": "7790645001120",
-    "nombre": "duraznos en mitades gentleman x 820 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 4642.0,
-    "precio_hoy": 5115.0,
-    "diff_abs": 473.0,
-    "diff_pct": 10.19
-  },
-  {
-    "ean": "7790645000857",
-    "nombre": "coctel 4 frutas gentleman x 820 gm",
-    "categoria": "Almacen",
-    "precio_antes": 5853.0,
-    "precio_hoy": 6398.0,
-    "diff_abs": 545.0,
-    "diff_pct": 9.31
-  },
-  {
-    "ean": "7793147570262",
-    "nombre": "cerveza miller x 600 ml.",
+    "ean": "7790070761026",
+    "nombre": "espumante nieto senetiner x 750 ml. brut nature",
     "categoria": "Bebidas",
-    "precio_antes": 5920.0,
-    "precio_hoy": 6400.0,
-    "diff_abs": 480.0,
-    "diff_pct": 8.11
+    "precio_antes": 15228.0,
+    "precio_hoy": 18929.0,
+    "diff_abs": 3701.0,
+    "diff_pct": 24.3
   },
   {
-    "ean": "7793147572334",
-    "nombre": "cerveza salta cautiva rubia x 1 lt. retornable",
+    "ean": "7793440001395",
+    "nombre": "espumante nieto senetiner x 750 ml. nature",
     "categoria": "Bebidas",
-    "precio_antes": 5530.0,
-    "precio_hoy": 5950.0,
-    "diff_abs": 420.0,
-    "diff_pct": 7.59
+    "precio_antes": 14774.0,
+    "precio_hoy": 18357.0,
+    "diff_abs": 3583.0,
+    "diff_pct": 24.25
   },
   {
-    "ean": "7793147573720",
-    "nombre": "cerveza imperial golden x 1 lt.",
+    "ean": "7790070761033",
+    "nombre": "espumante nieto senetiner tete de cuvee extra brut",
     "categoria": "Bebidas",
-    "precio_antes": 5530.0,
-    "precio_hoy": 5950.0,
-    "diff_abs": 420.0,
-    "diff_pct": 7.59
+    "precio_antes": 14774.0,
+    "precio_hoy": 18357.0,
+    "diff_abs": 3583.0,
+    "diff_pct": 24.25
   },
   {
-    "ean": "7793147573737",
-    "nombre": "cerveza imperial lager x 1lt .retornable",
+    "ean": "7790070761040",
+    "nombre": "espumante nieto senetiner x 750 ml brut rose",
     "categoria": "Bebidas",
-    "precio_antes": 5254.0,
-    "precio_hoy": 5653.0,
-    "diff_abs": 399.0,
-    "diff_pct": 7.59
+    "precio_antes": 14774.0,
+    "precio_hoy": 18357.0,
+    "diff_abs": 3583.0,
+    "diff_pct": 24.25
   },
   {
-    "ean": "7798062547559",
-    "nombre": "agua mineral sin gas villa del sur x 2,25 lt.",
+    "ean": "7790070761002",
+    "nombre": "espumante emilia x 750 ml brut rose",
     "categoria": "Bebidas",
-    "precio_antes": 2909.0,
-    "precio_hoy": 3124.0,
-    "diff_abs": 215.0,
-    "diff_pct": 7.39
+    "precio_antes": 11420.0,
+    "precio_hoy": 14161.0,
+    "diff_abs": 2741.0,
+    "diff_pct": 24.0
   },
   {
-    "ean": "7793147001742",
-    "nombre": "cerveza imperial stout lata x 473 ml.",
+    "ean": "7790070761019",
+    "nombre": "espumante emilia x 750 ml dulce",
     "categoria": "Bebidas",
-    "precio_antes": 3499.0,
-    "precio_hoy": 3740.0,
-    "diff_abs": 241.0,
-    "diff_pct": 6.89
+    "precio_antes": 11099.0,
+    "precio_hoy": 13763.0,
+    "diff_abs": 2664.0,
+    "diff_pct": 24.0
   },
   {
-    "ean": "7793147571160",
-    "nombre": "cerveza imperial lata x 473 ml apa",
+    "ean": "7790070760784",
+    "nombre": "vino tinto emilia red blend x 750 ml.",
     "categoria": "Bebidas",
-    "precio_antes": 3499.0,
-    "precio_hoy": 3740.0,
-    "diff_abs": 241.0,
-    "diff_pct": 6.89
+    "precio_antes": 7266.0,
+    "precio_hoy": 8990.0,
+    "diff_abs": 1724.0,
+    "diff_pct": 23.73
   },
   {
-    "ean": "7793147570743",
-    "nombre": "cerveza imperial ipa x 473 ml.",
+    "ean": "7790070760760",
+    "nombre": "vino tinto emilia x 750 ml. cabernet sauvingnon",
     "categoria": "Bebidas",
-    "precio_antes": 3499.0,
-    "precio_hoy": 3740.0,
-    "diff_abs": 241.0,
-    "diff_pct": 6.89
-  },
-  {
-    "ean": "7793147572723",
-    "nombre": "cerveza imperial roja lata x 473 ml",
-    "categoria": "Bebidas",
-    "precio_antes": 3499.0,
-    "precio_hoy": 3740.0,
-    "diff_abs": 241.0,
-    "diff_pct": 6.89
-  },
-  {
-    "ean": "7793147570330",
-    "nombre": "cerveza imperial red ipa x 1 lt. retornable",
-    "categoria": "Bebidas",
-    "precio_antes": 5900.0,
-    "precio_hoy": 6300.0,
-    "diff_abs": 400.0,
-    "diff_pct": 6.78
-  },
-  {
-    "ean": "7793147000998",
-    "nombre": "cerveza imperial cream stout x 1 lt.",
-    "categoria": "Bebidas",
-    "precio_antes": 5900.0,
-    "precio_hoy": 6300.0,
-    "diff_abs": 400.0,
-    "diff_pct": 6.78
-  },
-  {
-    "ean": "7793147572327",
-    "nombre": "cerveza salta cautiva rubia  x 473 m",
-    "categoria": "Bebidas",
-    "precio_antes": 3299.0,
-    "precio_hoy": 3520.0,
-    "diff_abs": 221.0,
-    "diff_pct": 6.7
+    "precio_antes": 7266.0,
+    "precio_hoy": 8990.0,
+    "diff_abs": 1724.0,
+    "diff_pct": 23.73
   }
 ]

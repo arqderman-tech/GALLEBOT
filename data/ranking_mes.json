@@ -18,15 +18,6 @@
     "diff_pct": 101.01
   },
   {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2490.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2500.0,
-    "diff_pct": 100.4
-  },
-  {
     "ean": "2020000000006",
     "nombre": "arandanos en bandeja",
     "categoria": "Frutas Y Verduras",
@@ -54,8 +45,8 @@
     "diff_pct": 67.04
   },
   {
-    "ean": "2030920000000",
-    "nombre": "puerro x kg.",
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 4990.0,
@@ -72,6 +63,24 @@
     "diff_pct": 66.89
   },
   {
+    "ean": "2030920000000",
+    "nombre": "puerro x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
+  },
+  {
+    "ean": "2020160000007",
+    "nombre": "brocoli x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 60.12
+  },
+  {
     "ean": "7792260000564",
     "nombre": "zapallos en almibar orieta x 450 gr",
     "categoria": "Almacen",
@@ -79,6 +88,15 @@
     "precio_hoy": 10163.0,
     "diff_abs": 3661.0,
     "diff_pct": 56.31
+  },
+  {
+    "ean": "2019880000008",
+    "nombre": "acelga x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 790.0,
+    "precio_hoy": 1190.0,
+    "diff_abs": 400.0,
+    "diff_pct": 50.63
   },
   {
     "ean": "2021950000009",
@@ -126,6 +144,15 @@
     "diff_pct": 33.56
   },
   {
+    "ean": "7790070761071",
+    "nombre": "espumante nieto senetiner x 750 ml grand cuvee extra brut",
+    "categoria": "Bebidas",
+    "precio_antes": 19316.0,
+    "precio_hoy": 25175.0,
+    "diff_abs": 5859.0,
+    "diff_pct": 30.33
+  },
+  {
     "ean": "8501110080248",
     "nombre": "ron havana club x750ml.3anos",
     "categoria": "Bebidas",
@@ -151,32 +178,5 @@
     "precio_hoy": 8000.0,
     "diff_abs": 1701.0,
     "diff_pct": 27.0
-  },
-  {
-    "ean": "2019880000008",
-    "nombre": "acelga x paquete",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 790.0,
-    "precio_hoy": 990.0,
-    "diff_abs": 200.0,
-    "diff_pct": 25.32
-  },
-  {
-    "ean": "2019950000006",
-    "nombre": "akusay x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 25.06
-  },
-  {
-    "ean": "2021510000005",
-    "nombre": "papaya x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 7990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 25.03
   }
 ]

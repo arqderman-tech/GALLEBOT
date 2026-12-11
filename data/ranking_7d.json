@@ -1,30 +1,30 @@
 [
   {
-    "ean": "2019950000006",
-    "nombre": "akusay x kg.",
+    "ean": "2020160000007",
+    "nombre": "brocoli x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
+    "precio_antes": 3390.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 4600.0,
+    "diff_pct": 135.69
+  },
+  {
+    "ean": "2021320000004",
+    "nombre": "melon rocio de miel x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 5990.0,
     "diff_abs": 2000.0,
-    "diff_pct": 66.89
+    "diff_pct": 50.13
   },
   {
-    "ean": "7792260000564",
-    "nombre": "zapallos en almibar orieta x 450 gr",
-    "categoria": "Almacen",
-    "precio_antes": 6502.0,
-    "precio_hoy": 10163.0,
-    "diff_abs": 3661.0,
-    "diff_pct": 56.31
-  },
-  {
-    "ean": "88850511",
-    "nombre": "bowl porcelana blanco volf 10 cm",
-    "categoria": "Limpieza",
-    "precio_antes": 11544.0,
-    "precio_hoy": 16303.0,
-    "diff_abs": 4759.0,
-    "diff_pct": 41.22
+    "ean": "7790070761071",
+    "nombre": "espumante nieto senetiner x 750 ml grand cuvee extra brut",
+    "categoria": "Bebidas",
+    "precio_antes": 19316.0,
+    "precio_hoy": 25175.0,
+    "diff_abs": 5859.0,
+    "diff_pct": 30.33
   },
   {
     "ean": "2022090000003",
@@ -45,6 +45,96 @@
     "diff_pct": 27.0
   },
   {
+    "ean": "7790070509079",
+    "nombre": "yerba mate cruz de malta manzanilla x 500 gr.",
+    "categoria": "Perfumeria",
+    "precio_antes": 2441.0,
+    "precio_hoy": 3095.0,
+    "diff_abs": 654.0,
+    "diff_pct": 26.79
+  },
+  {
+    "ean": "7790070509062",
+    "nombre": "yerba mate cruz de malta boldo y menta x 500 gr.",
+    "categoria": "Perfumeria",
+    "precio_antes": 2441.0,
+    "precio_hoy": 3095.0,
+    "diff_abs": 654.0,
+    "diff_pct": 26.79
+  },
+  {
+    "ean": "7790070764010",
+    "nombre": "cocktail emilia clarea x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070109095",
+    "nombre": "cocltail emilia x 750 ml lima",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070764027",
+    "nombre": "cocktail emilia rose x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070764034",
+    "nombre": "cocktail emilia sangria x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070764041",
+    "nombre": "cocktail emilia spritz x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070412126",
+    "nombre": "arroz maximo largo fino x 1 kg.",
+    "categoria": "Almacen",
+    "precio_antes": 1951.0,
+    "precio_hoy": 2463.0,
+    "diff_abs": 512.0,
+    "diff_pct": 26.24
+  },
+  {
+    "ean": "7790070412171",
+    "nombre": "arroz maximo largo fino x 500 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1020.0,
+    "precio_hoy": 1286.0,
+    "diff_abs": 266.0,
+    "diff_pct": 26.08
+  },
+  {
+    "ean": "2021660000009",
+    "nombre": "zapallito redondo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 790.0,
+    "precio_hoy": 990.0,
+    "diff_abs": 200.0,
+    "diff_pct": 25.32
+  },
+  {
     "ean": "2021510000005",
     "nombre": "papaya x kilo",
     "categoria": "Frutas Y Verduras",
@@ -54,129 +144,39 @@
     "diff_pct": 25.03
   },
   {
-    "ean": "7790645002066",
-    "nombre": "caballa caracas x 380 gm natural",
-    "categoria": "Almacen",
-    "precio_antes": 7417.0,
-    "precio_hoy": 9038.0,
-    "diff_abs": 1621.0,
-    "diff_pct": 21.86
+    "ean": "7790070761026",
+    "nombre": "espumante nieto senetiner x 750 ml. brut nature",
+    "categoria": "Bebidas",
+    "precio_antes": 15228.0,
+    "precio_hoy": 18929.0,
+    "diff_abs": 3701.0,
+    "diff_pct": 24.3
   },
   {
-    "ean": "88850535",
-    "nombre": "plato para pasta porcelana blanco volf 23 cm",
-    "categoria": "Limpieza",
-    "precio_antes": 31286.0,
-    "precio_hoy": 37858.0,
-    "diff_abs": 6572.0,
-    "diff_pct": 21.01
+    "ean": "7790070761033",
+    "nombre": "espumante nieto senetiner tete de cuvee extra brut",
+    "categoria": "Bebidas",
+    "precio_antes": 14774.0,
+    "precio_hoy": 18357.0,
+    "diff_abs": 3583.0,
+    "diff_pct": 24.25
   },
   {
-    "ean": "7798096031079",
-    "nombre": "garbanzos secos remojados dona pupa x 340 gm",
-    "categoria": "Almacen",
-    "precio_antes": 1007.0,
-    "precio_hoy": 1212.0,
-    "diff_abs": 205.0,
-    "diff_pct": 20.36
+    "ean": "7793440001395",
+    "nombre": "espumante nieto senetiner x 750 ml. nature",
+    "categoria": "Bebidas",
+    "precio_antes": 14774.0,
+    "precio_hoy": 18357.0,
+    "diff_abs": 3583.0,
+    "diff_pct": 24.25
   },
   {
-    "ean": "7798096031086",
-    "nombre": "lentejas secas remojadas dona pupa x 340 gm",
-    "categoria": "Almacen",
-    "precio_antes": 1102.0,
-    "precio_hoy": 1326.0,
-    "diff_abs": 224.0,
-    "diff_pct": 20.33
-  },
-  {
-    "ean": "2020350000008",
-    "nombre": "chaucha ballina x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 20.04
-  },
-  {
-    "ean": "2023990000001",
-    "nombre": "sesos x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 3755.0,
-    "precio_hoy": 4418.0,
-    "diff_abs": 663.0,
-    "diff_pct": 17.66
-  },
-  {
-    "ean": "7796384060206",
-    "nombre": "sabanas soft stitch 1 plaza 12",
-    "categoria": "Limpieza",
-    "precio_antes": 52720.0,
-    "precio_hoy": 61485.0,
-    "diff_abs": 8765.0,
-    "diff_pct": 16.63
-  },
-  {
-    "ean": "7796384060831",
-    "nombre": "sabanas soft spiderman 1 plaza y 12",
-    "categoria": "Limpieza",
-    "precio_antes": 52720.0,
-    "precio_hoy": 61485.0,
-    "diff_abs": 8765.0,
-    "diff_pct": 16.63
-  },
-  {
-    "ean": "714604033646",
-    "nombre": "maple de huevos carcarana blancos x 30 unidades",
-    "categoria": "Almacen",
-    "precio_antes": 7551.0,
-    "precio_hoy": 8683.0,
-    "diff_abs": 1132.0,
-    "diff_pct": 14.99
-  },
-  {
-    "ean": "88850474",
-    "nombre": "ensaladera porcelana blanca volf 21 cm",
-    "categoria": "Limpieza",
-    "precio_antes": 54153.0,
-    "precio_hoy": 61974.0,
-    "diff_abs": 7821.0,
-    "diff_pct": 14.44
-  },
-  {
-    "ean": "2020860000000",
-    "nombre": "jengibre x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 6990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 14.31
-  },
-  {
-    "ean": "2023850000004",
-    "nombre": "chinchulines x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 7735.0,
-    "precio_hoy": 8840.0,
-    "diff_abs": 1105.0,
-    "diff_pct": 14.29
-  },
-  {
-    "ean": "88850573",
-    "nombre": "plato playo porcelana blanco volf 26 cm",
-    "categoria": "Limpieza",
-    "precio_antes": 22751.0,
-    "precio_hoy": 26001.0,
-    "diff_abs": 3250.0,
-    "diff_pct": 14.29
-  },
-  {
-    "ean": "7795587009371",
-    "nombre": "batidor nylon madera loekemeyer",
-    "categoria": "Limpieza",
-    "precio_antes": 6872.0,
-    "precio_hoy": 7833.0,
-    "diff_abs": 961.0,
-    "diff_pct": 13.98
+    "ean": "7790070761040",
+    "nombre": "espumante nieto senetiner x 750 ml brut rose",
+    "categoria": "Bebidas",
+    "precio_antes": 14774.0,
+    "precio_hoy": 18357.0,
+    "diff_abs": 3583.0,
+    "diff_pct": 24.25
   }
 ]

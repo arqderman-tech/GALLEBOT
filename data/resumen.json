@@ -1,147 +1,147 @@
 {
-  "fecha": "20261210",
-  "total_productos": 7132,
-  "variacion_dia": 0.12,
-  "variacion_7d": 0.18,
-  "variacion_mes": 0.66,
+  "fecha": "20261211",
+  "total_productos": 7127,
+  "variacion_dia": 0.51,
+  "variacion_7d": 0.68,
+  "variacion_mes": 1.08,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": 0.25,
-      "productos_subieron": 79,
-      "productos_bajaron": 0,
-      "total_productos": 1619
+      "variacion_pct_promedio": 0.39,
+      "productos_subieron": 46,
+      "productos_bajaron": 30,
+      "total_productos": 1613
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": 0.27,
-      "productos_subieron": 105,
-      "productos_bajaron": 3,
-      "total_productos": 1245
+      "variacion_pct_promedio": 0.41,
+      "productos_subieron": 111,
+      "productos_bajaron": 14,
+      "total_productos": 1238
     },
     {
       "categoria": "Congelados",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
-      "productos_bajaron": 0,
+      "variacion_pct_promedio": 1.78,
+      "productos_subieron": 48,
+      "productos_bajaron": 7,
       "total_productos": 254
     },
     {
       "categoria": "Limpieza",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
+      "variacion_pct_promedio": 0.13,
+      "productos_subieron": 30,
       "productos_bajaron": 0,
       "total_productos": 919
     },
     {
       "categoria": "Cuidado Personal",
-      "variacion_pct_promedio": 0.03,
-      "productos_subieron": 9,
-      "productos_bajaron": 0,
-      "total_productos": 983
+      "variacion_pct_promedio": 0.46,
+      "productos_subieron": 65,
+      "productos_bajaron": 2,
+      "total_productos": 975
     },
     {
       "categoria": "Almacen",
-      "variacion_pct_promedio": 0.04,
-      "productos_subieron": 13,
-      "productos_bajaron": 0,
-      "total_productos": 2112
+      "variacion_pct_promedio": 0.69,
+      "productos_subieron": 232,
+      "productos_bajaron": 11,
+      "total_productos": 2104
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "2020100000005",
-      "nombre": "berenjena morada x kg.",
+      "ean": "7790093521805",
+      "nombre": "vino blanco cafayate dulce tardio x 750 ml.",
+      "categoria": "Bebidas",
+      "precio_antes": 7518.0,
+      "precio_hoy": 5523.0,
+      "diff_abs": -1995.0,
+      "diff_pct": -26.54
+    },
+    {
+      "ean": "7790093521812",
+      "nombre": "vino cafayate x750ml.rose",
+      "categoria": "Bebidas",
+      "precio_antes": 7518.0,
+      "precio_hoy": 5523.0,
+      "diff_abs": -1995.0,
+      "diff_pct": -26.54
+    },
+    {
+      "ean": "7790093521782",
+      "nombre": "vino cafayate x750ml.malbec",
+      "categoria": "Bebidas",
+      "precio_antes": 7518.0,
+      "precio_hoy": 5523.0,
+      "diff_abs": -1995.0,
+      "diff_pct": -26.54
+    },
+    {
+      "ean": "7790093521775",
+      "nombre": "vino cafayate x750ml.cabernet",
+      "categoria": "Bebidas",
+      "precio_antes": 7518.0,
+      "precio_hoy": 5523.0,
+      "diff_abs": -1995.0,
+      "diff_pct": -26.54
+    },
+    {
+      "ean": "2020720000003",
+      "nombre": "espinaca en bolsa",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 6990.0,
-      "precio_hoy": 4990.0,
-      "diff_abs": -2000.0,
-      "diff_pct": -28.61
+      "precio_antes": 1990.0,
+      "precio_hoy": 1490.0,
+      "diff_abs": -500.0,
+      "diff_pct": -25.13
     },
     {
       "ean": "2022220000002",
       "nombre": "tomate redondo x kg.",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 4590.0,
-      "precio_hoy": 3990.0,
-      "diff_abs": -600.0,
-      "diff_pct": -13.07
+      "precio_antes": 3990.0,
+      "precio_hoy": 2990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -25.06
     },
     {
-      "ean": "2020530000002",
-      "nombre": "durazno x kilo",
+      "ean": "2022130000000",
+      "nombre": "tomate cherry x kg.",
       "categoria": "Frutas Y Verduras",
       "precio_antes": 9990.0,
-      "precio_hoy": 8990.0,
+      "precio_hoy": 7490.0,
+      "diff_abs": -2500.0,
+      "diff_pct": -25.03
+    },
+    {
+      "ean": "2019950000006",
+      "nombre": "akusay x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 4990.0,
+      "precio_hoy": 3990.0,
       "diff_abs": -1000.0,
-      "diff_pct": -10.01
+      "diff_pct": -20.04
     },
     {
-      "ean": "7794990184491",
-      "nombre": "queso untable ricrem clasico x 180 gr",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 1821.0,
-      "precio_hoy": 1821.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "7790070231697",
+      "nombre": "aceite de maiz lira x 900 ml.",
+      "categoria": "Almacen",
+      "precio_antes": 8057.0,
+      "precio_hoy": 6456.0,
+      "diff_abs": -1601.0,
+      "diff_pct": -19.87
     },
     {
-      "ean": "7798151771438",
-      "nombre": "queso untable x 180 gm sabor salame",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 2358.0,
-      "precio_hoy": 2358.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "7798151771421",
-      "nombre": "queso untable tremblay x 180 gm sabor jamon",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 2358.0,
-      "precio_hoy": 2358.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "7798151771414",
-      "nombre": "queso untable tremblay x 180 gm sabor finas hierbas",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 2358.0,
-      "precio_hoy": 2358.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "7798151771407",
-      "nombre": "queso untable tremblay x 180 gm sabor clasico",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 2358.0,
-      "precio_hoy": 2358.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "7798151771445",
-      "nombre": "queso untable tremblay x 180 gm por salut",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 2358.0,
-      "precio_hoy": 2358.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "7798151771391",
-      "nombre": "queso untable tremblay x 180 gm cheddar",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 2358.2,
-      "precio_hoy": 2358.2,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "7790070265098",
+      "nombre": "aceite de oliva cocinero extra virgen x 500 ml.",
+      "categoria": "Almacen",
+      "precio_antes": 16964.0,
+      "precio_hoy": 13593.0,
+      "diff_abs": -3371.0,
+      "diff_pct": -19.87
     }
   ],
-  "productos_subieron_dia": 206,
-  "productos_bajaron_dia": 3,
-  "productos_sin_cambio_dia": 6923
+  "productos_subieron_dia": 532,
+  "productos_bajaron_dia": 64,
+  "productos_sin_cambio_dia": 6507
 }
