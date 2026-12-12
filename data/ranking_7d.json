@@ -9,6 +9,15 @@
     "diff_pct": 135.69
   },
   {
+    "ean": "2021660000009",
+    "nombre": "zapallito redondo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 790.0,
+    "precio_hoy": 1490.0,
+    "diff_abs": 700.0,
+    "diff_pct": 88.61
+  },
+  {
     "ean": "2021320000004",
     "nombre": "melon rocio de miel x kg.",
     "categoria": "Frutas Y Verduras",
@@ -16,6 +25,42 @@
     "precio_hoy": 5990.0,
     "diff_abs": 2000.0,
     "diff_pct": 50.13
+  },
+  {
+    "ean": "2020570000000",
+    "nombre": "coliflor x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
+  },
+  {
+    "ean": "2021780000002",
+    "nombre": "perejil x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
+  },
+  {
+    "ean": "2020960000009",
+    "nombre": "lechuga repollada x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
+  },
+  {
+    "ean": "2020970000006",
+    "nombre": "lima x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 7490.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 2500.0,
+    "diff_pct": 33.38
   },
   {
     "ean": "7790070761071",
@@ -63,17 +108,8 @@
     "diff_pct": 26.79
   },
   {
-    "ean": "7790070764010",
-    "nombre": "cocktail emilia clarea x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
-    "ean": "7790070109095",
-    "nombre": "cocltail emilia x 750 ml lima",
+    "ean": "7790070764034",
+    "nombre": "cocktail emilia sangria x 750 ml.",
     "categoria": "Bebidas",
     "precio_antes": 9739.0,
     "precio_hoy": 12301.0,
@@ -90,8 +126,17 @@
     "diff_pct": 26.31
   },
   {
-    "ean": "7790070764034",
-    "nombre": "cocktail emilia sangria x 750 ml.",
+    "ean": "7790070109095",
+    "nombre": "cocltail emilia x 750 ml lima",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070764010",
+    "nombre": "cocktail emilia clarea x 750 ml.",
     "categoria": "Bebidas",
     "precio_antes": 9739.0,
     "precio_hoy": 12301.0,
@@ -126,57 +171,12 @@
     "diff_pct": 26.08
   },
   {
-    "ean": "2021660000009",
-    "nombre": "zapallito redondo x kg.",
+    "ean": "2019900000001",
+    "nombre": "ajies x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 790.0,
-    "precio_hoy": 990.0,
-    "diff_abs": 200.0,
-    "diff_pct": 25.32
-  },
-  {
-    "ean": "2021510000005",
-    "nombre": "papaya x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 7990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 25.03
-  },
-  {
-    "ean": "7790070761026",
-    "nombre": "espumante nieto senetiner x 750 ml. brut nature",
-    "categoria": "Bebidas",
-    "precio_antes": 15228.0,
-    "precio_hoy": 18929.0,
-    "diff_abs": 3701.0,
-    "diff_pct": 24.3
-  },
-  {
-    "ean": "7790070761033",
-    "nombre": "espumante nieto senetiner tete de cuvee extra brut",
-    "categoria": "Bebidas",
-    "precio_antes": 14774.0,
-    "precio_hoy": 18357.0,
-    "diff_abs": 3583.0,
-    "diff_pct": 24.25
-  },
-  {
-    "ean": "7793440001395",
-    "nombre": "espumante nieto senetiner x 750 ml. nature",
-    "categoria": "Bebidas",
-    "precio_antes": 14774.0,
-    "precio_hoy": 18357.0,
-    "diff_abs": 3583.0,
-    "diff_pct": 24.25
-  },
-  {
-    "ean": "7790070761040",
-    "nombre": "espumante nieto senetiner x 750 ml brut rose",
-    "categoria": "Bebidas",
-    "precio_antes": 14774.0,
-    "precio_hoy": 18357.0,
-    "diff_abs": 3583.0,
-    "diff_pct": 24.25
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
   }
 ]

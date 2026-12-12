@@ -1,182 +1,182 @@
 [
   {
-    "ean": "2020160000007",
-    "nombre": "brocoli x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3390.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 4600.0,
-    "diff_pct": 135.69
-  },
-  {
-    "ean": "7790070761071",
-    "nombre": "espumante nieto senetiner x 750 ml grand cuvee extra brut",
-    "categoria": "Bebidas",
-    "precio_antes": 19316.0,
-    "precio_hoy": 25175.0,
-    "diff_abs": 5859.0,
-    "diff_pct": 30.33
-  },
-  {
-    "ean": "7790070509079",
-    "nombre": "yerba mate cruz de malta manzanilla x 500 gr.",
-    "categoria": "Perfumeria",
-    "precio_antes": 2441.0,
-    "precio_hoy": 3095.0,
-    "diff_abs": 654.0,
-    "diff_pct": 26.79
-  },
-  {
-    "ean": "7790070509062",
-    "nombre": "yerba mate cruz de malta boldo y menta x 500 gr.",
-    "categoria": "Perfumeria",
-    "precio_antes": 2441.0,
-    "precio_hoy": 3095.0,
-    "diff_abs": 654.0,
-    "diff_pct": 26.79
-  },
-  {
-    "ean": "7790070764010",
-    "nombre": "cocktail emilia clarea x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
-    "ean": "7790070764027",
-    "nombre": "cocktail emilia rose x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
-    "ean": "7790070764041",
-    "nombre": "cocktail emilia spritz x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
-    "ean": "7790070109095",
-    "nombre": "cocltail emilia x 750 ml lima",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
-    "ean": "7790070764034",
-    "nombre": "cocktail emilia sangria x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
-    "ean": "7790070412126",
-    "nombre": "arroz maximo largo fino x 1 kg.",
-    "categoria": "Almacen",
-    "precio_antes": 1951.0,
-    "precio_hoy": 2463.0,
-    "diff_abs": 512.0,
-    "diff_pct": 26.24
-  },
-  {
-    "ean": "7790070412171",
-    "nombre": "arroz maximo largo fino x 500 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 1020.0,
-    "precio_hoy": 1286.0,
-    "diff_abs": 266.0,
-    "diff_pct": 26.08
-  },
-  {
     "ean": "2021660000009",
     "nombre": "zapallito redondo x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 790.0,
-    "precio_hoy": 990.0,
+    "precio_antes": 990.0,
+    "precio_hoy": 1490.0,
+    "diff_abs": 500.0,
+    "diff_pct": 50.51
+  },
+  {
+    "ean": "2020570000000",
+    "nombre": "coliflor x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
+  },
+  {
+    "ean": "2021780000002",
+    "nombre": "perejil x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
+  },
+  {
+    "ean": "2020960000009",
+    "nombre": "lechuga repollada x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
+  },
+  {
+    "ean": "2020970000006",
+    "nombre": "lima x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 7790.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 2200.0,
+    "diff_pct": 28.24
+  },
+  {
+    "ean": "2019900000001",
+    "nombre": "ajies x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
+  },
+  {
+    "ean": "2028810000001",
+    "nombre": "lechon el cheru x kilo",
+    "categoria": "Carniceria",
+    "precio_antes": 20067.0,
+    "precio_hoy": 24800.0,
+    "diff_abs": 4733.0,
+    "diff_pct": 23.59
+  },
+  {
+    "ean": "2022010000007",
+    "nombre": "remolacha x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1790.0,
+    "precio_hoy": 1990.0,
     "diff_abs": 200.0,
-    "diff_pct": 25.32
+    "diff_pct": 11.17
   },
   {
-    "ean": "7790070761026",
-    "nombre": "espumante nieto senetiner x 750 ml. brut nature",
-    "categoria": "Bebidas",
-    "precio_antes": 15228.0,
-    "precio_hoy": 18929.0,
-    "diff_abs": 3701.0,
-    "diff_pct": 24.3
+    "ean": "7798132921340",
+    "nombre": "pure de manzana canale x 375 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 2108.0,
+    "precio_hoy": 2301.0,
+    "diff_abs": 193.0,
+    "diff_pct": 9.16
   },
   {
-    "ean": "7793440001395",
-    "nombre": "espumante nieto senetiner x 750 ml. nature",
-    "categoria": "Bebidas",
-    "precio_antes": 14774.0,
-    "precio_hoy": 18357.0,
-    "diff_abs": 3583.0,
-    "diff_pct": 24.25
+    "ean": "7798132920794",
+    "nombre": "tomates cubeteados alco x 400 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1349.0,
+    "precio_hoy": 1472.0,
+    "diff_abs": 123.0,
+    "diff_pct": 9.12
   },
   {
-    "ean": "7790070761033",
-    "nombre": "espumante nieto senetiner tete de cuvee extra brut",
-    "categoria": "Bebidas",
-    "precio_antes": 14774.0,
-    "precio_hoy": 18357.0,
-    "diff_abs": 3583.0,
-    "diff_pct": 24.25
+    "ean": "7790127782417",
+    "nombre": "salsa vanoli criolla x 190 ml.",
+    "categoria": "Almacen",
+    "precio_antes": 1833.0,
+    "precio_hoy": 1983.0,
+    "diff_abs": 150.0,
+    "diff_pct": 8.18
   },
   {
-    "ean": "7790070761040",
-    "nombre": "espumante nieto senetiner x 750 ml brut rose",
-    "categoria": "Bebidas",
-    "precio_antes": 14774.0,
-    "precio_hoy": 18357.0,
-    "diff_abs": 3583.0,
-    "diff_pct": 24.25
+    "ean": "7790127781410",
+    "nombre": "chimichurri vanoli x190cc.",
+    "categoria": "Almacen",
+    "precio_antes": 1833.0,
+    "precio_hoy": 1983.0,
+    "diff_abs": 150.0,
+    "diff_pct": 8.18
   },
   {
-    "ean": "7790070761002",
-    "nombre": "espumante emilia x 750 ml brut rose",
-    "categoria": "Bebidas",
-    "precio_antes": 11420.0,
-    "precio_hoy": 14161.0,
-    "diff_abs": 2741.0,
-    "diff_pct": 24.0
+    "ean": "7790127789515",
+    "nombre": "salsa vanoli x190cc.soja",
+    "categoria": "Almacen",
+    "precio_antes": 1957.0,
+    "precio_hoy": 2117.0,
+    "diff_abs": 160.0,
+    "diff_pct": 8.18
   },
   {
-    "ean": "7790070761019",
-    "nombre": "espumante emilia x 750 ml dulce",
-    "categoria": "Bebidas",
-    "precio_antes": 11099.0,
-    "precio_hoy": 13763.0,
-    "diff_abs": 2664.0,
-    "diff_pct": 24.0
+    "ean": "7790127000788",
+    "nombre": "salsa de soja vanoli x 1 lt.",
+    "categoria": "Almacen",
+    "precio_antes": 3870.0,
+    "precio_hoy": 4186.0,
+    "diff_abs": 316.0,
+    "diff_pct": 8.17
   },
   {
-    "ean": "7790070760784",
-    "nombre": "vino tinto emilia red blend x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 7266.0,
-    "precio_hoy": 8990.0,
-    "diff_abs": 1724.0,
-    "diff_pct": 23.73
+    "ean": "7790127000757",
+    "nombre": "salsa de soja vanoli x 500 ml.",
+    "categoria": "Almacen",
+    "precio_antes": 2378.0,
+    "precio_hoy": 2572.0,
+    "diff_abs": 194.0,
+    "diff_pct": 8.16
   },
   {
-    "ean": "7790070760760",
-    "nombre": "vino tinto emilia x 750 ml. cabernet sauvingnon",
-    "categoria": "Bebidas",
-    "precio_antes": 7266.0,
-    "precio_hoy": 8990.0,
-    "diff_abs": 1724.0,
-    "diff_pct": 23.73
+    "ean": "7790127781489",
+    "nombre": "chimichurri vanoli x 350 ml. clasico",
+    "categoria": "Almacen",
+    "precio_antes": 2254.0,
+    "precio_hoy": 2438.0,
+    "diff_abs": 184.0,
+    "diff_pct": 8.16
+  },
+  {
+    "ean": "7790127786989",
+    "nombre": "chimichurri vanoli x 350 ml. ahumado",
+    "categoria": "Almacen",
+    "precio_antes": 2254.0,
+    "precio_hoy": 2438.0,
+    "diff_abs": 184.0,
+    "diff_pct": 8.16
+  },
+  {
+    "ean": "7790127000061",
+    "nombre": "salsa inglesa vanoli x 180 ml.",
+    "categoria": "Almacen",
+    "precio_antes": 3151.0,
+    "precio_hoy": 3408.0,
+    "diff_abs": 257.0,
+    "diff_pct": 8.16
+  },
+  {
+    "ean": "7790127784411",
+    "nombre": "salsa vanoli aji suave x 190 ml.",
+    "categoria": "Almacen",
+    "precio_antes": 2589.0,
+    "precio_hoy": 2800.0,
+    "diff_abs": 211.0,
+    "diff_pct": 8.15
+  },
+  {
+    "ean": "7790127780987",
+    "nombre": "chimichurri vanoli x 350 ml. picante",
+    "categoria": "Almacen",
+    "precio_antes": 2379.0,
+    "precio_hoy": 2552.0,
+    "diff_abs": 173.0,
+    "diff_pct": 7.27
   }
 ]

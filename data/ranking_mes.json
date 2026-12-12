@@ -1,16 +1,16 @@
 [
   {
-    "ean": "2029100000008",
-    "nombre": "batata zanahoria x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2016.0,
-    "precio_hoy": 5790.0,
-    "diff_abs": 3774.0,
-    "diff_pct": 187.2
-  },
-  {
     "ean": "2022080000006",
     "nombre": "rucula x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 990.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 101.01
+  },
+  {
+    "ean": "2022010000007",
+    "nombre": "remolacha x paquete",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 990.0,
     "precio_hoy": 1990.0,
@@ -27,13 +27,13 @@
     "diff_pct": 100.4
   },
   {
-    "ean": "2022010000007",
-    "nombre": "remolacha x paquete",
+    "ean": "2020160000007",
+    "nombre": "brocoli x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 990.0,
-    "precio_hoy": 1790.0,
-    "diff_abs": 800.0,
-    "diff_pct": 80.81
+    "precio_antes": 3990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 4000.0,
+    "diff_pct": 100.25
   },
   {
     "ean": "2019960000003",
@@ -43,15 +43,6 @@
     "precio_hoy": 2990.0,
     "diff_abs": 1200.0,
     "diff_pct": 67.04
-  },
-  {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
   },
   {
     "ean": "2021020000007",
@@ -72,13 +63,13 @@
     "diff_pct": 66.89
   },
   {
-    "ean": "2020160000007",
-    "nombre": "brocoli x kg.",
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 60.12
+    "precio_antes": 2990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
   },
   {
     "ean": "7792260000564",
@@ -126,6 +117,15 @@
     "diff_pct": 47.03
   },
   {
+    "ean": "2020970000006",
+    "nombre": "lima x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 6990.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 42.92
+  },
+  {
     "ean": "88850511",
     "nombre": "bowl porcelana blanco volf 10 cm",
     "categoria": "Limpieza",
@@ -135,13 +135,13 @@
     "diff_pct": 41.22
   },
   {
-    "ean": "2022060000002",
-    "nombre": "repollo colorado x kg.",
+    "ean": "2021780000002",
+    "nombre": "perejil x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 500.0,
-    "diff_pct": 33.56
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
   },
   {
     "ean": "7790070761071",
@@ -162,21 +162,21 @@
     "diff_pct": 30.3
   },
   {
-    "ean": "7790398100071",
-    "nombre": "manteca la paulina x 100 gr.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 1655.0,
-    "precio_hoy": 2108.0,
-    "diff_abs": 453.0,
-    "diff_pct": 27.37
+    "ean": "2029100000008",
+    "nombre": "batata zanahoria x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4490.0,
+    "precio_hoy": 5790.0,
+    "diff_abs": 1300.0,
+    "diff_pct": 28.95
   },
   {
-    "ean": "7790717001195",
-    "nombre": "espumante novecento x 750 ml. extra dulce",
-    "categoria": "Bebidas",
-    "precio_antes": 6299.0,
-    "precio_hoy": 8000.0,
-    "diff_abs": 1701.0,
-    "diff_pct": 27.0
+    "ean": "2021410000006",
+    "nombre": "naranja de ombligo x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2190.0,
+    "precio_hoy": 2790.0,
+    "diff_abs": 600.0,
+    "diff_pct": 27.4
   }
 ]
