@@ -45,6 +45,15 @@
     "diff_pct": 67.04
   },
   {
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
+  },
+  {
     "ean": "2021020000007",
     "nombre": "hinojo x kg.",
     "categoria": "Frutas Y Verduras",
@@ -56,15 +65,6 @@
   {
     "ean": "2030920000000",
     "nombre": "puerro x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
-  },
-  {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 4990.0,
@@ -135,8 +135,8 @@
     "diff_pct": 41.22
   },
   {
-    "ean": "2021780000002",
-    "nombre": "perejil x kg.",
+    "ean": "2020570000000",
+    "nombre": "coliflor x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
@@ -171,12 +171,12 @@
     "diff_pct": 28.95
   },
   {
-    "ean": "2021410000006",
-    "nombre": "naranja de ombligo x kilo",
+    "ean": "2020530000002",
+    "nombre": "durazno x kilo",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2190.0,
-    "precio_hoy": 2790.0,
-    "diff_abs": 600.0,
-    "diff_pct": 27.4
+    "precio_antes": 6990.0,
+    "precio_hoy": 8990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 28.61
   }
 ]

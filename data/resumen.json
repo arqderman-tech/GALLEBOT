@@ -1,31 +1,31 @@
 {
-  "fecha": "20261212",
-  "total_productos": 7143,
-  "variacion_dia": 0.05,
+  "fecha": "20261213",
+  "total_productos": 7136,
+  "variacion_dia": 0.0,
   "variacion_7d": 0.72,
-  "variacion_mes": 1.08,
+  "variacion_mes": 1.13,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": -0.05,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 22,
-      "total_productos": 1613
+      "productos_bajaron": 0,
+      "total_productos": 1616
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": 0.11,
-      "productos_subieron": 8,
-      "productos_bajaron": 6,
-      "total_productos": 1239
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 1258
     },
     {
       "categoria": "Congelados",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 249
+      "total_productos": 250
     },
     {
       "categoria": "Limpieza",
@@ -36,112 +36,112 @@
     },
     {
       "categoria": "Cuidado Personal",
-      "variacion_pct_promedio": 0.1,
-      "productos_subieron": 33,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 975
+      "total_productos": 973
     },
     {
       "categoria": "Almacen",
-      "variacion_pct_promedio": 0.1,
-      "productos_subieron": 34,
-      "productos_bajaron": 5,
-      "total_productos": 2109
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 2108
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "2022220000002",
-      "nombre": "tomate redondo x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 2990.0,
-      "precio_hoy": 1990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -33.44
+      "ean": "7790310985830",
+      "nombre": "3ds queso x 85 gr.",
+      "categoria": "Almacen",
+      "precio_antes": 3981.0,
+      "precio_hoy": 3981.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2020100000005",
-      "nombre": "berenjena morada x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 4990.0,
-      "precio_hoy": 3990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -20.04
+      "ean": "7790310985137",
+      "nombre": "3ds queso x143gr.",
+      "categoria": "Almacen",
+      "precio_antes": 5545.0,
+      "precio_hoy": 5545.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2020180000001",
-      "nombre": "calabacita x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 2790.0,
-      "precio_hoy": 2290.0,
-      "diff_abs": -500.0,
-      "diff_pct": -17.92
+      "ean": "7790310985113",
+      "nombre": "3ds sabor queso x 43 gm",
+      "categoria": "Almacen",
+      "precio_antes": 2370.0,
+      "precio_hoy": 2370.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2021540000006",
-      "nombre": "pelon blanco x kilo",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 9990.0,
-      "precio_hoy": 8990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -10.01
+      "ean": "7791728246629",
+      "nombre": "ac. de oliva zuccardi x 500 ml coratina",
+      "categoria": "Almacen",
+      "precio_antes": 24484.0,
+      "precio_hoy": 24484.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2020330000004",
-      "nombre": "cereza x kg",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 11990.0,
-      "precio_hoy": 10990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -8.34
+      "ean": "763571722428",
+      "nombre": "ac.de coco entrenuts x200virg.",
+      "categoria": "Almacen",
+      "precio_antes": 9564.0,
+      "precio_hoy": 9564.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "2021530000009",
-      "nombre": "pelon amarillo x kilo",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 12990.0,
-      "precio_hoy": 11990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -7.7
+      "ean": "7798080520657",
+      "nombre": "ac.ol.l.toscana x250ml.ajo",
+      "categoria": "Almacen",
+      "precio_antes": 10398.0,
+      "precio_hoy": 10398.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "7798131200620",
-      "nombre": "whisky old smuggler anejo x 750 ml.",
-      "categoria": "Bebidas",
-      "precio_antes": 10656.0,
-      "precio_hoy": 10266.0,
-      "diff_abs": -390.0,
-      "diff_pct": -3.66
+      "ean": "7798080520534",
+      "nombre": "ac.ol.l.toscana x250ml.albahac",
+      "categoria": "Almacen",
+      "precio_antes": 10398.0,
+      "precio_hoy": 10398.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "7791200200583",
-      "nombre": "vodka",
-      "categoria": "Bebidas",
-      "precio_antes": 12840.0,
-      "precio_hoy": 12370.0,
-      "diff_abs": -470.0,
-      "diff_pct": -3.66
+      "ean": "7791728246612",
+      "nombre": "ac.ol.zuccardi x250ml.coratina",
+      "categoria": "Almacen",
+      "precio_antes": 14282.0,
+      "precio_hoy": 14282.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "7791200200873",
-      "nombre": "vodka skyy apricot x 700 ml",
-      "categoria": "Bebidas",
-      "precio_antes": 12840.0,
-      "precio_hoy": 12370.0,
-      "diff_abs": -470.0,
-      "diff_pct": -3.66
+      "ean": "7791728246575",
+      "nombre": "ac.ol.zuccardi x250ml.picual",
+      "categoria": "Almacen",
+      "precio_antes": 14282.0,
+      "precio_hoy": 14282.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "ean": "7791200200866",
-      "nombre": "vodka skyy inf x 700 ml raspberry",
-      "categoria": "Bebidas",
-      "precio_antes": 12840.0,
-      "precio_hoy": 12370.0,
-      "diff_abs": -470.0,
-      "diff_pct": -3.66
+      "ean": "7791728241181",
+      "nombre": "ac.ol.zuelo x500ml.bot.intenso",
+      "categoria": "Almacen",
+      "precio_antes": 19077.0,
+      "precio_hoy": 19077.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     }
   ],
-  "productos_subieron_dia": 75,
-  "productos_bajaron_dia": 33,
-  "productos_sin_cambio_dia": 6996
+  "productos_subieron_dia": 0,
+  "productos_bajaron_dia": 0,
+  "productos_sin_cambio_dia": 7124
 }

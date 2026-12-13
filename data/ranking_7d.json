@@ -36,8 +36,8 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "2021780000002",
-    "nombre": "perejil x kg.",
+    "ean": "2020960000009",
+    "nombre": "lechuga repollada x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
@@ -45,8 +45,8 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "2020960000009",
-    "nombre": "lechuga repollada x kg.",
+    "ean": "2021780000002",
+    "nombre": "perejil x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
@@ -90,8 +90,8 @@
     "diff_pct": 27.0
   },
   {
-    "ean": "7790070509079",
-    "nombre": "yerba mate cruz de malta manzanilla x 500 gr.",
+    "ean": "7790070509062",
+    "nombre": "yerba mate cruz de malta boldo y menta x 500 gr.",
     "categoria": "Perfumeria",
     "precio_antes": 2441.0,
     "precio_hoy": 3095.0,
@@ -99,8 +99,8 @@
     "diff_pct": 26.79
   },
   {
-    "ean": "7790070509062",
-    "nombre": "yerba mate cruz de malta boldo y menta x 500 gr.",
+    "ean": "7790070509079",
+    "nombre": "yerba mate cruz de malta manzanilla x 500 gr.",
     "categoria": "Perfumeria",
     "precio_antes": 2441.0,
     "precio_hoy": 3095.0,
@@ -117,8 +117,8 @@
     "diff_pct": 26.31
   },
   {
-    "ean": "7790070764027",
-    "nombre": "cocktail emilia rose x 750 ml.",
+    "ean": "7790070764041",
+    "nombre": "cocktail emilia spritz x 750 ml.",
     "categoria": "Bebidas",
     "precio_antes": 9739.0,
     "precio_hoy": 12301.0,
@@ -144,8 +144,8 @@
     "diff_pct": 26.31
   },
   {
-    "ean": "7790070764041",
-    "nombre": "cocktail emilia spritz x 750 ml.",
+    "ean": "7790070764027",
+    "nombre": "cocktail emilia rose x 750 ml.",
     "categoria": "Bebidas",
     "precio_antes": 9739.0,
     "precio_hoy": 12301.0,
