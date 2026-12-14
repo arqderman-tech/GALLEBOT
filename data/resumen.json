@@ -1,5 +1,5 @@
 {
-  "fecha": "20261213",
+  "fecha": "20261214",
   "total_productos": 7136,
   "variacion_dia": 0.0,
   "variacion_7d": 0.72,
@@ -11,21 +11,21 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 1616
+      "total_productos": 1618
     },
     {
       "categoria": "Frescos",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 1258
+      "total_productos": 1264
     },
     {
       "categoria": "Congelados",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 250
+      "total_productos": 251
     },
     {
       "categoria": "Limpieza",
@@ -46,7 +46,7 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 2108
+      "total_productos": 2111
     }
   ],
   "ranking_baja_dia": [
@@ -143,5 +143,5 @@
   ],
   "productos_subieron_dia": 0,
   "productos_bajaron_dia": 0,
-  "productos_sin_cambio_dia": 7124
+  "productos_sin_cambio_dia": 7136
 }

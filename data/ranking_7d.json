@@ -36,8 +36,8 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "2020960000009",
-    "nombre": "lechuga repollada x kg.",
+    "ean": "2021780000002",
+    "nombre": "perejil x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
@@ -45,8 +45,8 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "2021780000002",
-    "nombre": "perejil x kg.",
+    "ean": "2020960000009",
+    "nombre": "lechuga repollada x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
@@ -90,15 +90,6 @@
     "diff_pct": 27.0
   },
   {
-    "ean": "7790070509062",
-    "nombre": "yerba mate cruz de malta boldo y menta x 500 gr.",
-    "categoria": "Perfumeria",
-    "precio_antes": 2441.0,
-    "precio_hoy": 3095.0,
-    "diff_abs": 654.0,
-    "diff_pct": 26.79
-  },
-  {
     "ean": "7790070509079",
     "nombre": "yerba mate cruz de malta manzanilla x 500 gr.",
     "categoria": "Perfumeria",
@@ -108,8 +99,17 @@
     "diff_pct": 26.79
   },
   {
-    "ean": "7790070764034",
-    "nombre": "cocktail emilia sangria x 750 ml.",
+    "ean": "7790070509062",
+    "nombre": "yerba mate cruz de malta boldo y menta x 500 gr.",
+    "categoria": "Perfumeria",
+    "precio_antes": 2441.0,
+    "precio_hoy": 3095.0,
+    "diff_abs": 654.0,
+    "diff_pct": 26.79
+  },
+  {
+    "ean": "7790070109095",
+    "nombre": "cocltail emilia x 750 ml lima",
     "categoria": "Bebidas",
     "precio_antes": 9739.0,
     "precio_hoy": 12301.0,
@@ -126,17 +126,8 @@
     "diff_pct": 26.31
   },
   {
-    "ean": "7790070109095",
-    "nombre": "cocltail emilia x 750 ml lima",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
-    "ean": "7790070764010",
-    "nombre": "cocktail emilia clarea x 750 ml.",
+    "ean": "7790070764034",
+    "nombre": "cocktail emilia sangria x 750 ml.",
     "categoria": "Bebidas",
     "precio_antes": 9739.0,
     "precio_hoy": 12301.0,
@@ -146,6 +137,15 @@
   {
     "ean": "7790070764027",
     "nombre": "cocktail emilia rose x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070764010",
+    "nombre": "cocktail emilia clarea x 750 ml.",
     "categoria": "Bebidas",
     "precio_antes": 9739.0,
     "precio_hoy": 12301.0,
