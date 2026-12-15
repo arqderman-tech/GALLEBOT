@@ -1,34 +1,52 @@
 [
   {
-    "ean": "2020160000007",
-    "nombre": "brocoli x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3390.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 4600.0,
-    "diff_pct": 135.69
-  },
-  {
     "ean": "2021660000009",
     "nombre": "zapallito redondo x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 790.0,
-    "precio_hoy": 1490.0,
-    "diff_abs": 700.0,
-    "diff_pct": 88.61
+    "precio_hoy": 1990.0,
+    "diff_abs": 1200.0,
+    "diff_pct": 151.9
   },
   {
-    "ean": "2021320000004",
-    "nombre": "melon rocio de miel x kg.",
+    "ean": "2020160000007",
+    "nombre": "brocoli x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
+    "precio_antes": 3390.0,
     "precio_hoy": 5990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 50.13
+    "diff_abs": 2600.0,
+    "diff_pct": 76.7
   },
   {
     "ean": "2020570000000",
     "nombre": "coliflor x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 4190.0,
+    "diff_abs": 1200.0,
+    "diff_pct": 40.13
+  },
+  {
+    "ean": "2021840000003",
+    "nombre": "pimiento verde x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 6990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 40.08
+  },
+  {
+    "ean": "7793551002205",
+    "nombre": "aceto balsamico marvavic x 250 ml.",
+    "categoria": "Almacen",
+    "precio_antes": 7917.0,
+    "precio_hoy": 10663.0,
+    "diff_abs": 2746.0,
+    "diff_pct": 34.68
+  },
+  {
+    "ean": "2020960000009",
+    "nombre": "lechuga repollada x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
@@ -45,13 +63,22 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "2020960000009",
-    "nombre": "lechuga repollada x kg.",
+    "ean": "2020120000009",
+    "nombre": "berengena negra x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
     "diff_abs": 1000.0,
     "diff_pct": 33.44
+  },
+  {
+    "ean": "2021820000009",
+    "nombre": "pimiento rojo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 33.39
   },
   {
     "ean": "2020970000006",
@@ -70,15 +97,6 @@
     "precio_hoy": 25175.0,
     "diff_abs": 5859.0,
     "diff_pct": 30.33
-  },
-  {
-    "ean": "2022090000003",
-    "nombre": "sandia x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 990.0,
-    "precio_hoy": 1290.0,
-    "diff_abs": 300.0,
-    "diff_pct": 30.3
   },
   {
     "ean": "7790717001195",
@@ -108,24 +126,6 @@
     "diff_pct": 26.79
   },
   {
-    "ean": "7790070109095",
-    "nombre": "cocltail emilia x 750 ml lima",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
-    "ean": "7790070764041",
-    "nombre": "cocktail emilia spritz x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
     "ean": "7790070764034",
     "nombre": "cocktail emilia sangria x 750 ml.",
     "categoria": "Bebidas",
@@ -135,8 +135,26 @@
     "diff_pct": 26.31
   },
   {
+    "ean": "7790070109095",
+    "nombre": "cocltail emilia x 750 ml lima",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
     "ean": "7790070764027",
     "nombre": "cocktail emilia rose x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 9739.0,
+    "precio_hoy": 12301.0,
+    "diff_abs": 2562.0,
+    "diff_pct": 26.31
+  },
+  {
+    "ean": "7790070764041",
+    "nombre": "cocktail emilia spritz x 750 ml.",
     "categoria": "Bebidas",
     "precio_antes": 9739.0,
     "precio_hoy": 12301.0,
@@ -160,23 +178,5 @@
     "precio_hoy": 2463.0,
     "diff_abs": 512.0,
     "diff_pct": 26.24
-  },
-  {
-    "ean": "7790070412171",
-    "nombre": "arroz maximo largo fino x 500 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 1020.0,
-    "precio_hoy": 1286.0,
-    "diff_abs": 266.0,
-    "diff_pct": 26.08
-  },
-  {
-    "ean": "2019900000001",
-    "nombre": "ajies x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 25.06
   }
 ]

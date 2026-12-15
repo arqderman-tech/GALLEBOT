@@ -1,182 +1,182 @@
 [
   {
-    "ean": "7790310985830",
-    "nombre": "3ds queso x 85 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 3981.0,
-    "precio_hoy": 3981.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2021840000003",
+    "nombre": "pimiento verde x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 6990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 40.08
   },
   {
-    "ean": "7790310985137",
-    "nombre": "3ds queso x143gr.",
-    "categoria": "Almacen",
-    "precio_antes": 5545.0,
-    "precio_hoy": 5545.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2022220000002",
+    "nombre": "tomate redondo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1990.0,
+    "precio_hoy": 2690.0,
+    "diff_abs": 700.0,
+    "diff_pct": 35.18
   },
   {
-    "ean": "7790310985113",
-    "nombre": "3ds sabor queso x 43 gm",
+    "ean": "7793551002205",
+    "nombre": "aceto balsamico marvavic x 250 ml.",
     "categoria": "Almacen",
-    "precio_antes": 2370.0,
-    "precio_hoy": 2370.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "precio_antes": 7917.0,
+    "precio_hoy": 10663.0,
+    "diff_abs": 2746.0,
+    "diff_pct": 34.68
   },
   {
-    "ean": "7791728246629",
-    "nombre": "ac. de oliva zuccardi x 500 ml coratina",
-    "categoria": "Almacen",
-    "precio_antes": 24484.0,
-    "precio_hoy": 24484.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2021660000009",
+    "nombre": "zapallito redondo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1490.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 500.0,
+    "diff_pct": 33.56
   },
   {
-    "ean": "763571722428",
-    "nombre": "ac.de coco entrenuts x200virg.",
-    "categoria": "Almacen",
-    "precio_antes": 9564.0,
-    "precio_hoy": 9564.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2020120000009",
+    "nombre": "berengena negra x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
   },
   {
-    "ean": "7798080520657",
-    "nombre": "ac.ol.l.toscana x250ml.ajo",
-    "categoria": "Almacen",
-    "precio_antes": 10398.0,
-    "precio_hoy": 10398.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2021820000009",
+    "nombre": "pimiento rojo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 33.39
   },
   {
-    "ean": "7798080520534",
-    "nombre": "ac.ol.l.toscana x250ml.albahac",
-    "categoria": "Almacen",
-    "precio_antes": 10398.0,
-    "precio_hoy": 10398.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2023990000001",
+    "nombre": "sesos x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 4418.0,
+    "precio_hoy": 5080.0,
+    "diff_abs": 662.0,
+    "diff_pct": 14.98
   },
   {
-    "ean": "7791728246612",
-    "nombre": "ac.ol.zuccardi x250ml.coratina",
+    "ean": "7793551002212",
+    "nombre": "aceite de oliva marvavic extra virgen x 500 ml.",
     "categoria": "Almacen",
-    "precio_antes": 14282.0,
-    "precio_hoy": 14282.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "precio_antes": 18802.0,
+    "precio_hoy": 21517.0,
+    "diff_abs": 2715.0,
+    "diff_pct": 14.44
   },
   {
-    "ean": "7791728246575",
-    "nombre": "ac.ol.zuccardi x250ml.picual",
+    "ean": "7793551002175",
+    "nombre": "lupinos en salmuera marvavic x 180 gr.",
     "categoria": "Almacen",
-    "precio_antes": 14282.0,
-    "precio_hoy": 14282.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "precio_antes": 2229.0,
+    "precio_hoy": 2529.0,
+    "diff_abs": 300.0,
+    "diff_pct": 13.46
   },
   {
-    "ean": "7791728241181",
-    "nombre": "ac.ol.zuelo x500ml.bot.intenso",
-    "categoria": "Almacen",
-    "precio_antes": 19077.0,
-    "precio_hoy": 19077.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2023850000004",
+    "nombre": "chinchulines x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 8840.0,
+    "precio_hoy": 9945.0,
+    "diff_abs": 1105.0,
+    "diff_pct": 12.5
   },
   {
-    "ean": "7791675909684",
-    "nombre": "acaitunas castell verde x 80 gr sabor picante",
+    "ean": "7793551000539",
+    "nombre": "antipasto vegetal en aceite marvavic x 250 gr.",
     "categoria": "Almacen",
-    "precio_antes": 2759.0,
-    "precio_hoy": 2759.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "precio_antes": 8403.0,
+    "precio_hoy": 9446.0,
+    "diff_abs": 1043.0,
+    "diff_pct": 12.41
   },
   {
-    "ean": "7791675908984",
-    "nombre": "acaitunas castell verdes x 100 gr sabor ahumado",
-    "categoria": "Almacen",
-    "precio_antes": 2678.0,
-    "precio_hoy": 2678.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7790360967701",
+    "nombre": "hamb.swift casera 2x120gr.",
+    "categoria": "Congelados",
+    "precio_antes": 7038.0,
+    "precio_hoy": 7880.0,
+    "diff_abs": 842.0,
+    "diff_pct": 11.96
   },
   {
-    "ean": "7791675909738",
-    "nombre": "acaitunas castell verdes x 130 gr descarozadas xl",
-    "categoria": "Almacen",
-    "precio_antes": 3534.0,
-    "precio_hoy": 3534.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2025750000009",
+    "nombre": "bofe x kilo",
+    "categoria": "Carniceria",
+    "precio_antes": 1957.0,
+    "precio_hoy": 2185.0,
+    "diff_abs": 228.0,
+    "diff_pct": 11.65
   },
   {
-    "ean": "41331014922",
-    "nombre": "acaitunas goya x 149 gm con pimiento picante",
+    "ean": "7793551000447",
+    "nombre": "berenjenas en escabeche marvavic x 250 gr.",
     "categoria": "Almacen",
-    "precio_antes": 10757.0,
-    "precio_hoy": 10757.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "precio_antes": 8607.0,
+    "precio_hoy": 9590.0,
+    "diff_abs": 983.0,
+    "diff_pct": 11.42
   },
   {
-    "ean": "7790580160807",
-    "nombre": "aceite arcor x900ml.maiz",
+    "ean": "7793551000362",
+    "nombre": "pepinillos en vinagre marvavic x 200 gr.",
     "categoria": "Almacen",
-    "precio_antes": 5911.0,
-    "precio_hoy": 5911.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "precio_antes": 5308.0,
+    "precio_hoy": 5914.0,
+    "diff_abs": 606.0,
+    "diff_pct": 11.42
   },
   {
-    "ean": "7790070225023",
-    "nombre": "aceite cocinero mezcla x1.5lt.",
+    "ean": "7793551000188",
+    "nombre": "aceitunas negras en salmuera marvavic x 200 gr.",
     "categoria": "Almacen",
-    "precio_antes": 5891.0,
-    "precio_hoy": 5891.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "precio_antes": 5797.0,
+    "precio_hoy": 6458.0,
+    "diff_abs": 661.0,
+    "diff_pct": 11.4
   },
   {
-    "ean": "7790070104311",
-    "nombre": "aceite cocinero oliva puro x 900 ml",
-    "categoria": "Almacen",
-    "precio_antes": 20078.0,
-    "precio_hoy": 20078.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7790360980618",
+    "nombre": "hamburguesa swift x-trema x 185 gr.",
+    "categoria": "Congelados",
+    "precio_antes": 5245.0,
+    "precio_hoy": 5828.0,
+    "diff_abs": 583.0,
+    "diff_pct": 11.12
   },
   {
-    "ean": "7790070231604",
-    "nombre": "aceite cocinero olivay girasol x 1.5 litros",
-    "categoria": "Almacen",
-    "precio_antes": 9336.0,
-    "precio_hoy": 9336.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7790360989192",
+    "nombre": "papas congeladas swift tradicional x 700 gr.",
+    "categoria": "Congelados",
+    "precio_antes": 6000.0,
+    "precio_hoy": 6648.0,
+    "diff_abs": 648.0,
+    "diff_pct": 10.8
   },
   {
-    "ean": "7790070265142",
-    "nombre": "aceite cocinero puro de oliva x 500 ml",
+    "ean": "7793551001505",
+    "nombre": "pickles en vinagre marvavic x 150 gr.",
     "categoria": "Almacen",
-    "precio_antes": 11502.0,
-    "precio_hoy": 11502.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "precio_antes": 2733.0,
+    "precio_hoy": 3019.0,
+    "diff_abs": 286.0,
+    "diff_pct": 10.46
   },
   {
-    "ean": "7790070231598",
-    "nombre": "aceite cocinero x900 ml oliva y girasol",
+    "ean": "7793551002168",
+    "nombre": "lupinos en salmuera marvavic x 100 gr.",
     "categoria": "Almacen",
-    "precio_antes": 5809.0,
-    "precio_hoy": 5809.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "precio_antes": 1675.0,
+    "precio_hoy": 1849.0,
+    "diff_abs": 174.0,
+    "diff_pct": 10.39
   }
 ]

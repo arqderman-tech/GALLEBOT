@@ -27,15 +27,6 @@
     "diff_pct": 100.4
   },
   {
-    "ean": "2020160000007",
-    "nombre": "brocoli x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 4000.0,
-    "diff_pct": 100.25
-  },
-  {
     "ean": "2019960000003",
     "nombre": "albahaca x paquete",
     "categoria": "Frutas Y Verduras",
@@ -45,8 +36,8 @@
     "diff_pct": 67.04
   },
   {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
+    "ean": "2021020000007",
+    "nombre": "hinojo x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 4990.0,
@@ -54,8 +45,8 @@
     "diff_pct": 66.89
   },
   {
-    "ean": "2021020000007",
-    "nombre": "hinojo x kg.",
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 4990.0,
@@ -70,6 +61,15 @@
     "precio_hoy": 4990.0,
     "diff_abs": 2000.0,
     "diff_pct": 66.89
+  },
+  {
+    "ean": "2021820000009",
+    "nombre": "pimiento rojo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 60.12
   },
   {
     "ean": "7792260000564",
@@ -97,6 +97,15 @@
     "precio_hoy": 1490.0,
     "diff_abs": 500.0,
     "diff_pct": 50.51
+  },
+  {
+    "ean": "2020160000007",
+    "nombre": "brocoli x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 5990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 50.13
   },
   {
     "ean": "7790079025655",
@@ -139,44 +148,35 @@
     "nombre": "coliflor x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 33.44
+    "precio_hoy": 4190.0,
+    "diff_abs": 1200.0,
+    "diff_pct": 40.13
   },
   {
-    "ean": "7790070761071",
-    "nombre": "espumante nieto senetiner x 750 ml grand cuvee extra brut",
-    "categoria": "Bebidas",
-    "precio_antes": 19316.0,
-    "precio_hoy": 25175.0,
-    "diff_abs": 5859.0,
-    "diff_pct": 30.33
-  },
-  {
-    "ean": "8501110080248",
-    "nombre": "ron havana club x750ml.3anos",
-    "categoria": "Bebidas",
-    "precio_antes": 18132.0,
-    "precio_hoy": 23626.0,
-    "diff_abs": 5494.0,
-    "diff_pct": 30.3
-  },
-  {
-    "ean": "2029100000008",
-    "nombre": "batata zanahoria x kilo",
+    "ean": "2021840000003",
+    "nombre": "pimiento verde x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 4490.0,
-    "precio_hoy": 5790.0,
-    "diff_abs": 1300.0,
-    "diff_pct": 28.95
-  },
-  {
-    "ean": "2020530000002",
-    "nombre": "durazno x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 6990.0,
-    "precio_hoy": 8990.0,
+    "precio_antes": 4990.0,
+    "precio_hoy": 6990.0,
     "diff_abs": 2000.0,
-    "diff_pct": 28.61
+    "diff_pct": 40.08
+  },
+  {
+    "ean": "2023990000001",
+    "nombre": "sesos x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 3755.0,
+    "precio_hoy": 5080.0,
+    "diff_abs": 1325.0,
+    "diff_pct": 35.29
+  },
+  {
+    "ean": "7793551002205",
+    "nombre": "aceto balsamico marvavic x 250 ml.",
+    "categoria": "Almacen",
+    "precio_antes": 7917.0,
+    "precio_hoy": 10663.0,
+    "diff_abs": 2746.0,
+    "diff_pct": 34.68
   }
 ]
