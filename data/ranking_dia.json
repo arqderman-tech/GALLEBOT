@@ -1,5 +1,14 @@
 [
   {
+    "ean": "2022220000002",
+    "nombre": "tomate redondo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2690.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1300.0,
+    "diff_pct": 48.33
+  },
+  {
     "ean": "2020890000001",
     "nombre": "kiwi x kg.",
     "categoria": "Frutas Y Verduras",
@@ -9,92 +18,56 @@
     "diff_pct": 33.37
   },
   {
-    "ean": "2022220000002",
-    "nombre": "tomate redondo x kg.",
+    "ean": "2020180000001",
+    "nombre": "calabacita x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2690.0,
-    "precio_hoy": 3390.0,
+    "precio_antes": 2290.0,
+    "precio_hoy": 2990.0,
     "diff_abs": 700.0,
-    "diff_pct": 26.02
+    "diff_pct": 30.57
   },
   {
-    "ean": "7798151771414",
-    "nombre": "queso untable tremblay x 180 gm sabor finas hierbas",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2453.0,
-    "precio_hoy": 2453.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2020980000003",
+    "nombre": "limones x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3590.0,
+    "diff_abs": 600.0,
+    "diff_pct": 20.07
   },
   {
-    "ean": "7794080001516",
-    "nombre": "ravioles la morocha x 1 kg. espinaca y pollo",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 6612.0,
-    "precio_hoy": 6612.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 5990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 20.04
   },
   {
-    "ean": "7794080001523",
-    "nombre": "ravioles la morocha x 1 kg. cuatro quesos",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 6612.0,
-    "precio_hoy": 6612.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2021820000009",
+    "nombre": "pimiento rojo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 7990.0,
+    "precio_hoy": 8990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 12.52
   },
   {
-    "ean": "2017360000005",
-    "nombre": "queso sardo la paulina x kg.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 32806.0,
-    "precio_hoy": 32806.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "2021890000008",
+    "nombre": "portobello x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 31490.0,
+    "precio_hoy": 33290.0,
+    "diff_abs": 1800.0,
+    "diff_pct": 5.72
   },
   {
-    "ean": "2026780000007",
-    "nombre": "queso sardo la paulina trozado x kilo",
+    "ean": "2010760000002",
+    "nombre": "queso tybo cab los espinillos x kilo",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 40507.0,
-    "precio_hoy": 40507.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
-  },
-  {
-    "ean": "2025800000003",
-    "nombre": "queso sardo ilolay x kg.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 40291.0,
-    "precio_hoy": 40291.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
-  },
-  {
-    "ean": "2010930000009",
-    "nombre": "queso sardo fraccionado cab los espinillos x kilo",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 19645.0,
-    "precio_hoy": 19645.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
-  },
-  {
-    "ean": "2010940000006",
-    "nombre": "queso sardo est cab los espinillos x kilo",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 21830.0,
-    "precio_hoy": 21830.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
-  },
-  {
-    "ean": "2011640000006",
-    "nombre": "queso sardo canut x kg.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 34761.0,
-    "precio_hoy": 34761.0,
+    "precio_antes": 17515.0,
+    "precio_hoy": 17515.0,
     "diff_abs": 0.0,
     "diff_pct": 0.0
   },
@@ -108,38 +81,29 @@
     "diff_pct": 0.0
   },
   {
-    "ean": "2017380000009",
-    "nombre": "queso tybo descremado la paulina x kg.",
+    "ean": "2011950000000",
+    "nombre": "queso tybo alloa x kilo ahumado",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 17786.0,
-    "precio_hoy": 17786.0,
+    "precio_antes": 28214.0,
+    "precio_hoy": 28214.0,
     "diff_abs": 0.0,
     "diff_pct": 0.0
   },
   {
-    "ean": "7794990184491",
-    "nombre": "queso untable ricrem clasico x 180 gr",
+    "ean": "2010620000005",
+    "nombre": "queso tremblay por salut light x kilo",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 1821.0,
-    "precio_hoy": 1821.0,
+    "precio_antes": 16847.0,
+    "precio_hoy": 16847.0,
     "diff_abs": 0.0,
     "diff_pct": 0.0
   },
   {
-    "ean": "7798060854475",
-    "nombre": "queso untable patagonia x 290 gr clasico",
+    "ean": "7798151771391",
+    "nombre": "queso untable tremblay x 180 gm cheddar",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 3172.0,
-    "precio_hoy": 3172.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
-  },
-  {
-    "ean": "7798151771421",
-    "nombre": "queso untable tremblay x 180 gm sabor jamon",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2453.0,
-    "precio_hoy": 2453.0,
+    "precio_antes": 2452.5,
+    "precio_hoy": 2452.5,
     "diff_abs": 0.0,
     "diff_pct": 0.0
   },
@@ -153,17 +117,53 @@
     "diff_pct": 0.0
   },
   {
-    "ean": "7798060854352",
-    "nombre": "queso untable patagonia  x 180 gm light",
+    "ean": "7798151771421",
+    "nombre": "queso untable tremblay x 180 gm sabor jamon",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2221.0,
-    "precio_hoy": 2221.0,
+    "precio_antes": 2453.0,
+    "precio_hoy": 2453.0,
     "diff_abs": 0.0,
     "diff_pct": 0.0
   },
   {
-    "ean": "7793913013634",
-    "nombre": "queso untable neufchatel x 180 gr. salame",
+    "ean": "7798151771414",
+    "nombre": "queso untable tremblay x 180 gm sabor finas hierbas",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2453.0,
+    "precio_hoy": 2453.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7798151771407",
+    "nombre": "queso untable tremblay x 180 gm sabor clasico",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2453.0,
+    "precio_hoy": 2453.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7798151771445",
+    "nombre": "queso untable tremblay x 180 gm por salut",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2453.0,
+    "precio_hoy": 2453.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7798151771384",
+    "nombre": "queso untable tremblay sabor queso azul x 180gm",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2453.0,
+    "precio_hoy": 2453.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7793913013658",
+    "nombre": "queso untable tregar x 180 gr. cheddar",
     "categoria": "Lacteos Y Frescos",
     "precio_antes": 3000.0,
     "precio_hoy": 3000.0,
@@ -171,11 +171,11 @@
     "diff_pct": 0.0
   },
   {
-    "ean": "2015510000004",
-    "nombre": "queso sardo paladini x kg.",
+    "ean": "7794820903094",
+    "nombre": "queso untable milkaut crematto balance x 285 gr.",
     "categoria": "Lacteos Y Frescos",
-    "precio_antes": 39230.0,
-    "precio_hoy": 39230.0,
+    "precio_antes": 4712.0,
+    "precio_hoy": 4712.0,
     "diff_abs": 0.0,
     "diff_pct": 0.0
   }

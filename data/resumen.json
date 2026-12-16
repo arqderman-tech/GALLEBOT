@@ -1,9 +1,9 @@
 {
   "fecha": "20261216",
-  "total_productos": 7089,
-  "variacion_dia": -0.02,
-  "variacion_7d": 0.81,
-  "variacion_mes": 1.28,
+  "total_productos": 7103,
+  "variacion_dia": 0.0,
+  "variacion_7d": 0.83,
+  "variacion_mes": 1.3,
   "variacion_anio": null,
   "categorias_dia": [
     {
@@ -11,13 +11,13 @@
       "variacion_pct_promedio": -0.03,
       "productos_subieron": 0,
       "productos_bajaron": 40,
-      "total_productos": 1605
+      "total_productos": 1609
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": -0.08,
-      "productos_subieron": 2,
-      "productos_bajaron": 9,
+      "variacion_pct_promedio": 0.07,
+      "productos_subieron": 7,
+      "productos_bajaron": 6,
       "total_productos": 1255
     },
     {
@@ -50,24 +50,6 @@
     }
   ],
   "ranking_baja_dia": [
-    {
-      "ean": "2022060000002",
-      "nombre": "repollo colorado x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 1990.0,
-      "precio_hoy": 1190.0,
-      "diff_abs": -800.0,
-      "diff_pct": -40.2
-    },
-    {
-      "ean": "2022040000008",
-      "nombre": "repollo blanco x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 1490.0,
-      "precio_hoy": 990.0,
-      "diff_abs": -500.0,
-      "diff_pct": -33.56
-    },
     {
       "ean": "2020290000007",
       "nombre": "cebolla blanca x kg.",
@@ -132,16 +114,34 @@
       "diff_pct": -6.68
     },
     {
-      "ean": "2020960000009",
-      "nombre": "lechuga repollada x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 3990.0,
-      "precio_hoy": 3790.0,
-      "diff_abs": -200.0,
-      "diff_pct": -5.01
+      "ean": "7790975001494",
+      "nombre": "vino terrazas reserva cabernet sauvignon x 750 ml.",
+      "categoria": "Bebidas",
+      "precio_antes": 20743.0,
+      "precio_hoy": 20520.0,
+      "diff_abs": -223.0,
+      "diff_pct": -1.08
+    },
+    {
+      "ean": "7790975017013",
+      "nombre": "vino tinto altos del plata malbec x 750 ml.",
+      "categoria": "Bebidas",
+      "precio_antes": 11376.0,
+      "precio_hoy": 11253.0,
+      "diff_abs": -123.0,
+      "diff_pct": -1.08
+    },
+    {
+      "ean": "7790975195674",
+      "nombre": "vino terrazas reserva x 750 ml cafernet franc",
+      "categoria": "Bebidas",
+      "precio_antes": 20743.0,
+      "precio_hoy": 20520.0,
+      "diff_abs": -223.0,
+      "diff_pct": -1.08
     }
   ],
-  "productos_subieron_dia": 2,
-  "productos_bajaron_dia": 50,
-  "productos_sin_cambio_dia": 7018
+  "productos_subieron_dia": 7,
+  "productos_bajaron_dia": 47,
+  "productos_sin_cambio_dia": 7020
 }

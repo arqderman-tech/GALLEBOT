@@ -22,9 +22,9 @@
     "nombre": "lechuga de hoja x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
+    "precio_hoy": 5990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 100.33
   },
   {
     "ean": "2021020000007",
@@ -70,6 +70,15 @@
     "precio_hoy": 1490.0,
     "diff_abs": 500.0,
     "diff_pct": 50.51
+  },
+  {
+    "ean": "2021820000009",
+    "nombre": "pimiento rojo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 8990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 50.08
   },
   {
     "ean": "7790079025655",
@@ -142,15 +151,6 @@
     "precio_hoy": 1990.0,
     "diff_abs": 500.0,
     "diff_pct": 33.56
-  },
-  {
-    "ean": "2021820000009",
-    "nombre": "pimiento rojo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 33.39
   },
   {
     "ean": "7790070761071",
