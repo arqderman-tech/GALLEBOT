@@ -1,182 +1,182 @@
 [
   {
-    "ean": "2021840000003",
-    "nombre": "pimiento verde x kg.",
+    "ean": "2020890000001",
+    "nombre": "kiwi x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 6990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 40.08
+    "precio_antes": 8990.0,
+    "precio_hoy": 11990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 33.37
   },
   {
     "ean": "2022220000002",
     "nombre": "tomate redondo x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 1990.0,
-    "precio_hoy": 2690.0,
+    "precio_antes": 2690.0,
+    "precio_hoy": 3390.0,
     "diff_abs": 700.0,
-    "diff_pct": 35.18
+    "diff_pct": 26.02
   },
   {
-    "ean": "7793551002205",
-    "nombre": "aceto balsamico marvavic x 250 ml.",
-    "categoria": "Almacen",
-    "precio_antes": 7917.0,
-    "precio_hoy": 10663.0,
-    "diff_abs": 2746.0,
-    "diff_pct": 34.68
+    "ean": "7798151771414",
+    "nombre": "queso untable tremblay x 180 gm sabor finas hierbas",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2453.0,
+    "precio_hoy": 2453.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "2021660000009",
-    "nombre": "zapallito redondo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 500.0,
-    "diff_pct": 33.56
+    "ean": "7794080001516",
+    "nombre": "ravioles la morocha x 1 kg. espinaca y pollo",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 6612.0,
+    "precio_hoy": 6612.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "2020120000009",
-    "nombre": "berengena negra x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 33.44
+    "ean": "7794080001523",
+    "nombre": "ravioles la morocha x 1 kg. cuatro quesos",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 6612.0,
+    "precio_hoy": 6612.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "2021820000009",
-    "nombre": "pimiento rojo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 33.39
+    "ean": "2017360000005",
+    "nombre": "queso sardo la paulina x kg.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 32806.0,
+    "precio_hoy": 32806.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "2023990000001",
-    "nombre": "sesos x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 4418.0,
-    "precio_hoy": 5080.0,
-    "diff_abs": 662.0,
-    "diff_pct": 14.98
+    "ean": "2026780000007",
+    "nombre": "queso sardo la paulina trozado x kilo",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 40507.0,
+    "precio_hoy": 40507.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7793551002212",
-    "nombre": "aceite de oliva marvavic extra virgen x 500 ml.",
-    "categoria": "Almacen",
-    "precio_antes": 18802.0,
-    "precio_hoy": 21517.0,
-    "diff_abs": 2715.0,
-    "diff_pct": 14.44
+    "ean": "2025800000003",
+    "nombre": "queso sardo ilolay x kg.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 40291.0,
+    "precio_hoy": 40291.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7793551002175",
-    "nombre": "lupinos en salmuera marvavic x 180 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 2229.0,
-    "precio_hoy": 2529.0,
-    "diff_abs": 300.0,
-    "diff_pct": 13.46
+    "ean": "2010930000009",
+    "nombre": "queso sardo fraccionado cab los espinillos x kilo",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 19645.0,
+    "precio_hoy": 19645.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "2023850000004",
-    "nombre": "chinchulines x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 8840.0,
-    "precio_hoy": 9945.0,
-    "diff_abs": 1105.0,
-    "diff_pct": 12.5
+    "ean": "2010940000006",
+    "nombre": "queso sardo est cab los espinillos x kilo",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 21830.0,
+    "precio_hoy": 21830.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7793551000539",
-    "nombre": "antipasto vegetal en aceite marvavic x 250 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 8403.0,
-    "precio_hoy": 9446.0,
-    "diff_abs": 1043.0,
-    "diff_pct": 12.41
+    "ean": "2011640000006",
+    "nombre": "queso sardo canut x kg.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 34761.0,
+    "precio_hoy": 34761.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7790360967701",
-    "nombre": "hamb.swift casera 2x120gr.",
-    "categoria": "Congelados",
-    "precio_antes": 7038.0,
-    "precio_hoy": 7880.0,
-    "diff_abs": 842.0,
-    "diff_pct": 11.96
+    "ean": "2019870000001",
+    "nombre": "queso tybo ilolay x kg.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 18330.0,
+    "precio_hoy": 18330.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "2025750000009",
-    "nombre": "bofe x kilo",
-    "categoria": "Carniceria",
-    "precio_antes": 1957.0,
-    "precio_hoy": 2185.0,
-    "diff_abs": 228.0,
-    "diff_pct": 11.65
+    "ean": "2017380000009",
+    "nombre": "queso tybo descremado la paulina x kg.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 17786.0,
+    "precio_hoy": 17786.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7793551000447",
-    "nombre": "berenjenas en escabeche marvavic x 250 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 8607.0,
-    "precio_hoy": 9590.0,
-    "diff_abs": 983.0,
-    "diff_pct": 11.42
+    "ean": "7794990184491",
+    "nombre": "queso untable ricrem clasico x 180 gr",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 1821.0,
+    "precio_hoy": 1821.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7793551000362",
-    "nombre": "pepinillos en vinagre marvavic x 200 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 5308.0,
-    "precio_hoy": 5914.0,
-    "diff_abs": 606.0,
-    "diff_pct": 11.42
+    "ean": "7798060854475",
+    "nombre": "queso untable patagonia x 290 gr clasico",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 3172.0,
+    "precio_hoy": 3172.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7793551000188",
-    "nombre": "aceitunas negras en salmuera marvavic x 200 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 5797.0,
-    "precio_hoy": 6458.0,
-    "diff_abs": 661.0,
-    "diff_pct": 11.4
+    "ean": "7798151771421",
+    "nombre": "queso untable tremblay x 180 gm sabor jamon",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2453.0,
+    "precio_hoy": 2453.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7790360980618",
-    "nombre": "hamburguesa swift x-trema x 185 gr.",
-    "categoria": "Congelados",
-    "precio_antes": 5245.0,
-    "precio_hoy": 5828.0,
-    "diff_abs": 583.0,
-    "diff_pct": 11.12
+    "ean": "7798060854345",
+    "nombre": "queso untable patagonia x 180 gm clasico",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2221.0,
+    "precio_hoy": 2221.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7790360989192",
-    "nombre": "papas congeladas swift tradicional x 700 gr.",
-    "categoria": "Congelados",
-    "precio_antes": 6000.0,
-    "precio_hoy": 6648.0,
-    "diff_abs": 648.0,
-    "diff_pct": 10.8
+    "ean": "7798060854352",
+    "nombre": "queso untable patagonia  x 180 gm light",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2221.0,
+    "precio_hoy": 2221.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7793551001505",
-    "nombre": "pickles en vinagre marvavic x 150 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 2733.0,
-    "precio_hoy": 3019.0,
-    "diff_abs": 286.0,
-    "diff_pct": 10.46
+    "ean": "7793913013634",
+    "nombre": "queso untable neufchatel x 180 gr. salame",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 3000.0,
+    "precio_hoy": 3000.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7793551002168",
-    "nombre": "lupinos en salmuera marvavic x 100 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 1675.0,
-    "precio_hoy": 1849.0,
-    "diff_abs": 174.0,
-    "diff_pct": 10.39
+    "ean": "2015510000004",
+    "nombre": "queso sardo paladini x kg.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 39230.0,
+    "precio_hoy": 39230.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   }
 ]

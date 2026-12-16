@@ -1,147 +1,147 @@
 {
-  "fecha": "20261215",
-  "total_productos": 7126,
-  "variacion_dia": 0.15,
-  "variacion_7d": 0.83,
-  "variacion_mes": 1.31,
+  "fecha": "20261216",
+  "total_productos": 7089,
+  "variacion_dia": -0.02,
+  "variacion_7d": 0.81,
+  "variacion_mes": 1.28,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": 0.03,
-      "productos_subieron": 45,
-      "productos_bajaron": 0,
-      "total_productos": 1616
+      "variacion_pct_promedio": -0.03,
+      "productos_subieron": 0,
+      "productos_bajaron": 40,
+      "total_productos": 1605
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": 0.11,
-      "productos_subieron": 23,
-      "productos_bajaron": 11,
-      "total_productos": 1262
+      "variacion_pct_promedio": -0.08,
+      "productos_subieron": 2,
+      "productos_bajaron": 9,
+      "total_productos": 1255
     },
     {
       "categoria": "Congelados",
-      "variacion_pct_promedio": 0.15,
-      "productos_subieron": 13,
-      "productos_bajaron": 8,
-      "total_productos": 251
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 249
     },
     {
       "categoria": "Limpieza",
-      "variacion_pct_promedio": 0.17,
-      "productos_subieron": 16,
-      "productos_bajaron": 0,
+      "variacion_pct_promedio": -0.01,
+      "productos_subieron": 0,
+      "productos_bajaron": 1,
       "total_productos": 917
     },
     {
       "categoria": "Cuidado Personal",
-      "variacion_pct_promedio": 0.02,
-      "productos_subieron": 3,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 972
+      "total_productos": 963
     },
     {
       "categoria": "Almacen",
-      "variacion_pct_promedio": 0.33,
-      "productos_subieron": 106,
-      "productos_bajaron": 4,
-      "total_productos": 2100
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 2081
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "2021680000003",
-      "nombre": "zapallo brasilero x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 3490.0,
-      "precio_hoy": 2490.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -28.65
-    },
-    {
-      "ean": "2021860000007",
-      "nombre": "pomelo blanco x kg.",
+      "ean": "2022060000002",
+      "nombre": "repollo colorado x kg.",
       "categoria": "Frutas Y Verduras",
       "precio_antes": 1990.0,
-      "precio_hoy": 1490.0,
+      "precio_hoy": 1190.0,
+      "diff_abs": -800.0,
+      "diff_pct": -40.2
+    },
+    {
+      "ean": "2022040000008",
+      "nombre": "repollo blanco x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 1490.0,
+      "precio_hoy": 990.0,
       "diff_abs": -500.0,
-      "diff_pct": -25.13
+      "diff_pct": -33.56
+    },
+    {
+      "ean": "2020290000007",
+      "nombre": "cebolla blanca x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 4490.0,
+      "precio_hoy": 3490.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -22.27
+    },
+    {
+      "ean": "2021880000001",
+      "nombre": "pomelo sanguineo x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 2490.0,
+      "precio_hoy": 1990.0,
+      "diff_abs": -500.0,
+      "diff_pct": -20.08
     },
     {
       "ean": "2020160000007",
       "nombre": "brocoli x kg.",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 7990.0,
-      "precio_hoy": 5990.0,
-      "diff_abs": -2000.0,
-      "diff_pct": -25.03
-    },
-    {
-      "ean": "2020270000003",
-      "nombre": "cebolla x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 2390.0,
-      "precio_hoy": 1990.0,
-      "diff_abs": -400.0,
-      "diff_pct": -16.74
-    },
-    {
-      "ean": "2020980000003",
-      "nombre": "limones x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 3490.0,
-      "precio_hoy": 2990.0,
-      "diff_abs": -500.0,
-      "diff_pct": -14.33
-    },
-    {
-      "ean": "2025610000002",
-      "nombre": "puchero especial osobuco ternera x kg.",
-      "categoria": "Carniceria",
-      "precio_antes": 11000.0,
-      "precio_hoy": 10000.0,
+      "precio_antes": 5990.0,
+      "precio_hoy": 4990.0,
       "diff_abs": -1000.0,
-      "diff_pct": -9.09
+      "diff_pct": -16.69
     },
     {
-      "ean": "2025530000007",
-      "nombre": "picada ternera x kg.",
-      "categoria": "Carniceria",
-      "precio_antes": 12900.0,
-      "precio_hoy": 11900.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -7.75
-    },
-    {
-      "ean": "2021520000002",
-      "nombre": "papin x kilo x kg.",
+      "ean": "2020310000000",
+      "nombre": "cebolla morada x kg.",
       "categoria": "Frutas Y Verduras",
       "precio_antes": 3990.0,
-      "precio_hoy": 3690.0,
-      "diff_abs": -300.0,
-      "diff_pct": -7.52
+      "precio_hoy": 3490.0,
+      "diff_abs": -500.0,
+      "diff_pct": -12.53
     },
     {
-      "ean": "2038330000009",
-      "nombre": "rucula hidroponica x paquete",
+      "ean": "7799059005250",
+      "nombre": "rallador acero negro 6 lados 24 x 12 cm",
+      "categoria": "Limpieza",
+      "precio_antes": 15107.0,
+      "precio_hoy": 13634.0,
+      "diff_abs": -1473.0,
+      "diff_pct": -9.75
+    },
+    {
+      "ean": "2019930000002",
+      "nombre": "ajo x unidad",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 2990.0,
-      "precio_hoy": 2790.0,
-      "diff_abs": -200.0,
-      "diff_pct": -6.69
+      "precio_antes": 1390.0,
+      "precio_hoy": 1290.0,
+      "diff_abs": -100.0,
+      "diff_pct": -7.19
     },
     {
-      "ean": "7790360982445",
-      "nombre": "bocaditos swift x 400 gm pollo",
-      "categoria": "Congelados",
-      "precio_antes": 7476.0,
-      "precio_hoy": 7149.0,
-      "diff_abs": -327.0,
-      "diff_pct": -4.37
+      "ean": "2022130000000",
+      "nombre": "tomate cherry x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 7490.0,
+      "precio_hoy": 6990.0,
+      "diff_abs": -500.0,
+      "diff_pct": -6.68
+    },
+    {
+      "ean": "2020960000009",
+      "nombre": "lechuga repollada x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 3990.0,
+      "precio_hoy": 3790.0,
+      "diff_abs": -200.0,
+      "diff_pct": -5.01
     }
   ],
-  "productos_subieron_dia": 206,
-  "productos_bajaron_dia": 23,
-  "productos_sin_cambio_dia": 6889
+  "productos_subieron_dia": 2,
+  "productos_bajaron_dia": 50,
+  "productos_sin_cambio_dia": 7018
 }
