@@ -1,147 +1,147 @@
 {
-  "fecha": "20261217",
-  "total_productos": 7061,
-  "variacion_dia": 0.39,
-  "variacion_7d": 1.11,
-  "variacion_mes": 1.6,
+  "fecha": "20261218",
+  "total_productos": 7101,
+  "variacion_dia": 0.01,
+  "variacion_7d": 0.63,
+  "variacion_mes": 1.42,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": 0.1,
-      "productos_subieron": 20,
+      "variacion_pct_promedio": 0.03,
+      "productos_subieron": 1,
       "productos_bajaron": 0,
-      "total_productos": 1612
+      "total_productos": 1604
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": -0.26,
-      "productos_subieron": 0,
-      "productos_bajaron": 28,
-      "total_productos": 1246
+      "variacion_pct_promedio": -0.05,
+      "productos_subieron": 5,
+      "productos_bajaron": 10,
+      "total_productos": 1231
     },
     {
       "categoria": "Congelados",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 249
+      "total_productos": 248
     },
     {
       "categoria": "Limpieza",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
+      "variacion_pct_promedio": 0.05,
+      "productos_subieron": 1,
       "productos_bajaron": 0,
-      "total_productos": 918
+      "total_productos": 916
     },
     {
       "categoria": "Cuidado Personal",
-      "variacion_pct_promedio": 1.01,
-      "productos_subieron": 112,
-      "productos_bajaron": 2,
-      "total_productos": 954
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 949
     },
     {
       "categoria": "Almacen",
-      "variacion_pct_promedio": 0.96,
-      "productos_subieron": 251,
-      "productos_bajaron": 1,
-      "total_productos": 2065
+      "variacion_pct_promedio": 0.03,
+      "productos_subieron": 1,
+      "productos_bajaron": 0,
+      "total_productos": 2064
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "7500810053003",
-      "nombre": "snack takis x 85 gr blue heat",
-      "categoria": "Almacen",
-      "precio_antes": 2469.0,
-      "precio_hoy": 2025.0,
-      "diff_abs": -444.0,
-      "diff_pct": -17.98
-    },
-    {
-      "ean": "7798060854116",
-      "nombre": "queso feteado tonadita cheddar americano x 8 fetas",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 2674.0,
-      "precio_hoy": 2273.0,
-      "diff_abs": -401.0,
-      "diff_pct": -15.0
-    },
-    {
-      "ean": "2025360000000",
-      "nombre": "marucha especial ternera x kg.",
-      "categoria": "Carniceria",
-      "precio_antes": 15900.0,
-      "precio_hoy": 13900.0,
+      "ean": "2021020000007",
+      "nombre": "hinojo x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 4990.0,
+      "precio_hoy": 2990.0,
       "diff_abs": -2000.0,
-      "diff_pct": -12.58
+      "diff_pct": -40.08
     },
     {
-      "ean": "2025510000003",
-      "nombre": "palomita ternera x kg.",
-      "categoria": "Carniceria",
-      "precio_antes": 15900.0,
-      "precio_hoy": 13900.0,
+      "ean": "2020000000006",
+      "nombre": "arandanos en bandeja",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 4990.0,
+      "precio_hoy": 2990.0,
       "diff_abs": -2000.0,
-      "diff_pct": -12.58
+      "diff_pct": -40.08
     },
     {
-      "ean": "2025240000007",
-      "nombre": "entrecot ternera x kg.",
+      "ean": "2021780000002",
+      "nombre": "perejil x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 3990.0,
+      "precio_hoy": 2990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -25.06
+    },
+    {
+      "ean": "2021950000009",
+      "nombre": "radicheta x paquete",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 1490.0,
+      "precio_hoy": 1290.0,
+      "diff_abs": -200.0,
+      "diff_pct": -13.42
+    },
+    {
+      "ean": "2021680000003",
+      "nombre": "zapallo brasilero x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 2490.0,
+      "precio_hoy": 2190.0,
+      "diff_abs": -300.0,
+      "diff_pct": -12.05
+    },
+    {
+      "ean": "2025610000002",
+      "nombre": "puchero especial osobuco ternera x kg.",
       "categoria": "Carniceria",
-      "precio_antes": 15900.0,
-      "precio_hoy": 13900.0,
-      "diff_abs": -2000.0,
-      "diff_pct": -12.58
+      "precio_antes": 10000.0,
+      "precio_hoy": 8900.0,
+      "diff_abs": -1100.0,
+      "diff_pct": -11.0
     },
     {
-      "ean": "7798060852747",
-      "nombre": "manteca tonadita sin sal x 200 gr.",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 3867.0,
-      "precio_hoy": 3385.0,
-      "diff_abs": -482.0,
-      "diff_pct": -12.46
+      "ean": "2020330000004",
+      "nombre": "cereza x kg",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 10990.0,
+      "precio_hoy": 9990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -9.1
     },
     {
-      "ean": "7798060853300",
-      "nombre": "manteca tonadita sin lactosa x 200 gr.",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 3867.0,
-      "precio_hoy": 3385.0,
-      "diff_abs": -482.0,
-      "diff_pct": -12.46
+      "ean": "2025530000007",
+      "nombre": "picada ternera x kg.",
+      "categoria": "Carniceria",
+      "precio_antes": 11900.0,
+      "precio_hoy": 10900.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -8.4
     },
     {
-      "ean": "7798060853041",
-      "nombre": "manteca tonadita extra sal x 200 gm",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 3867.0,
-      "precio_hoy": 3385.0,
-      "diff_abs": -482.0,
-      "diff_pct": -12.46
+      "ean": "2025270000008",
+      "nombre": "falda ternera x kg.",
+      "categoria": "Carniceria",
+      "precio_antes": 11900.0,
+      "precio_hoy": 10900.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -8.4
     },
     {
-      "ean": "7798060850026",
-      "nombre": "manteca tonadita x 200 gr.",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 3683.0,
-      "precio_hoy": 3224.0,
-      "diff_abs": -459.0,
-      "diff_pct": -12.46
-    },
-    {
-      "ean": "7798060850118",
-      "nombre": "manteca tonadita x 500 gr.",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 9023.0,
-      "precio_hoy": 7899.0,
-      "diff_abs": -1124.0,
-      "diff_pct": -12.46
+      "ean": "2020180000001",
+      "nombre": "calabacita x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 2990.0,
+      "precio_hoy": 2790.0,
+      "diff_abs": -200.0,
+      "diff_pct": -6.69
     }
   ],
-  "productos_subieron_dia": 383,
-  "productos_bajaron_dia": 31,
-  "productos_sin_cambio_dia": 6630
+  "productos_subieron_dia": 8,
+  "productos_bajaron_dia": 10,
+  "productos_sin_cambio_dia": 6994
 }

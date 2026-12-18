@@ -18,31 +18,31 @@
     "diff_pct": 100.33
   },
   {
-    "ean": "2030920000000",
-    "nombre": "puerro x kg.",
+    "ean": "2021840000003",
+    "nombre": "pimiento verde x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
+    "precio_antes": 4990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 60.12
   },
   {
-    "ean": "2020000000006",
-    "nombre": "arandanos en bandeja",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
+    "ean": "7792260000564",
+    "nombre": "zapallos en almibar orieta x 450 gr",
+    "categoria": "Almacen",
+    "precio_antes": 6502.0,
+    "precio_hoy": 10163.0,
+    "diff_abs": 3661.0,
+    "diff_pct": 56.31
   },
   {
-    "ean": "2021020000007",
-    "nombre": "hinojo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
+    "ean": "7790895651649",
+    "nombre": "powerade x 500 ml mountain blast zero",
+    "categoria": "Bebidas",
+    "precio_antes": 1915.0,
+    "precio_hoy": 2930.0,
+    "diff_abs": 1015.0,
+    "diff_pct": 53.0
   },
   {
     "ean": "2019880000008",
@@ -54,15 +54,6 @@
     "diff_pct": 50.63
   },
   {
-    "ean": "2021950000009",
-    "nombre": "radicheta x paquete",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 990.0,
-    "precio_hoy": 1490.0,
-    "diff_abs": 500.0,
-    "diff_pct": 50.51
-  },
-  {
     "ean": "2021820000009",
     "nombre": "pimiento rojo x kg.",
     "categoria": "Frutas Y Verduras",
@@ -70,6 +61,15 @@
     "precio_hoy": 8990.0,
     "diff_abs": 3000.0,
     "diff_pct": 50.08
+  },
+  {
+    "ean": "7797581000132",
+    "nombre": "bolsa aspiradora",
+    "categoria": "Limpieza",
+    "precio_antes": 3960.0,
+    "precio_hoy": 5891.0,
+    "diff_abs": 1931.0,
+    "diff_pct": 48.76
   },
   {
     "ean": "7790040143586",
@@ -90,24 +90,6 @@
     "diff_pct": 41.22
   },
   {
-    "ean": "2020570000000",
-    "nombre": "coliflor x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4190.0,
-    "diff_abs": 1200.0,
-    "diff_pct": 40.13
-  },
-  {
-    "ean": "2021840000003",
-    "nombre": "pimiento verde x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 6990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 40.08
-  },
-  {
     "ean": "2023990000001",
     "nombre": "sesos x kg.",
     "categoria": "Carniceria",
@@ -126,24 +108,6 @@
     "diff_pct": 34.68
   },
   {
-    "ean": "2022080000006",
-    "nombre": "rucula x paquete",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 500.0,
-    "diff_pct": 33.56
-  },
-  {
-    "ean": "2021780000002",
-    "nombre": "perejil x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 33.44
-  },
-  {
     "ean": "7790070761071",
     "nombre": "espumante nieto senetiner x 750 ml grand cuvee extra brut",
     "categoria": "Bebidas",
@@ -153,12 +117,12 @@
     "diff_pct": 30.33
   },
   {
-    "ean": "8501110080248",
-    "nombre": "ron havana club x750ml.3anos",
-    "categoria": "Bebidas",
-    "precio_antes": 18132.0,
-    "precio_hoy": 23626.0,
-    "diff_abs": 5494.0,
+    "ean": "2021950000009",
+    "nombre": "radicheta x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 990.0,
+    "precio_hoy": 1290.0,
+    "diff_abs": 300.0,
     "diff_pct": 30.3
   },
   {
@@ -171,6 +135,15 @@
     "diff_pct": 30.3
   },
   {
+    "ean": "8501110080248",
+    "nombre": "ron havana club x750ml.3anos",
+    "categoria": "Bebidas",
+    "precio_antes": 18132.0,
+    "precio_hoy": 23626.0,
+    "diff_abs": 5494.0,
+    "diff_pct": 30.3
+  },
+  {
     "ean": "2029100000008",
     "nombre": "batata zanahoria x kilo",
     "categoria": "Frutas Y Verduras",
@@ -178,5 +151,32 @@
     "precio_hoy": 5790.0,
     "diff_abs": 1300.0,
     "diff_pct": 28.95
+  },
+  {
+    "ean": "2026920000003",
+    "nombre": "queso magro sin sal la paulina x kilo envasado al vacio.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 15256.0,
+    "precio_hoy": 19615.0,
+    "diff_abs": 4359.0,
+    "diff_pct": 28.57
+  },
+  {
+    "ean": "2023850000004",
+    "nombre": "chinchulines x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 7735.0,
+    "precio_hoy": 9945.0,
+    "diff_abs": 2210.0,
+    "diff_pct": 28.57
+  },
+  {
+    "ean": "2021410000006",
+    "nombre": "naranja de ombligo x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2190.0,
+    "precio_hoy": 2790.0,
+    "diff_abs": 600.0,
+    "diff_pct": 27.4
   }
 ]

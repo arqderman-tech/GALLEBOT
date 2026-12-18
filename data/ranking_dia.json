@@ -1,182 +1,182 @@
 [
   {
-    "ean": "7795184132434",
-    "nombre": "choclo noel x300gr.grano",
+    "ean": "7500810053003",
+    "nombre": "snack takis x 85 gr blue heat",
     "categoria": "Almacen",
-    "precio_antes": 1679.0,
-    "precio_hoy": 2512.0,
-    "diff_abs": 833.0,
-    "diff_pct": 49.61
+    "precio_antes": 2025.0,
+    "precio_hoy": 3240.0,
+    "diff_abs": 1215.0,
+    "diff_pct": 60.0
   },
   {
-    "ean": "7790040143586",
-    "nombre": "galletitas media tarde x 3 unid.",
-    "categoria": "Perfumeria",
-    "precio_antes": 1683.0,
-    "precio_hoy": 2483.0,
+    "ean": "7790895651649",
+    "nombre": "powerade x 500 ml mountain blast zero",
+    "categoria": "Bebidas",
+    "precio_antes": 1961.0,
+    "precio_hoy": 2930.0,
+    "diff_abs": 969.0,
+    "diff_pct": 49.41
+  },
+  {
+    "ean": "7797581000132",
+    "nombre": "bolsa aspiradora",
+    "categoria": "Limpieza",
+    "precio_antes": 3960.0,
+    "precio_hoy": 5891.0,
+    "diff_abs": 1931.0,
+    "diff_pct": 48.76
+  },
+  {
+    "ean": "2019950000006",
+    "nombre": "akusay x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
+  },
+  {
+    "ean": "2022220000002",
+    "nombre": "tomate redondo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
+  },
+  {
+    "ean": "2021530000009",
+    "nombre": "pelon amarillo x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 11990.0,
+    "precio_hoy": 14990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 25.02
+  },
+  {
+    "ean": "2020570000000",
+    "nombre": "coliflor x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4190.0,
+    "precio_hoy": 4990.0,
     "diff_abs": 800.0,
-    "diff_pct": 47.53
+    "diff_pct": 19.09
   },
   {
-    "ean": "77961815",
-    "nombre": "bombones bon o bon blanco x 450 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 631.0,
-    "precio_hoy": 779.0,
-    "diff_abs": 148.0,
-    "diff_pct": 23.45
-  },
-  {
-    "ean": "7790580106935",
-    "nombre": "bombon de fruta mogul x500gr.",
-    "categoria": "Almacen",
-    "precio_antes": 9056.0,
-    "precio_hoy": 10704.0,
-    "diff_abs": 1648.0,
-    "diff_pct": 18.2
-  },
-  {
-    "ean": "7790040124509",
-    "nombre": "tostadas criollitas x 195 gr. clasica",
-    "categoria": "Perfumeria",
-    "precio_antes": 1880.0,
-    "precio_hoy": 2222.0,
-    "diff_abs": 342.0,
-    "diff_pct": 18.19
-  },
-  {
-    "ean": "7790040124530",
-    "nombre": "tostadas dulces criollitas x 195 gr.",
-    "categoria": "Perfumeria",
-    "precio_antes": 1880.0,
-    "precio_hoy": 2222.0,
-    "diff_abs": 342.0,
-    "diff_pct": 18.19
-  },
-  {
-    "ean": "7790040124516",
-    "nombre": "tost.criollitas x195gr.salvado",
-    "categoria": "Perfumeria",
-    "precio_antes": 1880.0,
-    "precio_hoy": 2222.0,
-    "diff_abs": 342.0,
-    "diff_pct": 18.19
-  },
-  {
-    "ean": "7790580105013",
-    "nombre": "chocolate cofler block x 170 gm",
-    "categoria": "Almacen",
-    "precio_antes": 7658.0,
-    "precio_hoy": 9016.0,
-    "diff_abs": 1358.0,
-    "diff_pct": 17.73
-  },
-  {
-    "ean": "7790580129941",
-    "nombre": "jugo polvo bc limonada x7gr.",
-    "categoria": "Bebidas",
-    "precio_antes": 362.0,
-    "precio_hoy": 419.0,
-    "diff_abs": 57.0,
-    "diff_pct": 15.75
-  },
-  {
-    "ean": "7790580129637",
-    "nombre": "jugo polvo bc frut-limon x7gr.",
-    "categoria": "Bebidas",
-    "precio_antes": 362.0,
-    "precio_hoy": 419.0,
-    "diff_abs": 57.0,
-    "diff_pct": 15.75
-  },
-  {
-    "ean": "7790580129958",
-    "nombre": "jugo en polvo bc mango-naranja x 7 gr.",
-    "categoria": "Bebidas",
-    "precio_antes": 362.0,
-    "precio_hoy": 419.0,
-    "diff_abs": 57.0,
-    "diff_pct": 15.75
-  },
-  {
-    "ean": "7790040143012",
-    "nombre": "gall.media tarde sand.x535gr.",
-    "categoria": "Perfumeria",
-    "precio_antes": 3456.0,
-    "precio_hoy": 3996.0,
-    "diff_abs": 540.0,
-    "diff_pct": 15.62
-  },
-  {
-    "ean": "7790580143695",
-    "nombre": "salsa la campagnola basilico x 350 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 3640.0,
-    "precio_hoy": 4186.0,
-    "diff_abs": 546.0,
-    "diff_pct": 15.0
-  },
-  {
-    "ean": "7790580144197",
-    "nombre": "salsa la campagnol x 350 gm napolitana premium2000",
-    "categoria": "Almacen",
-    "precio_antes": 3640.0,
-    "precio_hoy": 4186.0,
-    "diff_abs": 546.0,
-    "diff_pct": 15.0
-  },
-  {
-    "ean": "7790580144180",
-    "nombre": "salsa la campagnola x 350 gr oliva fco vidrio",
-    "categoria": "Almacen",
-    "precio_antes": 3640.0,
-    "precio_hoy": 4186.0,
-    "diff_abs": 546.0,
-    "diff_pct": 15.0
-  },
-  {
-    "ean": "7790040143784",
-    "nombre": "galletitas cofler rellenas de chocolate x 85 gr.",
-    "categoria": "Perfumeria",
-    "precio_antes": 1209.0,
-    "precio_hoy": 1382.0,
-    "diff_abs": 173.0,
+    "ean": "2021840000003",
+    "nombre": "pimiento verde x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 6990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 1000.0,
     "diff_pct": 14.31
   },
   {
-    "ean": "7790040143777",
-    "nombre": "galletitas cofler choco-creamy x 85 gr.",
-    "categoria": "Perfumeria",
-    "precio_antes": 1209.0,
-    "precio_hoy": 1382.0,
-    "diff_abs": 173.0,
-    "diff_pct": 14.31
+    "ean": "7790787016532",
+    "nombre": "queso untable ilolay x 190 gr jamon",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2971.0,
+    "precio_hoy": 2971.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7790040143807",
-    "nombre": "gallettias cofler rellenas bon o bon x 85 gm",
-    "categoria": "Perfumeria",
-    "precio_antes": 1209.0,
-    "precio_hoy": 1382.0,
-    "diff_abs": 173.0,
-    "diff_pct": 14.31
+    "ean": "7794990878888",
+    "nombre": "queso untable la paulina azul x 190 gr.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2377.0,
+    "precio_hoy": 2377.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7790040142503",
-    "nombre": "cer.formis x145gr.frutal",
-    "categoria": "Perfumeria",
-    "precio_antes": 2179.0,
-    "precio_hoy": 2478.0,
-    "diff_abs": 299.0,
-    "diff_pct": 13.72
+    "ean": "7794990879526",
+    "nombre": "queso untable la paulina cheddar x 190 gr.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2377.0,
+    "precio_hoy": 2377.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   },
   {
-    "ean": "7790040142480",
-    "nombre": "cer.formis x145gr.choco",
-    "categoria": "Perfumeria",
-    "precio_antes": 2179.0,
-    "precio_hoy": 2478.0,
-    "diff_abs": 299.0,
-    "diff_pct": 13.72
+    "ean": "7794990878932",
+    "nombre": "queso untable la paulina clasico x 190 gr.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2377.0,
+    "precio_hoy": 2377.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7794990878871",
+    "nombre": "queso untable la paulina fontina x 190 gr.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2377.0,
+    "precio_hoy": 2377.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7798151771421",
+    "nombre": "queso untable tremblay x 180 gm sabor jamon",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2453.0,
+    "precio_hoy": 2453.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7798151771438",
+    "nombre": "queso untable x 180 gm sabor salame",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2453.0,
+    "precio_hoy": 2453.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7790070621863",
+    "nombre": "rav.la saltena x450gr.4quesos",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 4718.0,
+    "precio_hoy": 4718.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7790070621801",
+    "nombre": "rav.la saltena x900gr.pyverd.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 9286.0,
+    "precio_hoy": 9286.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7794990879823",
+    "nombre": "queso untable la paulina 4 quesos x 190 gr.",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2377.0,
+    "precio_hoy": 2377.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7790787016518",
+    "nombre": "queso untable ilolay x 190 gr clasico",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2971.0,
+    "precio_hoy": 2971.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
+  },
+  {
+    "ean": "7798060853034",
+    "nombre": "queso untable tonadita x 180 gr. gruyere",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 1988.0,
+    "precio_hoy": 1988.0,
+    "diff_abs": 0.0,
+    "diff_pct": 0.0
   }
 ]

@@ -3,10 +3,37 @@
     "ean": "2021660000009",
     "nombre": "zapallito redondo x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 790.0,
+    "precio_antes": 990.0,
     "precio_hoy": 1990.0,
-    "diff_abs": 1200.0,
-    "diff_pct": 151.9
+    "diff_abs": 1000.0,
+    "diff_pct": 101.01
+  },
+  {
+    "ean": "2022220000002",
+    "nombre": "tomate redondo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
+  },
+  {
+    "ean": "2020570000000",
+    "nombre": "coliflor x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
+  },
+  {
+    "ean": "2021840000003",
+    "nombre": "pimiento verde x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 60.12
   },
   {
     "ean": "2021820000009",
@@ -27,6 +54,24 @@
     "diff_pct": 49.61
   },
   {
+    "ean": "7790895651649",
+    "nombre": "powerade x 500 ml mountain blast zero",
+    "categoria": "Bebidas",
+    "precio_antes": 1961.0,
+    "precio_hoy": 2930.0,
+    "diff_abs": 969.0,
+    "diff_pct": 49.41
+  },
+  {
+    "ean": "7797581000132",
+    "nombre": "bolsa aspiradora",
+    "categoria": "Limpieza",
+    "precio_antes": 3960.0,
+    "precio_hoy": 5891.0,
+    "diff_abs": 1931.0,
+    "diff_pct": 48.76
+  },
+  {
     "ean": "7790040143586",
     "nombre": "galletitas media tarde x 3 unid.",
     "categoria": "Perfumeria",
@@ -34,33 +79,6 @@
     "precio_hoy": 2483.0,
     "diff_abs": 800.0,
     "diff_pct": 47.53
-  },
-  {
-    "ean": "2020160000007",
-    "nombre": "brocoli x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3390.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 1600.0,
-    "diff_pct": 47.2
-  },
-  {
-    "ean": "2020570000000",
-    "nombre": "coliflor x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4190.0,
-    "diff_abs": 1200.0,
-    "diff_pct": 40.13
-  },
-  {
-    "ean": "2021840000003",
-    "nombre": "pimiento verde x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 6990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 40.08
   },
   {
     "ean": "7793551002205",
@@ -81,15 +99,6 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "2021780000002",
-    "nombre": "perejil x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 33.44
-  },
-  {
     "ean": "2020120000009",
     "nombre": "berengena negra x kg.",
     "categoria": "Frutas Y Verduras",
@@ -99,13 +108,22 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "7790070761071",
-    "nombre": "espumante nieto senetiner x 750 ml grand cuvee extra brut",
-    "categoria": "Bebidas",
-    "precio_antes": 19316.0,
-    "precio_hoy": 25175.0,
-    "diff_abs": 5859.0,
-    "diff_pct": 30.33
+    "ean": "2020890000001",
+    "nombre": "kiwi x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 8990.0,
+    "precio_hoy": 11990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 33.37
+  },
+  {
+    "ean": "7500810053003",
+    "nombre": "snack takis x 85 gr blue heat",
+    "categoria": "Almacen",
+    "precio_antes": 2469.0,
+    "precio_hoy": 3240.0,
+    "diff_abs": 771.0,
+    "diff_pct": 31.23
   },
   {
     "ean": "2020970000006",
@@ -117,66 +135,48 @@
     "diff_pct": 28.24
   },
   {
-    "ean": "7790070509062",
-    "nombre": "yerba mate cruz de malta boldo y menta x 500 gr.",
-    "categoria": "Perfumeria",
-    "precio_antes": 2441.0,
-    "precio_hoy": 3095.0,
-    "diff_abs": 654.0,
-    "diff_pct": 26.79
+    "ean": "2019900000001",
+    "nombre": "ajies x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
   },
   {
-    "ean": "7790070509079",
-    "nombre": "yerba mate cruz de malta manzanilla x 500 gr.",
-    "categoria": "Perfumeria",
-    "precio_antes": 2441.0,
-    "precio_hoy": 3095.0,
-    "diff_abs": 654.0,
-    "diff_pct": 26.79
+    "ean": "2019950000006",
+    "nombre": "akusay x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
   },
   {
-    "ean": "7790070764034",
-    "nombre": "cocktail emilia sangria x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
+    "ean": "2028810000001",
+    "nombre": "lechon el cheru x kilo",
+    "categoria": "Carniceria",
+    "precio_antes": 20067.0,
+    "precio_hoy": 24800.0,
+    "diff_abs": 4733.0,
+    "diff_pct": 23.59
   },
   {
-    "ean": "7790070764027",
-    "nombre": "cocktail emilia rose x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
+    "ean": "77961815",
+    "nombre": "bombones bon o bon blanco x 450 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 631.0,
+    "precio_hoy": 779.0,
+    "diff_abs": 148.0,
+    "diff_pct": 23.45
   },
   {
-    "ean": "7790070764041",
-    "nombre": "cocktail emilia spritz x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
-    "ean": "7790070764010",
-    "nombre": "cocktail emilia clarea x 750 ml.",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
-  },
-  {
-    "ean": "7790070109095",
-    "nombre": "cocltail emilia x 750 ml lima",
-    "categoria": "Bebidas",
-    "precio_antes": 9739.0,
-    "precio_hoy": 12301.0,
-    "diff_abs": 2562.0,
-    "diff_pct": 26.31
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 5990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 20.04
   }
 ]
