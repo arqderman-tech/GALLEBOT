@@ -1,30 +1,21 @@
 [
   {
-    "ean": "2021660000009",
-    "nombre": "zapallito redondo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 990.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 101.01
-  },
-  {
     "ean": "2022220000002",
     "nombre": "tomate redondo x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
+    "precio_antes": 1990.0,
     "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
+    "diff_abs": 3000.0,
+    "diff_pct": 150.75
   },
   {
-    "ean": "2020570000000",
-    "nombre": "coliflor x kg.",
+    "ean": "2020980000003",
+    "nombre": "limones x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
+    "precio_antes": 3490.0,
+    "precio_hoy": 5990.0,
+    "diff_abs": 2500.0,
+    "diff_pct": 71.63
   },
   {
     "ean": "2021840000003",
@@ -90,13 +81,13 @@
     "diff_pct": 34.68
   },
   {
-    "ean": "2020960000009",
-    "nombre": "lechuga repollada x kg.",
+    "ean": "2021660000009",
+    "nombre": "zapallito redondo x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 33.44
+    "precio_antes": 1490.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 500.0,
+    "diff_pct": 33.56
   },
   {
     "ean": "2020120000009",
@@ -126,24 +117,6 @@
     "diff_pct": 31.23
   },
   {
-    "ean": "2020970000006",
-    "nombre": "lima x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 7790.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 2200.0,
-    "diff_pct": 28.24
-  },
-  {
-    "ean": "2019900000001",
-    "nombre": "ajies x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 25.06
-  },
-  {
     "ean": "2019950000006",
     "nombre": "akusay x kg.",
     "categoria": "Frutas Y Verduras",
@@ -153,13 +126,13 @@
     "diff_pct": 25.06
   },
   {
-    "ean": "2028810000001",
-    "nombre": "lechon el cheru x kilo",
-    "categoria": "Carniceria",
-    "precio_antes": 20067.0,
-    "precio_hoy": 24800.0,
-    "diff_abs": 4733.0,
-    "diff_pct": 23.59
+    "ean": "2020570000000",
+    "nombre": "coliflor x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 25.06
   },
   {
     "ean": "77961815",
@@ -171,12 +144,39 @@
     "diff_pct": 23.45
   },
   {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
+    "ean": "2020180000001",
+    "nombre": "calabacita x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 20.04
+    "precio_antes": 2290.0,
+    "precio_hoy": 2790.0,
+    "diff_abs": 500.0,
+    "diff_pct": 21.83
+  },
+  {
+    "ean": "2022040000008",
+    "nombre": "repollo blanco x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1490.0,
+    "precio_hoy": 1790.0,
+    "diff_abs": 300.0,
+    "diff_pct": 20.13
+  },
+  {
+    "ean": "7790580106935",
+    "nombre": "bombon de fruta mogul x500gr.",
+    "categoria": "Almacen",
+    "precio_antes": 9056.0,
+    "precio_hoy": 10704.0,
+    "diff_abs": 1648.0,
+    "diff_pct": 18.2
+  },
+  {
+    "ean": "7790040124509",
+    "nombre": "tostadas criollitas x 195 gr. clasica",
+    "categoria": "Perfumeria",
+    "precio_antes": 1880.0,
+    "precio_hoy": 2222.0,
+    "diff_abs": 342.0,
+    "diff_pct": 18.19
   }
 ]
