@@ -1,31 +1,31 @@
 {
-  "fecha": "20261220",
-  "total_productos": 7124,
-  "variacion_dia": 0.0,
-  "variacion_7d": 0.58,
-  "variacion_mes": 1.37,
+  "fecha": "20261221",
+  "total_productos": 7135,
+  "variacion_dia": 0.05,
+  "variacion_7d": 0.59,
+  "variacion_mes": 1.34,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": 0.0,
+      "variacion_pct_promedio": -0.02,
       "productos_subieron": 0,
-      "productos_bajaron": 0,
-      "total_productos": 1612
+      "productos_bajaron": 2,
+      "total_productos": 1606
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": 0.0,
-      "productos_subieron": 0,
-      "productos_bajaron": 0,
-      "total_productos": 1250
+      "variacion_pct_promedio": 0.28,
+      "productos_subieron": 12,
+      "productos_bajaron": 7,
+      "total_productos": 1245
     },
     {
       "categoria": "Congelados",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 253
+      "total_productos": 252
     },
     {
       "categoria": "Limpieza",
@@ -39,109 +39,109 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 993
+      "total_productos": 991
     },
     {
       "categoria": "Almacen",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 2094
+      "total_productos": 2090
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "7790310985830",
-      "nombre": "3ds queso x 85 gr.",
-      "categoria": "Almacen",
-      "precio_antes": 3981.0,
-      "precio_hoy": 3981.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2020720000003",
+      "nombre": "espinaca en bolsa",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 1490.0,
+      "precio_hoy": 990.0,
+      "diff_abs": -500.0,
+      "diff_pct": -33.56
     },
     {
-      "ean": "7790310985137",
-      "nombre": "3ds queso x143gr.",
-      "categoria": "Almacen",
-      "precio_antes": 5545.0,
-      "precio_hoy": 5545.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2022060000002",
+      "nombre": "repollo colorado x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 1990.0,
+      "precio_hoy": 1490.0,
+      "diff_abs": -500.0,
+      "diff_pct": -25.13
     },
     {
-      "ean": "7790310985113",
-      "nombre": "3ds sabor queso x 43 gm",
-      "categoria": "Almacen",
-      "precio_antes": 2370.0,
-      "precio_hoy": 2370.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2019880000008",
+      "nombre": "acelga x paquete",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 1190.0,
+      "precio_hoy": 990.0,
+      "diff_abs": -200.0,
+      "diff_pct": -16.81
     },
     {
-      "ean": "7791728246629",
-      "nombre": "ac. de oliva zuccardi x 500 ml coratina",
-      "categoria": "Almacen",
-      "precio_antes": 24484.0,
-      "precio_hoy": 24484.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2022040000008",
+      "nombre": "repollo blanco x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 1790.0,
+      "precio_hoy": 1490.0,
+      "diff_abs": -300.0,
+      "diff_pct": -16.76
     },
     {
-      "ean": "763571722428",
-      "nombre": "ac.de coco entrenuts x200virg.",
-      "categoria": "Almacen",
-      "precio_antes": 9564.0,
-      "precio_hoy": 9564.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2020300000003",
+      "nombre": "cebolla de verdeo x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 5990.0,
+      "precio_hoy": 4990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -16.69
     },
     {
-      "ean": "7798080520657",
-      "nombre": "ac.ol.l.toscana x250ml.ajo",
-      "categoria": "Almacen",
-      "precio_antes": 10814.0,
-      "precio_hoy": 10814.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "7790119011396",
+      "nombre": "cocktails 1888 lata x 473 ml lemon spritz",
+      "categoria": "Bebidas",
+      "precio_antes": 5793.0,
+      "precio_hoy": 4850.0,
+      "diff_abs": -943.0,
+      "diff_pct": -16.28
     },
     {
-      "ean": "7798080520534",
-      "nombre": "ac.ol.l.toscana x250ml.albahac",
-      "categoria": "Almacen",
-      "precio_antes": 10814.0,
-      "precio_hoy": 10814.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "7790119011389",
+      "nombre": "cocktails 1888 lata x 473 ml naranja spritz",
+      "categoria": "Bebidas",
+      "precio_antes": 5793.0,
+      "precio_hoy": 4850.0,
+      "diff_abs": -943.0,
+      "diff_pct": -16.28
     },
     {
-      "ean": "7791728246612",
-      "nombre": "ac.ol.zuccardi x250ml.coratina",
-      "categoria": "Almacen",
-      "precio_antes": 14282.0,
-      "precio_hoy": 14282.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2022280000004",
+      "nombre": "uvas negras x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 7990.0,
+      "precio_hoy": 6990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -12.52
     },
     {
-      "ean": "7791728246575",
-      "nombre": "ac.ol.zuccardi x250ml.picual",
-      "categoria": "Almacen",
-      "precio_antes": 14282.0,
-      "precio_hoy": 14282.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
+      "ean": "2020270000003",
+      "nombre": "cebolla x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 1990.0,
+      "precio_hoy": 1790.0,
+      "diff_abs": -200.0,
+      "diff_pct": -10.05
     },
     {
-      "ean": "7791728241181",
-      "nombre": "ac.ol.zuelo x500ml.bot.intenso",
-      "categoria": "Almacen",
-      "precio_antes": 19077.0,
-      "precio_hoy": 19077.0,
+      "ean": "7798151771421",
+      "nombre": "queso untable tremblay x 180 gm sabor jamon",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 2453.0,
+      "precio_hoy": 2453.0,
       "diff_abs": 0.0,
       "diff_pct": 0.0
     }
   ],
-  "productos_subieron_dia": 0,
-  "productos_bajaron_dia": 0,
-  "productos_sin_cambio_dia": 7124
+  "productos_subieron_dia": 12,
+  "productos_bajaron_dia": 9,
+  "productos_sin_cambio_dia": 7085
 }

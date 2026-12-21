@@ -9,6 +9,15 @@
     "diff_pct": 80.81
   },
   {
+    "ean": "2020980000003",
+    "nombre": "limones x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3990.0,
+    "precio_hoy": 6990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 75.19
+  },
+  {
     "ean": "2020910000004",
     "nombre": "lechuga de hoja x kg.",
     "categoria": "Frutas Y Verduras",
@@ -54,15 +63,6 @@
     "diff_pct": 53.0
   },
   {
-    "ean": "2020980000003",
-    "nombre": "limones x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 50.13
-  },
-  {
     "ean": "2021820000009",
     "nombre": "pimiento rojo x kg.",
     "categoria": "Frutas Y Verduras",
@@ -99,6 +99,24 @@
     "diff_pct": 41.22
   },
   {
+    "ean": "2021320000004",
+    "nombre": "melon rocio de miel x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 6990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 40.08
+  },
+  {
+    "ean": "2021410000006",
+    "nombre": "naranja de ombligo x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2190.0,
+    "precio_hoy": 2990.0,
+    "diff_abs": 800.0,
+    "diff_pct": 36.53
+  },
+  {
     "ean": "2023990000001",
     "nombre": "sesos x kg.",
     "categoria": "Carniceria",
@@ -126,6 +144,24 @@
     "diff_pct": 33.39
   },
   {
+    "ean": "2022210000005",
+    "nombre": "tomate perita x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 33.39
+  },
+  {
+    "ean": "2022450000001",
+    "nombre": "frutillas bandeja x 500 gm",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 33.39
+  },
+  {
     "ean": "7500810053003",
     "nombre": "snack takis x 85 gr blue heat",
     "categoria": "Almacen",
@@ -142,41 +178,5 @@
     "precio_hoy": 25175.0,
     "diff_abs": 5859.0,
     "diff_pct": 30.33
-  },
-  {
-    "ean": "2021950000009",
-    "nombre": "radicheta x paquete",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 990.0,
-    "precio_hoy": 1290.0,
-    "diff_abs": 300.0,
-    "diff_pct": 30.3
-  },
-  {
-    "ean": "8501110080248",
-    "nombre": "ron havana club x750ml.3anos",
-    "categoria": "Bebidas",
-    "precio_antes": 18132.0,
-    "precio_hoy": 23626.0,
-    "diff_abs": 5494.0,
-    "diff_pct": 30.3
-  },
-  {
-    "ean": "2029100000008",
-    "nombre": "batata zanahoria x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4490.0,
-    "precio_hoy": 5790.0,
-    "diff_abs": 1300.0,
-    "diff_pct": 28.95
-  },
-  {
-    "ean": "2023850000004",
-    "nombre": "chinchulines x kg.",
-    "categoria": "Carniceria",
-    "precio_antes": 7735.0,
-    "precio_hoy": 9945.0,
-    "diff_abs": 2210.0,
-    "diff_pct": 28.57
   }
 ]
