@@ -18,15 +18,6 @@
     "diff_pct": 75.19
   },
   {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 66.89
-  },
-  {
     "ean": "2020160000007",
     "nombre": "brocoli x kg.",
     "categoria": "Frutas Y Verduras",
@@ -36,6 +27,24 @@
     "diff_pct": 66.89
   },
   {
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 66.89
+  },
+  {
+    "ean": "2022450000001",
+    "nombre": "frutillas bandeja x 500 gm",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 4000.0,
+    "diff_pct": 66.78
+  },
+  {
     "ean": "7792260000564",
     "nombre": "zapallos en almibar orieta x 450 gr",
     "categoria": "Almacen",
@@ -43,15 +52,6 @@
     "precio_hoy": 10163.0,
     "diff_abs": 3661.0,
     "diff_pct": 56.31
-  },
-  {
-    "ean": "2021660000009",
-    "nombre": "zapallito redondo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1290.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 700.0,
-    "diff_pct": 54.26
   },
   {
     "ean": "7790895651649",
@@ -108,15 +108,6 @@
     "diff_pct": 40.08
   },
   {
-    "ean": "2021410000006",
-    "nombre": "naranja de ombligo x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2190.0,
-    "precio_hoy": 2990.0,
-    "diff_abs": 800.0,
-    "diff_pct": 36.53
-  },
-  {
     "ean": "2023990000001",
     "nombre": "sesos x kg.",
     "categoria": "Carniceria",
@@ -135,15 +126,6 @@
     "diff_pct": 34.68
   },
   {
-    "ean": "2021840000003",
-    "nombre": "pimiento verde x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 33.39
-  },
-  {
     "ean": "2022210000005",
     "nombre": "tomate perita x kg.",
     "categoria": "Frutas Y Verduras",
@@ -153,8 +135,8 @@
     "diff_pct": 33.39
   },
   {
-    "ean": "2022450000001",
-    "nombre": "frutillas bandeja x 500 gm",
+    "ean": "2021840000003",
+    "nombre": "pimiento verde x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 5990.0,
     "precio_hoy": 7990.0,
@@ -178,5 +160,23 @@
     "precio_hoy": 25175.0,
     "diff_abs": 5859.0,
     "diff_pct": 30.33
+  },
+  {
+    "ean": "2021950000009",
+    "nombre": "radicheta x paquete",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 990.0,
+    "precio_hoy": 1290.0,
+    "diff_abs": 300.0,
+    "diff_pct": 30.3
+  },
+  {
+    "ean": "8501110080248",
+    "nombre": "ron havana club x750ml.3anos",
+    "categoria": "Bebidas",
+    "precio_antes": 18132.0,
+    "precio_hoy": 23626.0,
+    "diff_abs": 5494.0,
+    "diff_pct": 30.3
   }
 ]

@@ -1,147 +1,147 @@
 {
-  "fecha": "20261221",
-  "total_productos": 7135,
-  "variacion_dia": 0.05,
-  "variacion_7d": 0.59,
-  "variacion_mes": 1.34,
+  "fecha": "20261222",
+  "total_productos": 7097,
+  "variacion_dia": 0.03,
+  "variacion_7d": 0.46,
+  "variacion_mes": 1.37,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": -0.02,
-      "productos_subieron": 0,
-      "productos_bajaron": 2,
-      "total_productos": 1606
-    },
-    {
-      "categoria": "Frescos",
-      "variacion_pct_promedio": 0.28,
-      "productos_subieron": 12,
-      "productos_bajaron": 7,
-      "total_productos": 1245
-    },
-    {
-      "categoria": "Congelados",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 252
+      "total_productos": 1602
+    },
+    {
+      "categoria": "Frescos",
+      "variacion_pct_promedio": 0.08,
+      "productos_subieron": 15,
+      "productos_bajaron": 3,
+      "total_productos": 1241
+    },
+    {
+      "categoria": "Congelados",
+      "variacion_pct_promedio": 0.55,
+      "productos_subieron": 46,
+      "productos_bajaron": 0,
+      "total_productos": 258
     },
     {
       "categoria": "Limpieza",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 922
+      "total_productos": 921
     },
     {
       "categoria": "Cuidado Personal",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 991
+      "total_productos": 989
     },
     {
       "categoria": "Almacen",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 2090
+      "total_productos": 2078
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "2020720000003",
-      "nombre": "espinaca en bolsa",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 1490.0,
-      "precio_hoy": 990.0,
-      "diff_abs": -500.0,
-      "diff_pct": -33.56
-    },
-    {
-      "ean": "2022060000002",
-      "nombre": "repollo colorado x kg.",
+      "ean": "2021660000009",
+      "nombre": "zapallito redondo x kg.",
       "categoria": "Frutas Y Verduras",
       "precio_antes": 1990.0,
-      "precio_hoy": 1490.0,
+      "precio_hoy": 1590.0,
+      "diff_abs": -400.0,
+      "diff_pct": -20.1
+    },
+    {
+      "ean": "2022250000003",
+      "nombre": "uvas blancas x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 15390.0,
+      "precio_hoy": 13990.0,
+      "diff_abs": -1400.0,
+      "diff_pct": -9.1
+    },
+    {
+      "ean": "2020920000001",
+      "nombre": "lechuga mantecosa x kg.",
+      "categoria": "Frutas Y Verduras",
+      "precio_antes": 6490.0,
+      "precio_hoy": 5990.0,
       "diff_abs": -500.0,
-      "diff_pct": -25.13
+      "diff_pct": -7.7
     },
     {
-      "ean": "2019880000008",
-      "nombre": "acelga x paquete",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 1190.0,
-      "precio_hoy": 990.0,
-      "diff_abs": -200.0,
-      "diff_pct": -16.81
-    },
-    {
-      "ean": "2022040000008",
-      "nombre": "repollo blanco x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 1790.0,
-      "precio_hoy": 1490.0,
-      "diff_abs": -300.0,
-      "diff_pct": -16.76
-    },
-    {
-      "ean": "2020300000003",
-      "nombre": "cebolla de verdeo x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 5990.0,
-      "precio_hoy": 4990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -16.69
-    },
-    {
-      "ean": "7790119011396",
-      "nombre": "cocktails 1888 lata x 473 ml lemon spritz",
-      "categoria": "Bebidas",
-      "precio_antes": 5793.0,
-      "precio_hoy": 4850.0,
-      "diff_abs": -943.0,
-      "diff_pct": -16.28
-    },
-    {
-      "ean": "7790119011389",
-      "nombre": "cocktails 1888 lata x 473 ml naranja spritz",
-      "categoria": "Bebidas",
-      "precio_antes": 5793.0,
-      "precio_hoy": 4850.0,
-      "diff_abs": -943.0,
-      "diff_pct": -16.28
-    },
-    {
-      "ean": "2022280000004",
-      "nombre": "uvas negras x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 7990.0,
-      "precio_hoy": 6990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -12.52
-    },
-    {
-      "ean": "2020270000003",
-      "nombre": "cebolla x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 1990.0,
-      "precio_hoy": 1790.0,
-      "diff_abs": -200.0,
-      "diff_pct": -10.05
-    },
-    {
-      "ean": "7798151771421",
-      "nombre": "queso untable tremblay x 180 gm sabor jamon",
+      "ean": "7790070626110",
+      "nombre": "ravioles rina x 300 gr carne a las finas hierbas",
       "categoria": "Lacteos Y Frescos",
-      "precio_antes": 2453.0,
-      "precio_hoy": 2453.0,
+      "precio_antes": 5115.0,
+      "precio_hoy": 5115.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "2023670000000",
+      "nombre": "salame baston paladini picado grueso x kilo",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 32967.0,
+      "precio_hoy": 32967.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "2010690000004",
+      "nombre": "salame baston paladini picado fino x kilo",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 32967.0,
+      "precio_hoy": 32967.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7793913013665",
+      "nombre": "ricotta untable entera tregar x 290 gr.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 4975.0,
+      "precio_hoy": 4975.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7793913013672",
+      "nombre": "ricotta magra tregar x 290 gr.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 4975.0,
+      "precio_hoy": 4975.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7794990880775",
+      "nombre": "ricotta la paulina x 480 gr semigrasa",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 4324.0,
+      "precio_hoy": 4324.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7794990089017",
+      "nombre": "ricotta la paulina entera x 480 gr",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 4599.0,
+      "precio_hoy": 4599.0,
       "diff_abs": 0.0,
       "diff_pct": 0.0
     }
   ],
-  "productos_subieron_dia": 12,
-  "productos_bajaron_dia": 9,
-  "productos_sin_cambio_dia": 7085
+  "productos_subieron_dia": 61,
+  "productos_bajaron_dia": 3,
+  "productos_sin_cambio_dia": 7025
 }

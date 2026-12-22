@@ -3,19 +3,28 @@
     "ean": "2022220000002",
     "nombre": "tomate redondo x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 1990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 4000.0,
-    "diff_pct": 201.01
+    "precio_antes": 2690.0,
+    "precio_hoy": 6490.0,
+    "diff_abs": 3800.0,
+    "diff_pct": 141.26
   },
   {
     "ean": "2020980000003",
     "nombre": "limones x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 3490.0,
+    "precio_antes": 2990.0,
     "precio_hoy": 6990.0,
-    "diff_abs": 3500.0,
-    "diff_pct": 100.29
+    "diff_abs": 4000.0,
+    "diff_pct": 133.78
+  },
+  {
+    "ean": "2022450000001",
+    "nombre": "frutillas bandeja x 500 gm",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 4000.0,
+    "diff_pct": 66.78
   },
   {
     "ean": "2022210000005",
@@ -25,24 +34,6 @@
     "precio_hoy": 7990.0,
     "diff_abs": 3000.0,
     "diff_pct": 60.12
-  },
-  {
-    "ean": "2021840000003",
-    "nombre": "pimiento verde x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 60.12
-  },
-  {
-    "ean": "2021820000009",
-    "nombre": "pimiento rojo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 8990.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 50.08
   },
   {
     "ean": "7795184132434",
@@ -81,42 +72,6 @@
     "diff_pct": 47.53
   },
   {
-    "ean": "7793551002205",
-    "nombre": "aceto balsamico marvavic x 250 ml.",
-    "categoria": "Almacen",
-    "precio_antes": 7917.0,
-    "precio_hoy": 10663.0,
-    "diff_abs": 2746.0,
-    "diff_pct": 34.68
-  },
-  {
-    "ean": "2021660000009",
-    "nombre": "zapallito redondo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 500.0,
-    "diff_pct": 33.56
-  },
-  {
-    "ean": "2020120000009",
-    "nombre": "berengena negra x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 33.44
-  },
-  {
-    "ean": "2022450000001",
-    "nombre": "frutillas bandeja x 500 gm",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 33.39
-  },
-  {
     "ean": "2020890000001",
     "nombre": "kiwi x kg.",
     "categoria": "Frutas Y Verduras",
@@ -144,15 +99,6 @@
     "diff_pct": 25.06
   },
   {
-    "ean": "2020570000000",
-    "nombre": "coliflor x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 25.06
-  },
-  {
     "ean": "77961815",
     "nombre": "bombones bon o bon blanco x 450 gr.",
     "categoria": "Almacen",
@@ -171,6 +117,15 @@
     "diff_pct": 21.83
   },
   {
+    "ean": "2020570000000",
+    "nombre": "coliflor x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4190.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 800.0,
+    "diff_pct": 19.09
+  },
+  {
     "ean": "7790580106935",
     "nombre": "bombon de fruta mogul x500gr.",
     "categoria": "Almacen",
@@ -178,5 +133,50 @@
     "precio_hoy": 10704.0,
     "diff_abs": 1648.0,
     "diff_pct": 18.2
+  },
+  {
+    "ean": "7790040124516",
+    "nombre": "tost.criollitas x195gr.salvado",
+    "categoria": "Perfumeria",
+    "precio_antes": 1880.0,
+    "precio_hoy": 2222.0,
+    "diff_abs": 342.0,
+    "diff_pct": 18.19
+  },
+  {
+    "ean": "7790040124509",
+    "nombre": "tostadas criollitas x 195 gr. clasica",
+    "categoria": "Perfumeria",
+    "precio_antes": 1880.0,
+    "precio_hoy": 2222.0,
+    "diff_abs": 342.0,
+    "diff_pct": 18.19
+  },
+  {
+    "ean": "7790040124530",
+    "nombre": "tostadas dulces criollitas x 195 gr.",
+    "categoria": "Perfumeria",
+    "precio_antes": 1880.0,
+    "precio_hoy": 2222.0,
+    "diff_abs": 342.0,
+    "diff_pct": 18.19
+  },
+  {
+    "ean": "7790580105013",
+    "nombre": "chocolate cofler block x 170 gm",
+    "categoria": "Almacen",
+    "precio_antes": 7658.0,
+    "precio_hoy": 9016.0,
+    "diff_abs": 1358.0,
+    "diff_pct": 17.73
+  },
+  {
+    "ean": "2021320000004",
+    "nombre": "melon rocio de miel x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 6990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 16.69
   }
 ]

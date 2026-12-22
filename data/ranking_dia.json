@@ -1,97 +1,61 @@
 [
   {
-    "ean": "2021300000000",
-    "nombre": "melon escrito x kilo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2188.0,
-    "precio_hoy": 6990.0,
-    "diff_abs": 4802.0,
-    "diff_pct": 219.47
-  },
-  {
-    "ean": "2022210000005",
-    "nombre": "tomate perita x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 60.12
-  },
-  {
-    "ean": "2021540000006",
-    "nombre": "pelon blanco x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 7290.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 2700.0,
-    "diff_pct": 37.04
-  },
-  {
     "ean": "2022450000001",
     "nombre": "frutillas bandeja x 500 gm",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 7990.0,
+    "precio_antes": 7990.0,
+    "precio_hoy": 9990.0,
     "diff_abs": 2000.0,
-    "diff_pct": 33.39
+    "diff_pct": 25.03
   },
   {
     "ean": "2022180000005",
     "nombre": "tomate larga vida en rama x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 7990.0,
+    "precio_antes": 7990.0,
+    "precio_hoy": 9990.0,
     "diff_abs": 2000.0,
-    "diff_pct": 33.39
+    "diff_pct": 25.03
+  },
+  {
+    "ean": "2022060000002",
+    "nombre": "repollo colorado x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1490.0,
+    "precio_hoy": 1790.0,
+    "diff_abs": 300.0,
+    "diff_pct": 20.13
+  },
+  {
+    "ean": "2021120000006",
+    "nombre": "mandarina murcot x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1690.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 300.0,
+    "diff_pct": 17.75
+  },
+  {
+    "ean": "2022280000004",
+    "nombre": "uvas negras x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 6990.0,
+    "precio_hoy": 7990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 14.31
+  },
+  {
+    "ean": "2021680000003",
+    "nombre": "zapallo brasilero x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2190.0,
+    "precio_hoy": 2390.0,
+    "diff_abs": 200.0,
+    "diff_pct": 9.13
   },
   {
     "ean": "2022220000002",
     "nombre": "tomate redondo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 20.04
-  },
-  {
-    "ean": "2021530000009",
-    "nombre": "pelon amarillo x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 9990.0,
-    "precio_hoy": 11990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 20.02
-  },
-  {
-    "ean": "2021320000004",
-    "nombre": "melon rocio de miel x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 6990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 16.69
-  },
-  {
-    "ean": "2020980000003",
-    "nombre": "limones x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 6990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 16.69
-  },
-  {
-    "ean": "2020640000008",
-    "nombre": "ensalada de frutas x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 8900.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 1090.0,
-    "diff_pct": 12.25
-  },
-  {
-    "ean": "2020920000001",
-    "nombre": "lechuga mantecosa x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 5990.0,
     "precio_hoy": 6490.0,
@@ -99,84 +63,120 @@
     "diff_pct": 8.35
   },
   {
-    "ean": "2021410000006",
-    "nombre": "naranja de ombligo x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2790.0,
-    "precio_hoy": 2990.0,
-    "diff_abs": 200.0,
-    "diff_pct": 7.17
+    "ean": "7790670052869",
+    "nombre": "medallones de carne express x 2 unid.",
+    "categoria": "Congelados",
+    "precio_antes": 2537.0,
+    "precio_hoy": 2664.0,
+    "diff_abs": 127.0,
+    "diff_pct": 5.01
   },
   {
-    "ean": "7798151771384",
-    "nombre": "queso untable tremblay sabor queso azul x 180gm",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2453.0,
-    "precio_hoy": 2453.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7891515586720",
+    "nombre": "alitas de pollo sadia drumette x 400 gm rebozadas",
+    "categoria": "Congelados",
+    "precio_antes": 10032.0,
+    "precio_hoy": 10434.0,
+    "diff_abs": 402.0,
+    "diff_pct": 4.01
   },
   {
-    "ean": "7793913013658",
-    "nombre": "queso untable tregar x 180 gr. cheddar",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 3000.0,
-    "precio_hoy": 3000.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7891515571351",
+    "nombre": "nuggets de pollo sadia crocante x 300 gr.",
+    "categoria": "Congelados",
+    "precio_antes": 6330.0,
+    "precio_hoy": 6583.0,
+    "diff_abs": 253.0,
+    "diff_pct": 4.0
   },
   {
-    "ean": "7798060852990",
-    "nombre": "queso untable tonadita x 180 gr. jamon",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 1988.0,
-    "precio_hoy": 1988.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7891515629458",
+    "nombre": "nuget saurio x 400 gm",
+    "categoria": "Congelados",
+    "precio_antes": 7766.0,
+    "precio_hoy": 8077.0,
+    "diff_abs": 311.0,
+    "diff_pct": 4.0
   },
   {
-    "ean": "7798060853034",
-    "nombre": "queso untable tonadita x 180 gr. gruyere",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 1988.0,
-    "precio_hoy": 1988.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7891515547059",
+    "nombre": "nuggets de pollo crocante sadia x 900 gr.",
+    "categoria": "Congelados",
+    "precio_antes": 17914.0,
+    "precio_hoy": 18631.0,
+    "diff_abs": 717.0,
+    "diff_pct": 4.0
   },
   {
-    "ean": "7798060853003",
-    "nombre": "queso untable tonadita clasico x 180 gr.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 1988.0,
-    "precio_hoy": 1988.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7891515629465",
+    "nombre": "nugget de pollo sadia saurio x 900 gr",
+    "categoria": "Congelados",
+    "precio_antes": 17106.0,
+    "precio_hoy": 17790.0,
+    "diff_abs": 684.0,
+    "diff_pct": 4.0
   },
   {
-    "ean": "7790070621856",
-    "nombre": "ravioles la saltena x 450 gr. pollo y espinaca",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4718.0,
-    "precio_hoy": 4718.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7891515547066",
+    "nombre": "rebozados de pollo sadia chicken fingers x 720 gr.",
+    "categoria": "Congelados",
+    "precio_antes": 15259.0,
+    "precio_hoy": 15869.0,
+    "diff_abs": 610.0,
+    "diff_pct": 4.0
   },
   {
-    "ean": "7790070621870",
-    "nombre": "ravioles la saltena x 450 gr. jamon y mozzarella",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4718.0,
-    "precio_hoy": 4718.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7891515588410",
+    "nombre": "crunchy chicken sadia x 300 gm",
+    "categoria": "Congelados",
+    "precio_antes": 7524.0,
+    "precio_hoy": 7825.0,
+    "diff_abs": 301.0,
+    "diff_pct": 4.0
   },
   {
-    "ean": "7790070621894",
-    "nombre": "ravioles la saltena espinaca y queso x 450 gr.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4718.0,
-    "precio_hoy": 4718.0,
-    "diff_abs": 0.0,
-    "diff_pct": 0.0
+    "ean": "7891515586812",
+    "nombre": "tiritas de pollo rebozadas sadia golden chicken x",
+    "categoria": "Congelados",
+    "precio_antes": 7524.0,
+    "precio_hoy": 7825.0,
+    "diff_abs": 301.0,
+    "diff_pct": 4.0
+  },
+  {
+    "ean": "7790670052579",
+    "nombre": "espinaca congelada green life x 1.100 kg",
+    "categoria": "Congelados",
+    "precio_antes": 10165.0,
+    "precio_hoy": 10571.0,
+    "diff_abs": 406.0,
+    "diff_pct": 3.99
+  },
+  {
+    "ean": "7790670053361",
+    "nombre": "milanesas de soja sadia x 4 unidades",
+    "categoria": "Congelados",
+    "precio_antes": 4586.0,
+    "precio_hoy": 4769.0,
+    "diff_abs": 183.0,
+    "diff_pct": 3.99
+  },
+  {
+    "ean": "7790670052562",
+    "nombre": "espinaca congelado green life x 550 gr.",
+    "categoria": "Congelados",
+    "precio_antes": 5465.0,
+    "precio_hoy": 5683.0,
+    "diff_abs": 218.0,
+    "diff_pct": 3.99
+  },
+  {
+    "ean": "7891515580513",
+    "nombre": "sadinesa de pollo sadia x 100 gr.",
+    "categoria": "Congelados",
+    "precio_antes": 1306.0,
+    "precio_hoy": 1358.0,
+    "diff_abs": 52.0,
+    "diff_pct": 3.98
   }
 ]
