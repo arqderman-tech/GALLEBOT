@@ -1,182 +1,182 @@
 [
   {
-    "ean": "2022450000001",
-    "nombre": "frutillas bandeja x 500 gm",
+    "ean": "2020300000003",
+    "nombre": "cebolla de verdeo x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 7990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 25.03
+    "precio_antes": 4990.0,
+    "precio_hoy": 5990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 20.04
   },
   {
-    "ean": "2022180000005",
-    "nombre": "tomate larga vida en rama x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 7990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 25.03
+    "ean": "7798338291520",
+    "nombre": "yogur las 3 ninas y yo x 190 gm frutilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 1345.0,
+    "precio_hoy": 1545.0,
+    "diff_abs": 200.0,
+    "diff_pct": 14.87
   },
   {
-    "ean": "2022060000002",
-    "nombre": "repollo colorado x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1790.0,
-    "diff_abs": 300.0,
-    "diff_pct": 20.13
+    "ean": "7798338291537",
+    "nombre": "yogur las 3 ninas y yo x 190 gm vainilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 1345.0,
+    "precio_hoy": 1545.0,
+    "diff_abs": 200.0,
+    "diff_pct": 14.87
   },
   {
-    "ean": "2021120000006",
-    "nombre": "mandarina murcot x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1690.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 300.0,
-    "diff_pct": 17.75
+    "ean": "7798338291544",
+    "nombre": "yogur las 3 ninas y yo x 500 gm bebible sabor vainilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2690.0,
+    "precio_hoy": 3090.0,
+    "diff_abs": 400.0,
+    "diff_pct": 14.87
   },
   {
-    "ean": "2022280000004",
-    "nombre": "uvas negras x kg.",
+    "ean": "7798338291551",
+    "nombre": "yogur las 3 ninas y yo x 500 gm sabor frutilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2690.0,
+    "precio_hoy": 3090.0,
+    "diff_abs": 400.0,
+    "diff_pct": 14.87
+  },
+  {
+    "ean": "2010060000009",
+    "nombre": "queso pategras las 3 ninas x kilo",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 19098.0,
+    "precio_hoy": 21626.0,
+    "diff_abs": 2528.0,
+    "diff_pct": 13.24
+  },
+  {
+    "ean": "2010050000002",
+    "nombre": "queso danbo las 3 ninas x kilo",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 15914.0,
+    "precio_hoy": 18020.0,
+    "diff_abs": 2106.0,
+    "diff_pct": 13.23
+  },
+  {
+    "ean": "7798338291346",
+    "nombre": "crema las 3 ninas x 190 ml 4 quesos",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2528.0,
+    "precio_hoy": 2853.0,
+    "diff_abs": 325.0,
+    "diff_pct": 12.86
+  },
+  {
+    "ean": "7798338291353",
+    "nombre": "crema las 3 ninas x 190 ml hongos",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2528.0,
+    "precio_hoy": 2853.0,
+    "diff_abs": 325.0,
+    "diff_pct": 12.86
+  },
+  {
+    "ean": "7798338291094",
+    "nombre": "crema las 3 ninas x 500 ml uht para batir",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 4851.0,
+    "precio_hoy": 5341.0,
+    "diff_abs": 490.0,
+    "diff_pct": 10.1
+  },
+  {
+    "ean": "2022130000000",
+    "nombre": "tomate cherry x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 6990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 14.31
+    "precio_hoy": 7690.0,
+    "diff_abs": 700.0,
+    "diff_pct": 10.01
   },
   {
-    "ean": "2021680000003",
-    "nombre": "zapallo brasilero x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2190.0,
-    "precio_hoy": 2390.0,
-    "diff_abs": 200.0,
-    "diff_pct": 9.13
+    "ean": "7798338291063",
+    "nombre": "crema las 3 ninas x 500 ml uht cocinar",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 4608.0,
+    "precio_hoy": 5060.0,
+    "diff_abs": 452.0,
+    "diff_pct": 9.81
   },
   {
-    "ean": "2022220000002",
-    "nombre": "tomate redondo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 6490.0,
-    "diff_abs": 500.0,
-    "diff_pct": 8.35
+    "ean": "7798338291087",
+    "nombre": "crema las 3 ninas x 200 ml uht para batir",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2298.0,
+    "precio_hoy": 2520.0,
+    "diff_abs": 222.0,
+    "diff_pct": 9.66
   },
   {
-    "ean": "7790670052869",
-    "nombre": "medallones de carne express x 2 unid.",
-    "categoria": "Congelados",
-    "precio_antes": 2537.0,
-    "precio_hoy": 2664.0,
-    "diff_abs": 127.0,
-    "diff_pct": 5.01
+    "ean": "7798338291056",
+    "nombre": "chocolatada las 3 ninas x 200 ml reducida en lactosa",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 1236.0,
+    "precio_hoy": 1330.0,
+    "diff_abs": 94.0,
+    "diff_pct": 7.61
   },
   {
-    "ean": "7891515586720",
-    "nombre": "alitas de pollo sadia drumette x 400 gm rebozadas",
-    "categoria": "Congelados",
-    "precio_antes": 10032.0,
-    "precio_hoy": 10434.0,
-    "diff_abs": 402.0,
-    "diff_pct": 4.01
+    "ean": "7798338290479",
+    "nombre": "leche apostoles x 1 litro entera larga vida",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2078.0,
+    "precio_hoy": 2165.0,
+    "diff_abs": 87.0,
+    "diff_pct": 4.19
   },
   {
-    "ean": "7891515571351",
-    "nombre": "nuggets de pollo sadia crocante x 300 gr.",
-    "categoria": "Congelados",
-    "precio_antes": 6330.0,
-    "precio_hoy": 6583.0,
-    "diff_abs": 253.0,
-    "diff_pct": 4.0
+    "ean": "7798338290110",
+    "nombre": "leche apostoles descremada larga vida x 1 litro",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2078.0,
+    "precio_hoy": 2165.0,
+    "diff_abs": 87.0,
+    "diff_pct": 4.19
   },
   {
-    "ean": "7891515629458",
-    "nombre": "nuget saurio x 400 gm",
-    "categoria": "Congelados",
-    "precio_antes": 7766.0,
-    "precio_hoy": 8077.0,
-    "diff_abs": 311.0,
-    "diff_pct": 4.0
+    "ean": "7798338291803",
+    "nombre": "leche las 3 ninas larga vida x 1 litro proteina",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2551.0,
+    "precio_hoy": 2593.0,
+    "diff_abs": 42.0,
+    "diff_pct": 1.65
   },
   {
-    "ean": "7891515547059",
-    "nombre": "nuggets de pollo crocante sadia x 900 gr.",
-    "categoria": "Congelados",
-    "precio_antes": 17914.0,
-    "precio_hoy": 18631.0,
-    "diff_abs": 717.0,
-    "diff_pct": 4.0
+    "ean": "7798338290035",
+    "nombre": "leche tres nia?a?as liviana",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2204.0,
+    "precio_hoy": 2213.0,
+    "diff_abs": 9.0,
+    "diff_pct": 0.41
   },
   {
-    "ean": "7891515629465",
-    "nombre": "nugget de pollo sadia saurio x 900 gr",
-    "categoria": "Congelados",
-    "precio_antes": 17106.0,
-    "precio_hoy": 17790.0,
-    "diff_abs": 684.0,
-    "diff_pct": 4.0
+    "ean": "7798338291469",
+    "nombre": "leche las tres ninas x 1 litro parcialmente descremada 2 %lv",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2204.0,
+    "precio_hoy": 2213.0,
+    "diff_abs": 9.0,
+    "diff_pct": 0.41
   },
   {
-    "ean": "7891515547066",
-    "nombre": "rebozados de pollo sadia chicken fingers x 720 gr.",
-    "categoria": "Congelados",
-    "precio_antes": 15259.0,
-    "precio_hoy": 15869.0,
-    "diff_abs": 610.0,
-    "diff_pct": 4.0
-  },
-  {
-    "ean": "7891515588410",
-    "nombre": "crunchy chicken sadia x 300 gm",
-    "categoria": "Congelados",
-    "precio_antes": 7524.0,
-    "precio_hoy": 7825.0,
-    "diff_abs": 301.0,
-    "diff_pct": 4.0
-  },
-  {
-    "ean": "7891515586812",
-    "nombre": "tiritas de pollo rebozadas sadia golden chicken x",
-    "categoria": "Congelados",
-    "precio_antes": 7524.0,
-    "precio_hoy": 7825.0,
-    "diff_abs": 301.0,
-    "diff_pct": 4.0
-  },
-  {
-    "ean": "7790670052579",
-    "nombre": "espinaca congelada green life x 1.100 kg",
-    "categoria": "Congelados",
-    "precio_antes": 10165.0,
-    "precio_hoy": 10571.0,
-    "diff_abs": 406.0,
-    "diff_pct": 3.99
-  },
-  {
-    "ean": "7790670053361",
-    "nombre": "milanesas de soja sadia x 4 unidades",
-    "categoria": "Congelados",
-    "precio_antes": 4586.0,
-    "precio_hoy": 4769.0,
-    "diff_abs": 183.0,
-    "diff_pct": 3.99
-  },
-  {
-    "ean": "7790670052562",
-    "nombre": "espinaca congelado green life x 550 gr.",
-    "categoria": "Congelados",
-    "precio_antes": 5465.0,
-    "precio_hoy": 5683.0,
-    "diff_abs": 218.0,
-    "diff_pct": 3.99
-  },
-  {
-    "ean": "7891515580513",
-    "nombre": "sadinesa de pollo sadia x 100 gr.",
-    "categoria": "Congelados",
-    "precio_antes": 1306.0,
-    "precio_hoy": 1358.0,
-    "diff_abs": 52.0,
-    "diff_pct": 3.98
+    "ean": "7798338290301",
+    "nombre": "leche las tres ninas  x 1 litro descremada 0 % larga vida",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2204.0,
+    "precio_hoy": 2213.0,
+    "diff_abs": 9.0,
+    "diff_pct": 0.41
   }
 ]

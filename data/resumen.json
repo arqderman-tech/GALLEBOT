@@ -1,9 +1,9 @@
 {
-  "fecha": "20261222",
-  "total_productos": 7097,
-  "variacion_dia": 0.03,
+  "fecha": "20261223",
+  "total_productos": 7067,
+  "variacion_dia": 0.02,
   "variacion_7d": 0.46,
-  "variacion_mes": 1.37,
+  "variacion_mes": 1.38,
   "variacion_anio": null,
   "categorias_dia": [
     {
@@ -11,87 +11,123 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 1602
+      "total_productos": 1593
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": 0.08,
-      "productos_subieron": 15,
-      "productos_bajaron": 3,
-      "total_productos": 1241
+      "variacion_pct_promedio": 0.13,
+      "productos_subieron": 20,
+      "productos_bajaron": 2,
+      "total_productos": 1237
     },
     {
       "categoria": "Congelados",
-      "variacion_pct_promedio": 0.55,
-      "productos_subieron": 46,
-      "productos_bajaron": 0,
-      "total_productos": 258
-    },
-    {
-      "categoria": "Limpieza",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 921
+      "total_productos": 255
+    },
+    {
+      "categoria": "Limpieza",
+      "variacion_pct_promedio": -0.05,
+      "productos_subieron": 0,
+      "productos_bajaron": 6,
+      "total_productos": 923
     },
     {
       "categoria": "Cuidado Personal",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 989
+      "total_productos": 986
     },
     {
       "categoria": "Almacen",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 2078
+      "total_productos": 2064
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "2021660000009",
-      "nombre": "zapallito redondo x kg.",
+      "ean": "2022210000005",
+      "nombre": "tomate perita x kg.",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 1990.0,
-      "precio_hoy": 1590.0,
-      "diff_abs": -400.0,
-      "diff_pct": -20.1
+      "precio_antes": 7990.0,
+      "precio_hoy": 6990.0,
+      "diff_abs": -1000.0,
+      "diff_pct": -12.52
     },
     {
-      "ean": "2022250000003",
-      "nombre": "uvas blancas x kg.",
+      "ean": "2020180000001",
+      "nombre": "calabacita x kg.",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 15390.0,
-      "precio_hoy": 13990.0,
-      "diff_abs": -1400.0,
-      "diff_pct": -9.1
+      "precio_antes": 2790.0,
+      "precio_hoy": 2490.0,
+      "diff_abs": -300.0,
+      "diff_pct": -10.75
     },
     {
-      "ean": "2020920000001",
-      "nombre": "lechuga mantecosa x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 6490.0,
-      "precio_hoy": 5990.0,
-      "diff_abs": -500.0,
-      "diff_pct": -7.7
+      "ean": "7891112094604",
+      "nombre": "tenedores tramontina new kolor x 3 color rojo",
+      "categoria": "Limpieza",
+      "precio_antes": 4309.0,
+      "precio_hoy": 3997.0,
+      "diff_abs": -312.0,
+      "diff_pct": -7.24
     },
     {
-      "ean": "7790070626110",
-      "nombre": "ravioles rina x 300 gr carne a las finas hierbas",
+      "ean": "7891112018648",
+      "nombre": "cuchillos tramontina dynamic x 3 unid.",
+      "categoria": "Limpieza",
+      "precio_antes": 8326.0,
+      "precio_hoy": 7723.0,
+      "diff_abs": -603.0,
+      "diff_pct": -7.24
+    },
+    {
+      "ean": "7891112066526",
+      "nombre": "cuchara de te tramontina new kolor x 3 negras",
+      "categoria": "Limpieza",
+      "precio_antes": 2837.0,
+      "precio_hoy": 2632.0,
+      "diff_abs": -205.0,
+      "diff_pct": -7.23
+    },
+    {
+      "ean": "7891112017214",
+      "nombre": "cucharas tramontina dynamic x3 mango madera",
+      "categoria": "Limpieza",
+      "precio_antes": 9625.0,
+      "precio_hoy": 8929.0,
+      "diff_abs": -696.0,
+      "diff_pct": -7.23
+    },
+    {
+      "ean": "7891112066472",
+      "nombre": "tenedores tramontina new kolor x 3 unid.",
+      "categoria": "Limpieza",
+      "precio_antes": 4305.0,
+      "precio_hoy": 3994.0,
+      "diff_abs": -311.0,
+      "diff_pct": -7.22
+    },
+    {
+      "ean": "7891112066489",
+      "nombre": "cuchara tramontina new kolor mesa x 3 unidades negra",
+      "categoria": "Limpieza",
+      "precio_antes": 4839.0,
+      "precio_hoy": 4490.0,
+      "diff_abs": -349.0,
+      "diff_pct": -7.21
+    },
+    {
+      "ean": "7790079025303",
+      "nombre": "ravioles paladini x 500 gr. jamon y mozarella",
       "categoria": "Lacteos Y Frescos",
-      "precio_antes": 5115.0,
-      "precio_hoy": 5115.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "2023670000000",
-      "nombre": "salame baston paladini picado grueso x kilo",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 32967.0,
-      "precio_hoy": 32967.0,
+      "precio_antes": 4842.0,
+      "precio_hoy": 4842.0,
       "diff_abs": 0.0,
       "diff_pct": 0.0
     },
@@ -103,45 +139,9 @@
       "precio_hoy": 32967.0,
       "diff_abs": 0.0,
       "diff_pct": 0.0
-    },
-    {
-      "ean": "7793913013665",
-      "nombre": "ricotta untable entera tregar x 290 gr.",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 4975.0,
-      "precio_hoy": 4975.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "7793913013672",
-      "nombre": "ricotta magra tregar x 290 gr.",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 4975.0,
-      "precio_hoy": 4975.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "7794990880775",
-      "nombre": "ricotta la paulina x 480 gr semigrasa",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 4324.0,
-      "precio_hoy": 4324.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
-    },
-    {
-      "ean": "7794990089017",
-      "nombre": "ricotta la paulina entera x 480 gr",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 4599.0,
-      "precio_hoy": 4599.0,
-      "diff_abs": 0.0,
-      "diff_pct": 0.0
     }
   ],
-  "productos_subieron_dia": 61,
-  "productos_bajaron_dia": 3,
-  "productos_sin_cambio_dia": 7025
+  "productos_subieron_dia": 20,
+  "productos_bajaron_dia": 8,
+  "productos_sin_cambio_dia": 7030
 }
