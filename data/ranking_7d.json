@@ -27,13 +27,13 @@
     "diff_pct": 62.66
   },
   {
-    "ean": "7795184132434",
-    "nombre": "choclo noel x300gr.grano",
+    "ean": "7500810053003",
+    "nombre": "snack takis x 85 gr blue heat",
     "categoria": "Almacen",
-    "precio_antes": 1679.0,
-    "precio_hoy": 2512.0,
-    "diff_abs": 833.0,
-    "diff_pct": 49.61
+    "precio_antes": 2025.0,
+    "precio_hoy": 3240.0,
+    "diff_abs": 1215.0,
+    "diff_pct": 60.0
   },
   {
     "ean": "7790895651649",
@@ -54,24 +54,6 @@
     "diff_pct": 48.76
   },
   {
-    "ean": "2022210000005",
-    "nombre": "tomate perita x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 6990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 40.08
-  },
-  {
-    "ean": "7500810053003",
-    "nombre": "snack takis x 85 gr blue heat",
-    "categoria": "Almacen",
-    "precio_antes": 2469.0,
-    "precio_hoy": 3240.0,
-    "diff_abs": 771.0,
-    "diff_pct": 31.23
-  },
-  {
     "ean": "2019950000006",
     "nombre": "akusay x kg.",
     "categoria": "Frutas Y Verduras",
@@ -79,15 +61,6 @@
     "precio_hoy": 4990.0,
     "diff_abs": 1000.0,
     "diff_pct": 25.06
-  },
-  {
-    "ean": "77961815",
-    "nombre": "bombones bon o bon blanco x 450 gr.",
-    "categoria": "Almacen",
-    "precio_antes": 631.0,
-    "precio_hoy": 779.0,
-    "diff_abs": 148.0,
-    "diff_pct": 23.45
   },
   {
     "ean": "2020570000000",
@@ -99,84 +72,111 @@
     "diff_pct": 19.09
   },
   {
-    "ean": "7790580106935",
-    "nombre": "bombon de fruta mogul x500gr.",
-    "categoria": "Almacen",
-    "precio_antes": 9056.0,
-    "precio_hoy": 10704.0,
-    "diff_abs": 1648.0,
-    "diff_pct": 18.2
+    "ean": "7798338291520",
+    "nombre": "yogur las 3 ninas y yo x 190 gm frutilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 1345.0,
+    "precio_hoy": 1545.0,
+    "diff_abs": 200.0,
+    "diff_pct": 14.87
   },
   {
-    "ean": "7790040124516",
-    "nombre": "tost.criollitas x195gr.salvado",
-    "categoria": "Perfumeria",
-    "precio_antes": 1880.0,
-    "precio_hoy": 2222.0,
-    "diff_abs": 342.0,
-    "diff_pct": 18.19
+    "ean": "7798338291537",
+    "nombre": "yogur las 3 ninas y yo x 190 gm vainilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 1345.0,
+    "precio_hoy": 1545.0,
+    "diff_abs": 200.0,
+    "diff_pct": 14.87
   },
   {
-    "ean": "7790040124509",
-    "nombre": "tostadas criollitas x 195 gr. clasica",
-    "categoria": "Perfumeria",
-    "precio_antes": 1880.0,
-    "precio_hoy": 2222.0,
-    "diff_abs": 342.0,
-    "diff_pct": 18.19
+    "ean": "7798338291544",
+    "nombre": "yogur las 3 ninas y yo x 500 gm bebible sabor vainilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2690.0,
+    "precio_hoy": 3090.0,
+    "diff_abs": 400.0,
+    "diff_pct": 14.87
   },
   {
-    "ean": "7790040124530",
-    "nombre": "tostadas dulces criollitas x 195 gr.",
-    "categoria": "Perfumeria",
-    "precio_antes": 1880.0,
-    "precio_hoy": 2222.0,
-    "diff_abs": 342.0,
-    "diff_pct": 18.19
+    "ean": "7798338291551",
+    "nombre": "yogur las 3 ninas y yo x 500 gm sabor frutilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2690.0,
+    "precio_hoy": 3090.0,
+    "diff_abs": 400.0,
+    "diff_pct": 14.87
   },
   {
-    "ean": "7790580105013",
-    "nombre": "chocolate cofler block x 170 gm",
-    "categoria": "Almacen",
-    "precio_antes": 7658.0,
-    "precio_hoy": 9016.0,
-    "diff_abs": 1358.0,
-    "diff_pct": 17.73
-  },
-  {
-    "ean": "2021320000004",
-    "nombre": "melon rocio de miel x kg.",
+    "ean": "2021840000003",
+    "nombre": "pimiento verde x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 6990.0,
+    "precio_antes": 6990.0,
+    "precio_hoy": 7990.0,
     "diff_abs": 1000.0,
-    "diff_pct": 16.69
+    "diff_pct": 14.31
   },
   {
-    "ean": "7790580129637",
-    "nombre": "jugo polvo bc frut-limon x7gr.",
-    "categoria": "Bebidas",
-    "precio_antes": 362.0,
-    "precio_hoy": 419.0,
-    "diff_abs": 57.0,
-    "diff_pct": 15.75
+    "ean": "2010060000009",
+    "nombre": "queso pategras las 3 ninas x kilo",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 19098.0,
+    "precio_hoy": 21626.0,
+    "diff_abs": 2528.0,
+    "diff_pct": 13.24
   },
   {
-    "ean": "7790580129958",
-    "nombre": "jugo en polvo bc mango-naranja x 7 gr.",
-    "categoria": "Bebidas",
-    "precio_antes": 362.0,
-    "precio_hoy": 419.0,
-    "diff_abs": 57.0,
-    "diff_pct": 15.75
+    "ean": "2010050000002",
+    "nombre": "queso danbo las 3 ninas x kilo",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 15914.0,
+    "precio_hoy": 18020.0,
+    "diff_abs": 2106.0,
+    "diff_pct": 13.23
   },
   {
-    "ean": "7790580129941",
-    "nombre": "jugo polvo bc limonada x7gr.",
-    "categoria": "Bebidas",
-    "precio_antes": 362.0,
-    "precio_hoy": 419.0,
-    "diff_abs": 57.0,
-    "diff_pct": 15.75
+    "ean": "7798338291346",
+    "nombre": "crema las 3 ninas x 190 ml 4 quesos",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2528.0,
+    "precio_hoy": 2853.0,
+    "diff_abs": 325.0,
+    "diff_pct": 12.86
+  },
+  {
+    "ean": "7798338291353",
+    "nombre": "crema las 3 ninas x 190 ml hongos",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2528.0,
+    "precio_hoy": 2853.0,
+    "diff_abs": 325.0,
+    "diff_pct": 12.86
+  },
+  {
+    "ean": "2020640000008",
+    "nombre": "ensalada de frutas x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 8900.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 1090.0,
+    "diff_pct": 12.25
+  },
+  {
+    "ean": "2021540000006",
+    "nombre": "pelon blanco x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 8990.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 11.12
+  },
+  {
+    "ean": "7798338291094",
+    "nombre": "crema las 3 ninas x 500 ml uht para batir",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 4851.0,
+    "precio_hoy": 5341.0,
+    "diff_abs": 490.0,
+    "diff_pct": 10.1
   }
 ]

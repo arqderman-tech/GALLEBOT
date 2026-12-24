@@ -1,8 +1,8 @@
 {
-  "fecha": "20261223",
-  "total_productos": 7067,
-  "variacion_dia": 0.02,
-  "variacion_7d": 0.46,
+  "fecha": "20261224",
+  "total_productos": 7110,
+  "variacion_dia": 0.0,
+  "variacion_7d": 0.06,
   "variacion_mes": 1.38,
   "variacion_anio": null,
   "categorias_dia": [
@@ -11,14 +11,14 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 1593
+      "total_productos": 1590
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": 0.13,
-      "productos_subieron": 20,
-      "productos_bajaron": 2,
-      "total_productos": 1237
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 1241
     },
     {
       "categoria": "Congelados",
@@ -29,119 +29,119 @@
     },
     {
       "categoria": "Limpieza",
-      "variacion_pct_promedio": -0.05,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 6,
-      "total_productos": 923
+      "productos_bajaron": 0,
+      "total_productos": 921
     },
     {
       "categoria": "Cuidado Personal",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 986
+      "total_productos": 981
     },
     {
       "categoria": "Almacen",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "total_productos": 2064
+      "total_productos": 2055
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "2022210000005",
-      "nombre": "tomate perita x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 7990.0,
-      "precio_hoy": 6990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -12.52
-    },
-    {
-      "ean": "2020180000001",
-      "nombre": "calabacita x kg.",
-      "categoria": "Frutas Y Verduras",
-      "precio_antes": 2790.0,
-      "precio_hoy": 2490.0,
-      "diff_abs": -300.0,
-      "diff_pct": -10.75
-    },
-    {
-      "ean": "7891112094604",
-      "nombre": "tenedores tramontina new kolor x 3 color rojo",
-      "categoria": "Limpieza",
-      "precio_antes": 4309.0,
-      "precio_hoy": 3997.0,
-      "diff_abs": -312.0,
-      "diff_pct": -7.24
-    },
-    {
-      "ean": "7891112018648",
-      "nombre": "cuchillos tramontina dynamic x 3 unid.",
-      "categoria": "Limpieza",
-      "precio_antes": 8326.0,
-      "precio_hoy": 7723.0,
-      "diff_abs": -603.0,
-      "diff_pct": -7.24
-    },
-    {
-      "ean": "7891112066526",
-      "nombre": "cuchara de te tramontina new kolor x 3 negras",
-      "categoria": "Limpieza",
-      "precio_antes": 2837.0,
-      "precio_hoy": 2632.0,
-      "diff_abs": -205.0,
-      "diff_pct": -7.23
-    },
-    {
-      "ean": "7891112017214",
-      "nombre": "cucharas tramontina dynamic x3 mango madera",
-      "categoria": "Limpieza",
-      "precio_antes": 9625.0,
-      "precio_hoy": 8929.0,
-      "diff_abs": -696.0,
-      "diff_pct": -7.23
-    },
-    {
-      "ean": "7891112066472",
-      "nombre": "tenedores tramontina new kolor x 3 unid.",
-      "categoria": "Limpieza",
-      "precio_antes": 4305.0,
-      "precio_hoy": 3994.0,
-      "diff_abs": -311.0,
-      "diff_pct": -7.22
-    },
-    {
-      "ean": "7891112066489",
-      "nombre": "cuchara tramontina new kolor mesa x 3 unidades negra",
-      "categoria": "Limpieza",
-      "precio_antes": 4839.0,
-      "precio_hoy": 4490.0,
-      "diff_abs": -349.0,
-      "diff_pct": -7.21
-    },
-    {
-      "ean": "7790079025303",
-      "nombre": "ravioles paladini x 500 gr. jamon y mozarella",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 4842.0,
-      "precio_hoy": 4842.0,
+      "ean": "7790310985830",
+      "nombre": "3ds queso x 85 gr.",
+      "categoria": "Almacen",
+      "precio_antes": 3981.0,
+      "precio_hoy": 3981.0,
       "diff_abs": 0.0,
       "diff_pct": 0.0
     },
     {
-      "ean": "2010690000004",
-      "nombre": "salame baston paladini picado fino x kilo",
-      "categoria": "Lacteos Y Frescos",
-      "precio_antes": 32967.0,
-      "precio_hoy": 32967.0,
+      "ean": "7790310985137",
+      "nombre": "3ds queso x143gr.",
+      "categoria": "Almacen",
+      "precio_antes": 5545.0,
+      "precio_hoy": 5545.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7790310985113",
+      "nombre": "3ds sabor queso x 43 gm",
+      "categoria": "Almacen",
+      "precio_antes": 2370.0,
+      "precio_hoy": 2370.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7791728246629",
+      "nombre": "ac. de oliva zuccardi x 500 ml coratina",
+      "categoria": "Almacen",
+      "precio_antes": 24484.0,
+      "precio_hoy": 24484.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "763571722428",
+      "nombre": "ac.de coco entrenuts x200virg.",
+      "categoria": "Almacen",
+      "precio_antes": 9564.0,
+      "precio_hoy": 9564.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7798080520657",
+      "nombre": "ac.ol.l.toscana x250ml.ajo",
+      "categoria": "Almacen",
+      "precio_antes": 10814.0,
+      "precio_hoy": 10814.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7798080520534",
+      "nombre": "ac.ol.l.toscana x250ml.albahac",
+      "categoria": "Almacen",
+      "precio_antes": 10814.0,
+      "precio_hoy": 10814.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7791728246612",
+      "nombre": "ac.ol.zuccardi x250ml.coratina",
+      "categoria": "Almacen",
+      "precio_antes": 14282.0,
+      "precio_hoy": 14282.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7791728246575",
+      "nombre": "ac.ol.zuccardi x250ml.picual",
+      "categoria": "Almacen",
+      "precio_antes": 14282.0,
+      "precio_hoy": 14282.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7791728241181",
+      "nombre": "ac.ol.zuelo x500ml.bot.intenso",
+      "categoria": "Almacen",
+      "precio_antes": 19077.0,
+      "precio_hoy": 19077.0,
       "diff_abs": 0.0,
       "diff_pct": 0.0
     }
   ],
-  "productos_subieron_dia": 20,
-  "productos_bajaron_dia": 8,
-  "productos_sin_cambio_dia": 7030
+  "productos_subieron_dia": 0,
+  "productos_bajaron_dia": 0,
+  "productos_sin_cambio_dia": 7043
 }
