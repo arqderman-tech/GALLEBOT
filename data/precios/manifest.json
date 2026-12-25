@@ -17,10 +17,10 @@
     },
     {
       "archivo": "precios_0003.csv",
-      "filas": 371101,
-      "bytes": 32249478,
+      "filas": 378211,
+      "bytes": 32868128,
       "fecha_min": "20261024",
-      "fecha_max": "20261224"
+      "fecha_max": "20261225"
     }
   ]
 }
