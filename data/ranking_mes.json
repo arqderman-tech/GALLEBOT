@@ -1,14 +1,5 @@
 [
   {
-    "ean": "2021820000009",
-    "nombre": "pimiento rojo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 8990.0,
-    "diff_abs": 4000.0,
-    "diff_pct": 80.16
-  },
-  {
     "ean": "2020980000003",
     "nombre": "limones x kg.",
     "categoria": "Frutas Y Verduras",
@@ -36,8 +27,8 @@
     "diff_pct": 66.89
   },
   {
-    "ean": "2021790000009",
-    "nombre": "pimiento amarillo x kg.",
+    "ean": "2022450000001",
+    "nombre": "frutillas bandeja x 500 gm",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 5990.0,
     "precio_hoy": 9990.0,
@@ -45,8 +36,8 @@
     "diff_pct": 66.78
   },
   {
-    "ean": "2022450000001",
-    "nombre": "frutillas bandeja x 500 gm",
+    "ean": "2021790000009",
+    "nombre": "pimiento amarillo x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 5990.0,
     "precio_hoy": 9990.0,
@@ -99,6 +90,15 @@
     "diff_pct": 50.13
   },
   {
+    "ean": "2021820000009",
+    "nombre": "pimiento rojo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 8990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 50.08
+  },
+  {
     "ean": "7797581000132",
     "nombre": "bolsa aspiradora",
     "categoria": "Limpieza",
@@ -115,15 +115,6 @@
     "precio_hoy": 16303.0,
     "diff_abs": 4759.0,
     "diff_pct": 41.22
-  },
-  {
-    "ean": "2021410000006",
-    "nombre": "naranja de ombligo x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2190.0,
-    "precio_hoy": 2990.0,
-    "diff_abs": 800.0,
-    "diff_pct": 36.53
   },
   {
     "ean": "2023990000001",
@@ -178,5 +169,14 @@
     "precio_hoy": 25175.0,
     "diff_abs": 5859.0,
     "diff_pct": 30.33
+  },
+  {
+    "ean": "2022220000002",
+    "nombre": "tomate redondo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 6490.0,
+    "diff_abs": 1500.0,
+    "diff_pct": 30.06
   }
 ]

@@ -9,13 +9,13 @@
     "diff_pct": 219.47
   },
   {
-    "ean": "2020980000003",
-    "nombre": "limones x kg.",
+    "ean": "2022450000001",
+    "nombre": "frutillas bandeja x 500 gm",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 3590.0,
-    "precio_hoy": 6990.0,
-    "diff_abs": 3400.0,
-    "diff_pct": 94.71
+    "precio_antes": 5990.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 4000.0,
+    "diff_pct": 66.78
   },
   {
     "ean": "2022180000005",
@@ -27,22 +27,22 @@
     "diff_pct": 66.78
   },
   {
-    "ean": "2022450000001",
-    "nombre": "frutillas bandeja x 500 gm",
+    "ean": "2022210000005",
+    "nombre": "tomate perita x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 4000.0,
-    "diff_pct": 66.78
+    "precio_antes": 4990.0,
+    "precio_hoy": 6990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 40.08
   },
   {
-    "ean": "2021780000002",
-    "nombre": "perejil x kg.",
+    "ean": "2021540000006",
+    "nombre": "pelon blanco x kilo",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 2990.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 33.44
+    "precio_antes": 7290.0,
+    "precio_hoy": 9990.0,
+    "diff_abs": 2700.0,
+    "diff_pct": 37.04
   },
   {
     "ean": "2022220000002",
@@ -54,13 +54,31 @@
     "diff_pct": 30.06
   },
   {
-    "ean": "7798338291537",
-    "nombre": "yogur las 3 ninas y yo x 190 gm vainilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 1345.0,
-    "precio_hoy": 1545.0,
-    "diff_abs": 200.0,
-    "diff_pct": 14.87
+    "ean": "2021530000009",
+    "nombre": "pelon amarillo x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 9990.0,
+    "precio_hoy": 11990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 20.02
+  },
+  {
+    "ean": "2021120000006",
+    "nombre": "mandarina murcot x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 1690.0,
+    "precio_hoy": 1990.0,
+    "diff_abs": 300.0,
+    "diff_pct": 17.75
+  },
+  {
+    "ean": "2020980000003",
+    "nombre": "limones x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 6990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 16.69
   },
   {
     "ean": "7798338291520",
@@ -72,8 +90,8 @@
     "diff_pct": 14.87
   },
   {
-    "ean": "7798338291544",
-    "nombre": "yogur las 3 ninas y yo x 500 gm bebible sabor vainilla",
+    "ean": "7798338291551",
+    "nombre": "yogur las 3 ninas y yo x 500 gm sabor frutilla",
     "categoria": "Lacteos Y Frescos",
     "precio_antes": 2690.0,
     "precio_hoy": 3090.0,
@@ -81,8 +99,17 @@
     "diff_pct": 14.87
   },
   {
-    "ean": "7798338291551",
-    "nombre": "yogur las 3 ninas y yo x 500 gm sabor frutilla",
+    "ean": "7798338291537",
+    "nombre": "yogur las 3 ninas y yo x 190 gm vainilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 1345.0,
+    "precio_hoy": 1545.0,
+    "diff_abs": 200.0,
+    "diff_pct": 14.87
+  },
+  {
+    "ean": "7798338291544",
+    "nombre": "yogur las 3 ninas y yo x 500 gm bebible sabor vainilla",
     "categoria": "Lacteos Y Frescos",
     "precio_antes": 2690.0,
     "precio_hoy": 3090.0,
@@ -135,15 +162,6 @@
     "diff_pct": 12.25
   },
   {
-    "ean": "2021540000006",
-    "nombre": "pelon blanco x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 8990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 11.12
-  },
-  {
     "ean": "7798338291094",
     "nombre": "crema las 3 ninas x 500 ml uht para batir",
     "categoria": "Lacteos Y Frescos",
@@ -160,23 +178,5 @@
     "precio_hoy": 7690.0,
     "diff_abs": 700.0,
     "diff_pct": 10.01
-  },
-  {
-    "ean": "7798338291063",
-    "nombre": "crema las 3 ninas x 500 ml uht cocinar",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4608.0,
-    "precio_hoy": 5060.0,
-    "diff_abs": 452.0,
-    "diff_pct": 9.81
-  },
-  {
-    "ean": "7798338291087",
-    "nombre": "crema las 3 ninas x 200 ml uht para batir",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2298.0,
-    "precio_hoy": 2520.0,
-    "diff_abs": 222.0,
-    "diff_pct": 9.66
   }
 ]
