@@ -1,5 +1,32 @@
 [
   {
+    "ean": "2020910000004",
+    "nombre": "lechuga de hoja x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 5990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 100.33
+  },
+  {
+    "ean": "2022450000001",
+    "nombre": "frutillas bandeja x 500 gm",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 11990.0,
+    "diff_abs": 6000.0,
+    "diff_pct": 100.17
+  },
+  {
+    "ean": "2021840000003",
+    "nombre": "pimiento verde x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 4990.0,
+    "precio_hoy": 8990.0,
+    "diff_abs": 4000.0,
+    "diff_pct": 80.16
+  },
+  {
     "ean": "2020980000003",
     "nombre": "limones x kg.",
     "categoria": "Frutas Y Verduras",
@@ -18,8 +45,8 @@
     "diff_pct": 66.89
   },
   {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
+    "ean": "2019950000006",
+    "nombre": "akusay x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 4990.0,
@@ -27,8 +54,8 @@
     "diff_pct": 66.89
   },
   {
-    "ean": "2022450000001",
-    "nombre": "frutillas bandeja x 500 gm",
+    "ean": "2021790000009",
+    "nombre": "pimiento amarillo x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 5990.0,
     "precio_hoy": 9990.0,
@@ -36,8 +63,8 @@
     "diff_pct": 66.78
   },
   {
-    "ean": "2021790000009",
-    "nombre": "pimiento amarillo x kg.",
+    "ean": "2021820000009",
+    "nombre": "pimiento rojo x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 5990.0,
     "precio_hoy": 9990.0,
@@ -52,15 +79,6 @@
     "precio_hoy": 1590.0,
     "diff_abs": 600.0,
     "diff_pct": 60.61
-  },
-  {
-    "ean": "2021840000003",
-    "nombre": "pimiento verde x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 60.12
   },
   {
     "ean": "7792260000564",
@@ -81,22 +99,13 @@
     "diff_pct": 53.0
   },
   {
-    "ean": "2020920000001",
-    "nombre": "lechuga mantecosa x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 50.13
-  },
-  {
-    "ean": "2021820000009",
-    "nombre": "pimiento rojo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 5990.0,
-    "precio_hoy": 8990.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 50.08
+    "ean": "7795184132434",
+    "nombre": "choclo noel x300gr.grano",
+    "categoria": "Almacen",
+    "precio_antes": 1679.0,
+    "precio_hoy": 2512.0,
+    "diff_abs": 833.0,
+    "diff_pct": 49.61
   },
   {
     "ean": "7797581000132",
@@ -106,6 +115,15 @@
     "precio_hoy": 5891.0,
     "diff_abs": 1931.0,
     "diff_pct": 48.76
+  },
+  {
+    "ean": "2020160000007",
+    "nombre": "brocoli x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 3390.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 1600.0,
+    "diff_pct": 47.2
   },
   {
     "ean": "88850511",
@@ -135,6 +153,15 @@
     "diff_pct": 34.68
   },
   {
+    "ean": "2020120000009",
+    "nombre": "berengena negra x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
+  },
+  {
     "ean": "2021780000002",
     "nombre": "perejil x kg.",
     "categoria": "Frutas Y Verduras",
@@ -144,39 +171,12 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "2020970000006",
-    "nombre": "lima x kg.",
+    "ean": "2020960000009",
+    "nombre": "lechuga repollada x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 7490.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 2500.0,
-    "diff_pct": 33.38
-  },
-  {
-    "ean": "7500810053003",
-    "nombre": "snack takis x 85 gr blue heat",
-    "categoria": "Almacen",
-    "precio_antes": 2469.0,
-    "precio_hoy": 3240.0,
-    "diff_abs": 771.0,
-    "diff_pct": 31.23
-  },
-  {
-    "ean": "7790070761071",
-    "nombre": "espumante nieto senetiner x 750 ml grand cuvee extra brut",
-    "categoria": "Bebidas",
-    "precio_antes": 19316.0,
-    "precio_hoy": 25175.0,
-    "diff_abs": 5859.0,
-    "diff_pct": 30.33
-  },
-  {
-    "ean": "2022220000002",
-    "nombre": "tomate redondo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 6490.0,
-    "diff_abs": 1500.0,
-    "diff_pct": 30.06
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
   }
 ]
