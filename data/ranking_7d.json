@@ -1,12 +1,21 @@
 [
   {
-    "ean": "2022450000001",
-    "nombre": "frutillas bandeja x 500 gm",
+    "ean": "2021880000001",
+    "nombre": "pomelo sanguineo x kg.",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 7990.0,
-    "precio_hoy": 11990.0,
-    "diff_abs": 4000.0,
-    "diff_pct": 50.06
+    "precio_antes": 1990.0,
+    "precio_hoy": 4990.0,
+    "diff_abs": 3000.0,
+    "diff_pct": 150.75
+  },
+  {
+    "ean": "2021020000007",
+    "nombre": "hinojo x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
   },
   {
     "ean": "2020000000006",
@@ -27,24 +36,6 @@
     "diff_pct": 25.06
   },
   {
-    "ean": "2022180000005",
-    "nombre": "tomate larga vida en rama x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 7990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 25.03
-  },
-  {
-    "ean": "2022060000002",
-    "nombre": "repollo colorado x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 1490.0,
-    "precio_hoy": 1790.0,
-    "diff_abs": 300.0,
-    "diff_pct": 20.13
-  },
-  {
     "ean": "2020300000003",
     "nombre": "cebolla de verdeo x kg.",
     "categoria": "Frutas Y Verduras",
@@ -63,31 +54,22 @@
     "diff_pct": 20.04
   },
   {
-    "ean": "2021120000006",
-    "nombre": "mandarina murcot x kg.",
+    "ean": "2022450000001",
+    "nombre": "frutillas bandeja x 500 gm",
     "categoria": "Frutas Y Verduras",
-    "precio_antes": 1690.0,
-    "precio_hoy": 1990.0,
-    "diff_abs": 300.0,
-    "diff_pct": 17.75
+    "precio_antes": 9990.0,
+    "precio_hoy": 11990.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 20.02
   },
   {
-    "ean": "7798338291544",
-    "nombre": "yogur las 3 ninas y yo x 500 gm bebible sabor vainilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2690.0,
-    "precio_hoy": 3090.0,
-    "diff_abs": 400.0,
-    "diff_pct": 14.87
-  },
-  {
-    "ean": "7798338291551",
-    "nombre": "yogur las 3 ninas y yo x 500 gm sabor frutilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2690.0,
-    "precio_hoy": 3090.0,
-    "diff_abs": 400.0,
-    "diff_pct": 14.87
+    "ean": "2020920000001",
+    "nombre": "lechuga mantecosa x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 5990.0,
+    "precio_hoy": 6990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 16.69
   },
   {
     "ean": "7798338291520",
@@ -108,13 +90,22 @@
     "diff_pct": 14.87
   },
   {
-    "ean": "2022280000004",
-    "nombre": "uvas negras x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 6990.0,
-    "precio_hoy": 7990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 14.31
+    "ean": "7798338291544",
+    "nombre": "yogur las 3 ninas y yo x 500 gm bebible sabor vainilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2690.0,
+    "precio_hoy": 3090.0,
+    "diff_abs": 400.0,
+    "diff_pct": 14.87
+  },
+  {
+    "ean": "7798338291551",
+    "nombre": "yogur las 3 ninas y yo x 500 gm sabor frutilla",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 2690.0,
+    "precio_hoy": 3090.0,
+    "diff_abs": 400.0,
+    "diff_pct": 14.87
   },
   {
     "ean": "2010060000009",
@@ -135,8 +126,8 @@
     "diff_pct": 13.23
   },
   {
-    "ean": "7798338291353",
-    "nombre": "crema las 3 ninas x 190 ml hongos",
+    "ean": "7798338291346",
+    "nombre": "crema las 3 ninas x 190 ml 4 quesos",
     "categoria": "Lacteos Y Frescos",
     "precio_antes": 2528.0,
     "precio_hoy": 2853.0,
@@ -144,8 +135,8 @@
     "diff_pct": 12.86
   },
   {
-    "ean": "7798338291346",
-    "nombre": "crema las 3 ninas x 190 ml 4 quesos",
+    "ean": "7798338291353",
+    "nombre": "crema las 3 ninas x 190 ml hongos",
     "categoria": "Lacteos Y Frescos",
     "precio_antes": 2528.0,
     "precio_hoy": 2853.0,
@@ -178,5 +169,14 @@
     "precio_hoy": 5341.0,
     "diff_abs": 490.0,
     "diff_pct": 10.1
+  },
+  {
+    "ean": "7798338291063",
+    "nombre": "crema las 3 ninas x 500 ml uht cocinar",
+    "categoria": "Lacteos Y Frescos",
+    "precio_antes": 4608.0,
+    "precio_hoy": 5060.0,
+    "diff_abs": 452.0,
+    "diff_pct": 9.81
   }
 ]

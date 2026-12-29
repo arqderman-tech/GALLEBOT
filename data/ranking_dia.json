@@ -1,7 +1,7 @@
 [
   {
-    "ean": "2020000000006",
-    "nombre": "arandanos en bandeja",
+    "ean": "2021020000007",
+    "nombre": "hinojo x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
@@ -9,174 +9,174 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "2019990000004",
-    "nombre": "apio x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3990.0,
-    "precio_hoy": 4990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 25.06
+    "ean": "7792900990613",
+    "nombre": "oregano dos anclas x25gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1258.0,
+    "precio_hoy": 1359.0,
+    "diff_abs": 101.0,
+    "diff_pct": 8.03
   },
   {
-    "ean": "2020910000004",
-    "nombre": "lechuga de hoja x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 20.04
+    "ean": "7792900990552",
+    "nombre": "provenzal dos anclas x 50 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 2400.0,
+    "precio_hoy": 2592.0,
+    "diff_abs": 192.0,
+    "diff_pct": 8.0
   },
   {
-    "ean": "2022450000001",
-    "nombre": "frutillas bandeja x 500 gm",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 9990.0,
-    "precio_hoy": 11990.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 20.02
+    "ean": "7792900911083",
+    "nombre": "oregano dos anclas x 50 gm",
+    "categoria": "Almacen",
+    "precio_antes": 2564.0,
+    "precio_hoy": 2769.0,
+    "diff_abs": 205.0,
+    "diff_pct": 8.0
   },
   {
-    "ean": "2021840000003",
-    "nombre": "pimiento verde x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 7990.0,
-    "precio_hoy": 8990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 12.52
+    "ean": "7792900009230",
+    "nombre": "provenzal dos anclas x 25 gm",
+    "categoria": "Almacen",
+    "precio_antes": 1489.0,
+    "precio_hoy": 1608.0,
+    "diff_abs": 119.0,
+    "diff_pct": 7.99
   },
   {
-    "ean": "2020180000001",
-    "nombre": "calabacita x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 2490.0,
-    "precio_hoy": 2790.0,
-    "diff_abs": 300.0,
-    "diff_pct": 12.05
-  },
-  {
-    "ean": "2021820000009",
-    "nombre": "pimiento rojo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 8990.0,
-    "precio_hoy": 9990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 11.12
-  },
-  {
-    "ean": "2021530000009",
-    "nombre": "pelon amarillo x kilo",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 11990.0,
-    "precio_hoy": 12990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 8.34
-  },
-  {
-    "ean": "2020960000009",
-    "nombre": "lechuga repollada x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 3790.0,
-    "precio_hoy": 3990.0,
-    "diff_abs": 200.0,
-    "diff_pct": 5.28
-  },
-  {
-    "ean": "7790079023354",
-    "nombre": "medallon de carne paladini + rapidas x 138 gr.",
-    "categoria": "Congelados",
-    "precio_antes": 2307.0,
-    "precio_hoy": 2423.0,
-    "diff_abs": 116.0,
-    "diff_pct": 5.03
-  },
-  {
-    "ean": "7790079019913",
-    "nombre": "mortadela con queso paladini x 300 gr.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 5442.0,
-    "precio_hoy": 5715.0,
-    "diff_abs": 273.0,
-    "diff_pct": 5.02
-  },
-  {
-    "ean": "7790079024160",
-    "nombre": "chorizos de cerdo paladini tipo bombon env x 360g",
+    "ean": "2024540000007",
+    "nombre": "cuarto trasero de pollo x kg.",
     "categoria": "Carniceria",
-    "precio_antes": 8313.0,
-    "precio_hoy": 8730.0,
-    "diff_abs": 417.0,
-    "diff_pct": 5.02
+    "precio_antes": 4445.0,
+    "precio_hoy": 4775.0,
+    "diff_abs": 330.0,
+    "diff_pct": 7.42
   },
   {
-    "ean": "7790079020780",
-    "nombre": "hamburguesas paladini x 2 unid. + grandes",
-    "categoria": "Congelados",
-    "precio_antes": 4778.0,
-    "precio_hoy": 5018.0,
-    "diff_abs": 240.0,
-    "diff_pct": 5.02
+    "ean": "7791200200828",
+    "nombre": "vodka skyy x 700 ml",
+    "categoria": "Bebidas",
+    "precio_antes": 10023.0,
+    "precio_hoy": 10719.0,
+    "diff_abs": 696.0,
+    "diff_pct": 6.94
   },
   {
-    "ean": "7790079019326",
-    "nombre": "salame tipo fuet labratto x 150 gr.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 8614.0,
-    "precio_hoy": 9046.0,
-    "diff_abs": 432.0,
-    "diff_pct": 5.02
+    "ean": "2030650000004",
+    "nombre": "medio pollo x kilo",
+    "categoria": "Carniceria",
+    "precio_antes": 5614.0,
+    "precio_hoy": 5977.0,
+    "diff_abs": 363.0,
+    "diff_pct": 6.47
   },
   {
-    "ean": "7790079022968",
-    "nombre": "hamburguesas de cerdo paladini x 2 unid. queso azul",
-    "categoria": "Congelados",
-    "precio_antes": 2869.0,
-    "precio_hoy": 3013.0,
-    "diff_abs": 144.0,
-    "diff_pct": 5.02
+    "ean": "2024570000008",
+    "nombre": "pollo x kilo",
+    "categoria": "Carniceria",
+    "precio_antes": 5104.0,
+    "precio_hoy": 5433.0,
+    "diff_abs": 329.0,
+    "diff_pct": 6.45
   },
   {
-    "ean": "7790079021015",
-    "nombre": "medallones de carne fela max x 2 unid.",
-    "categoria": "Congelados",
-    "precio_antes": 3444.0,
-    "precio_hoy": 3617.0,
-    "diff_abs": 173.0,
-    "diff_pct": 5.02
+    "ean": "7791670027123",
+    "nombre": "vino tinto federico de alvear red blend x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 4439.0,
+    "precio_hoy": 4723.0,
+    "diff_abs": 284.0,
+    "diff_pct": 6.4
   },
   {
-    "ean": "7790079021251",
-    "nombre": "hamburguesas de cerdo paladini x 2 unid. bacon y cheddar",
-    "categoria": "Congelados",
-    "precio_antes": 2869.0,
-    "precio_hoy": 3013.0,
-    "diff_abs": 144.0,
-    "diff_pct": 5.02
+    "ean": "7791670027109",
+    "nombre": "vino federico de alvear",
+    "categoria": "Bebidas",
+    "precio_antes": 4439.0,
+    "precio_hoy": 4723.0,
+    "diff_abs": 284.0,
+    "diff_pct": 6.4
   },
   {
-    "ean": "7790079022616",
-    "nombre": "paleta de cerdo paladini fetas + finas x 200 gr.",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 6639.0,
-    "precio_hoy": 6972.0,
-    "diff_abs": 333.0,
-    "diff_pct": 5.02
+    "ean": "7791670027086",
+    "nombre": "vino federico de alvear blanco dulce x 750 ml.",
+    "categoria": "Bebidas",
+    "precio_antes": 4439.0,
+    "precio_hoy": 4723.0,
+    "diff_abs": 284.0,
+    "diff_pct": 6.4
   },
   {
-    "ean": "7790079022944",
-    "nombre": "hamburguesas de cerdo paladini x 2 unid. picante",
-    "categoria": "Congelados",
-    "precio_antes": 2869.0,
-    "precio_hoy": 3013.0,
-    "diff_abs": 144.0,
-    "diff_pct": 5.02
+    "ean": "7791670027147",
+    "nombre": "vino federico de alvear x 750 ml blanco dulce",
+    "categoria": "Bebidas",
+    "precio_antes": 4439.0,
+    "precio_hoy": 4723.0,
+    "diff_abs": 284.0,
+    "diff_pct": 6.4
   },
   {
-    "ean": "7790079020803",
-    "nombre": "hamburguesas de cerdo paladini x 2 unid. original",
-    "categoria": "Congelados",
-    "precio_antes": 2869.0,
-    "precio_hoy": 3013.0,
-    "diff_abs": 144.0,
-    "diff_pct": 5.02
+    "ean": "7792900000060",
+    "nombre": "coco rallado dos anclas x40gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1687.0,
+    "precio_hoy": 1789.0,
+    "diff_abs": 102.0,
+    "diff_pct": 6.05
+  },
+  {
+    "ean": "7792900910376",
+    "nombre": "albahaca dos anclas x 35 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1986.0,
+    "precio_hoy": 2106.0,
+    "diff_abs": 120.0,
+    "diff_pct": 6.04
+  },
+  {
+    "ean": "7792900910635",
+    "nombre": "chimichurri dos anclas x 20 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1192.0,
+    "precio_hoy": 1264.0,
+    "diff_abs": 72.0,
+    "diff_pct": 6.04
+  },
+  {
+    "ean": "7792900009162",
+    "nombre": "pimienta negra molida dos anclas x 25 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1903.0,
+    "precio_hoy": 2018.0,
+    "diff_abs": 115.0,
+    "diff_pct": 6.04
+  },
+  {
+    "ean": "7792900092829",
+    "nombre": "mezcla de especias dos anclas x 25 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1027.0,
+    "precio_hoy": 1089.0,
+    "diff_abs": 62.0,
+    "diff_pct": 6.04
+  },
+  {
+    "ean": "7792900990620",
+    "nombre": "azucar impalpable dos anclas x 300 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 2438.0,
+    "precio_hoy": 2585.0,
+    "diff_abs": 147.0,
+    "diff_pct": 6.03
+  },
+  {
+    "ean": "7792900092683",
+    "nombre": "sal parrillera dos anclas x 500 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1410.0,
+    "precio_hoy": 1495.0,
+    "diff_abs": 85.0,
+    "diff_pct": 6.03
   }
 ]
