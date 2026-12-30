@@ -1,24 +1,24 @@
 {
-  "fecha": "20261229",
-  "total_productos": 7084,
-  "variacion_dia": 0.04,
-  "variacion_7d": 0.15,
+  "fecha": "20261230",
+  "total_productos": 7097,
+  "variacion_dia": 0.01,
+  "variacion_7d": 0.14,
   "variacion_mes": 1.74,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Bebidas",
-      "variacion_pct_promedio": -0.02,
-      "productos_subieron": 10,
-      "productos_bajaron": 9,
-      "total_productos": 1605
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 1606
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": -0.03,
-      "productos_subieron": 7,
-      "productos_bajaron": 7,
-      "total_productos": 1226
+      "variacion_pct_promedio": 0.03,
+      "productos_subieron": 2,
+      "productos_bajaron": 1,
+      "total_productos": 1227
     },
     {
       "categoria": "Congelados",
@@ -36,112 +36,112 @@
     },
     {
       "categoria": "Cuidado Personal",
-      "variacion_pct_promedio": -0.19,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 9,
-      "total_productos": 976
+      "productos_bajaron": 0,
+      "total_productos": 979
     },
     {
       "categoria": "Almacen",
-      "variacion_pct_promedio": 0.27,
-      "productos_subieron": 98,
-      "productos_bajaron": 2,
-      "total_productos": 2078
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "total_productos": 2074
     }
   ],
   "ranking_baja_dia": [
     {
-      "ean": "7790480089949",
-      "nombre": "yerba la tranquera seleccion especial x 1 kilo suave",
-      "categoria": "Perfumeria",
-      "precio_antes": 5692.0,
-      "precio_hoy": 3946.0,
-      "diff_abs": -1746.0,
-      "diff_pct": -30.67
-    },
-    {
-      "ean": "7790480090006",
-      "nombre": "mate cocido la tranquera x 25 saqutos sin ensobrar",
-      "categoria": "Perfumeria",
-      "precio_antes": 1597.0,
-      "precio_hoy": 1109.0,
-      "diff_abs": -488.0,
-      "diff_pct": -30.56
-    },
-    {
-      "ean": "7790480090020",
-      "nombre": "mate coc.l.tranquera x100saq.",
-      "categoria": "Perfumeria",
-      "precio_antes": 5883.0,
-      "precio_hoy": 4097.0,
-      "diff_abs": -1786.0,
-      "diff_pct": -30.36
-    },
-    {
-      "ean": "7790480089932",
-      "nombre": "yerba la tranquera seleccion especial suave x 500 gr",
-      "categoria": "Perfumeria",
-      "precio_antes": 2920.0,
-      "precio_hoy": 2052.0,
-      "diff_abs": -868.0,
-      "diff_pct": -29.73
-    },
-    {
-      "ean": "7790480090013",
-      "nombre": "mate cocido la tranquera x 50 saquitos sin ensobrar",
-      "categoria": "Perfumeria",
-      "precio_antes": 3033.0,
-      "precio_hoy": 2134.0,
-      "diff_abs": -899.0,
-      "diff_pct": -29.64
-    },
-    {
-      "ean": "2025590000009",
-      "nombre": "puchero caracu ternera x kg.",
-      "categoria": "Carniceria",
-      "precio_antes": 3900.0,
-      "precio_hoy": 2900.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -25.64
-    },
-    {
-      "ean": "2025600000005",
-      "nombre": "puchero de aguja ternera x kg.",
-      "categoria": "Carniceria",
-      "precio_antes": 3900.0,
-      "precio_hoy": 2900.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -25.64
-    },
-    {
-      "ean": "7791670027505",
-      "nombre": "vino vinas de alvear clasico x 1125 ml blanco",
-      "categoria": "Bebidas",
-      "precio_antes": 4339.0,
-      "precio_hoy": 3521.0,
-      "diff_abs": -818.0,
-      "diff_pct": -18.85
-    },
-    {
-      "ean": "7791670027482",
-      "nombre": "vino vinas de alvear clasico x 1125 ml tinto",
-      "categoria": "Bebidas",
-      "precio_antes": 4339.0,
-      "precio_hoy": 3521.0,
-      "diff_abs": -818.0,
-      "diff_pct": -18.85
-    },
-    {
-      "ean": "2021270000000",
-      "nombre": "manzana verde x kg.",
+      "ean": "2022180000005",
+      "nombre": "tomate larga vida en rama x kg.",
       "categoria": "Frutas Y Verduras",
-      "precio_antes": 5990.0,
-      "precio_hoy": 4990.0,
-      "diff_abs": -1000.0,
-      "diff_pct": -16.69
+      "precio_antes": 9990.0,
+      "precio_hoy": 7990.0,
+      "diff_abs": -2000.0,
+      "diff_pct": -20.02
+    },
+    {
+      "ean": "7790070621870",
+      "nombre": "ravioles la saltena x 450 gr. jamon y mozzarella",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 4718.0,
+      "precio_hoy": 4718.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7790742102805",
+      "nombre": "ricotta entera garcia x 500 gr.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 5328.0,
+      "precio_hoy": 5328.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "2011230000003",
+      "nombre": "ricota magra el destino x kg.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 9672.0,
+      "precio_hoy": 9672.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "2011220000006",
+      "nombre": "ricota entera prinlac x kg.",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 9846.0,
+      "precio_hoy": 9846.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7790070626134",
+      "nombre": "ravioles rina x 300 gr parmesano mozarella y provolone",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 5115.0,
+      "precio_hoy": 5115.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7790070626103",
+      "nombre": "ravioles rina x 300 gr espinaca y queso",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 5115.0,
+      "precio_hoy": 5115.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7790070626110",
+      "nombre": "ravioles rina x 300 gr carne a las finas hierbas",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 5115.0,
+      "precio_hoy": 5115.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7790079025303",
+      "nombre": "ravioles paladini x 500 gr. jamon y mozarella",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 4843.0,
+      "precio_hoy": 4843.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "ean": "7790079021398",
+      "nombre": "ravioles paladini x 500 gr. carne y verdura",
+      "categoria": "Lacteos Y Frescos",
+      "precio_antes": 4843.0,
+      "precio_hoy": 4843.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     }
   ],
-  "productos_subieron_dia": 115,
-  "productos_bajaron_dia": 27,
-  "productos_sin_cambio_dia": 6927
+  "productos_subieron_dia": 2,
+  "productos_bajaron_dia": 1,
+  "productos_sin_cambio_dia": 7067
 }

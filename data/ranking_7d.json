@@ -9,8 +9,17 @@
     "diff_pct": 150.75
   },
   {
-    "ean": "2021020000007",
-    "nombre": "hinojo x kg.",
+    "ean": "2020720000003",
+    "nombre": "espinaca en bolsa",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 990.0,
+    "precio_hoy": 1490.0,
+    "diff_abs": 500.0,
+    "diff_pct": 50.51
+  },
+  {
+    "ean": "2020000000006",
+    "nombre": "arandanos en bandeja",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
@@ -18,8 +27,8 @@
     "diff_pct": 33.44
   },
   {
-    "ean": "2020000000006",
-    "nombre": "arandanos en bandeja",
+    "ean": "2021020000007",
+    "nombre": "hinojo x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
@@ -34,15 +43,6 @@
     "precio_hoy": 4990.0,
     "diff_abs": 1000.0,
     "diff_pct": 25.06
-  },
-  {
-    "ean": "2020300000003",
-    "nombre": "cebolla de verdeo x kg.",
-    "categoria": "Frutas Y Verduras",
-    "precio_antes": 4990.0,
-    "precio_hoy": 5990.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 20.04
   },
   {
     "ean": "2020910000004",
@@ -72,78 +72,6 @@
     "diff_pct": 16.69
   },
   {
-    "ean": "7798338291520",
-    "nombre": "yogur las 3 ninas y yo x 190 gm frutilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 1345.0,
-    "precio_hoy": 1545.0,
-    "diff_abs": 200.0,
-    "diff_pct": 14.87
-  },
-  {
-    "ean": "7798338291537",
-    "nombre": "yogur las 3 ninas y yo x 190 gm vainilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 1345.0,
-    "precio_hoy": 1545.0,
-    "diff_abs": 200.0,
-    "diff_pct": 14.87
-  },
-  {
-    "ean": "7798338291544",
-    "nombre": "yogur las 3 ninas y yo x 500 gm bebible sabor vainilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2690.0,
-    "precio_hoy": 3090.0,
-    "diff_abs": 400.0,
-    "diff_pct": 14.87
-  },
-  {
-    "ean": "7798338291551",
-    "nombre": "yogur las 3 ninas y yo x 500 gm sabor frutilla",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2690.0,
-    "precio_hoy": 3090.0,
-    "diff_abs": 400.0,
-    "diff_pct": 14.87
-  },
-  {
-    "ean": "2010060000009",
-    "nombre": "queso pategras las 3 ninas x kilo",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 19098.0,
-    "precio_hoy": 21626.0,
-    "diff_abs": 2528.0,
-    "diff_pct": 13.24
-  },
-  {
-    "ean": "2010050000002",
-    "nombre": "queso danbo las 3 ninas x kilo",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 15914.0,
-    "precio_hoy": 18020.0,
-    "diff_abs": 2106.0,
-    "diff_pct": 13.23
-  },
-  {
-    "ean": "7798338291346",
-    "nombre": "crema las 3 ninas x 190 ml 4 quesos",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2528.0,
-    "precio_hoy": 2853.0,
-    "diff_abs": 325.0,
-    "diff_pct": 12.86
-  },
-  {
-    "ean": "7798338291353",
-    "nombre": "crema las 3 ninas x 190 ml hongos",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 2528.0,
-    "precio_hoy": 2853.0,
-    "diff_abs": 325.0,
-    "diff_pct": 12.86
-  },
-  {
     "ean": "2021840000003",
     "nombre": "pimiento verde x kg.",
     "categoria": "Frutas Y Verduras",
@@ -151,6 +79,15 @@
     "precio_hoy": 8990.0,
     "diff_abs": 1000.0,
     "diff_pct": 12.52
+  },
+  {
+    "ean": "2020180000001",
+    "nombre": "calabacita x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2490.0,
+    "precio_hoy": 2790.0,
+    "diff_abs": 300.0,
+    "diff_pct": 12.05
   },
   {
     "ean": "2021820000009",
@@ -162,21 +99,84 @@
     "diff_pct": 11.12
   },
   {
-    "ean": "7798338291094",
-    "nombre": "crema las 3 ninas x 500 ml uht para batir",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4851.0,
-    "precio_hoy": 5341.0,
-    "diff_abs": 490.0,
-    "diff_pct": 10.1
+    "ean": "2021530000009",
+    "nombre": "pelon amarillo x kilo",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 11990.0,
+    "precio_hoy": 12990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 8.34
   },
   {
-    "ean": "7798338291063",
-    "nombre": "crema las 3 ninas x 500 ml uht cocinar",
-    "categoria": "Lacteos Y Frescos",
-    "precio_antes": 4608.0,
-    "precio_hoy": 5060.0,
-    "diff_abs": 452.0,
-    "diff_pct": 9.81
+    "ean": "7792900990613",
+    "nombre": "oregano dos anclas x25gr.",
+    "categoria": "Almacen",
+    "precio_antes": 1258.0,
+    "precio_hoy": 1359.0,
+    "diff_abs": 101.0,
+    "diff_pct": 8.03
+  },
+  {
+    "ean": "7792900911083",
+    "nombre": "oregano dos anclas x 50 gm",
+    "categoria": "Almacen",
+    "precio_antes": 2564.0,
+    "precio_hoy": 2769.0,
+    "diff_abs": 205.0,
+    "diff_pct": 8.0
+  },
+  {
+    "ean": "7792900990552",
+    "nombre": "provenzal dos anclas x 50 gr.",
+    "categoria": "Almacen",
+    "precio_antes": 2400.0,
+    "precio_hoy": 2592.0,
+    "diff_abs": 192.0,
+    "diff_pct": 8.0
+  },
+  {
+    "ean": "7792900009230",
+    "nombre": "provenzal dos anclas x 25 gm",
+    "categoria": "Almacen",
+    "precio_antes": 1489.0,
+    "precio_hoy": 1608.0,
+    "diff_abs": 119.0,
+    "diff_pct": 7.99
+  },
+  {
+    "ean": "2024540000007",
+    "nombre": "cuarto trasero de pollo x kg.",
+    "categoria": "Carniceria",
+    "precio_antes": 4445.0,
+    "precio_hoy": 4775.0,
+    "diff_abs": 330.0,
+    "diff_pct": 7.42
+  },
+  {
+    "ean": "7791200200828",
+    "nombre": "vodka skyy x 700 ml",
+    "categoria": "Bebidas",
+    "precio_antes": 10023.0,
+    "precio_hoy": 10719.0,
+    "diff_abs": 696.0,
+    "diff_pct": 6.94
+  },
+  {
+    "ean": "2030650000004",
+    "nombre": "medio pollo x kilo",
+    "categoria": "Carniceria",
+    "precio_antes": 5614.0,
+    "precio_hoy": 5977.0,
+    "diff_abs": 363.0,
+    "diff_pct": 6.47
+  },
+  {
+    "ean": "2024570000008",
+    "nombre": "pollo x kilo",
+    "categoria": "Carniceria",
+    "precio_antes": 5104.0,
+    "precio_hoy": 5433.0,
+    "diff_abs": 329.0,
+    "diff_pct": 6.45
   }
 ]
