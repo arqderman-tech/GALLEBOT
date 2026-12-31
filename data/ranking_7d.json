@@ -117,21 +117,21 @@
     "diff_pct": 8.03
   },
   {
-    "ean": "7792900911083",
-    "nombre": "oregano dos anclas x 50 gm",
-    "categoria": "Almacen",
-    "precio_antes": 2564.0,
-    "precio_hoy": 2769.0,
-    "diff_abs": 205.0,
-    "diff_pct": 8.0
-  },
-  {
     "ean": "7792900990552",
     "nombre": "provenzal dos anclas x 50 gr.",
     "categoria": "Almacen",
     "precio_antes": 2400.0,
     "precio_hoy": 2592.0,
     "diff_abs": 192.0,
+    "diff_pct": 8.0
+  },
+  {
+    "ean": "7792900911083",
+    "nombre": "oregano dos anclas x 50 gm",
+    "categoria": "Almacen",
+    "precio_antes": 2564.0,
+    "precio_hoy": 2769.0,
+    "diff_abs": 205.0,
     "diff_pct": 8.0
   },
   {
