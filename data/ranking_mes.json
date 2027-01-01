@@ -18,8 +18,8 @@
     "diff_pct": 80.16
   },
   {
-    "ean": "2021320000004",
-    "nombre": "melon rocio de miel x kg.",
+    "ean": "2020980000003",
+    "nombre": "limones x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 3990.0,
     "precio_hoy": 6990.0,
@@ -27,8 +27,8 @@
     "diff_pct": 75.19
   },
   {
-    "ean": "2020980000003",
-    "nombre": "limones x kg.",
+    "ean": "2021320000004",
+    "nombre": "melon rocio de miel x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 3990.0,
     "precio_hoy": 6990.0,
@@ -90,15 +90,6 @@
     "diff_pct": 56.31
   },
   {
-    "ean": "7790895651649",
-    "nombre": "powerade x 500 ml mountain blast zero",
-    "categoria": "Bebidas",
-    "precio_antes": 1915.0,
-    "precio_hoy": 2930.0,
-    "diff_abs": 1015.0,
-    "diff_pct": 53.0
-  },
-  {
     "ean": "2020910000004",
     "nombre": "lechuga de hoja x kg.",
     "categoria": "Frutas Y Verduras",
@@ -108,13 +99,13 @@
     "diff_pct": 50.13
   },
   {
-    "ean": "7795184132434",
-    "nombre": "choclo noel x300gr.grano",
-    "categoria": "Almacen",
-    "precio_antes": 1679.0,
-    "precio_hoy": 2512.0,
-    "diff_abs": 833.0,
-    "diff_pct": 49.61
+    "ean": "7790895651649",
+    "nombre": "powerade x 500 ml mountain blast zero",
+    "categoria": "Bebidas",
+    "precio_antes": 1961.0,
+    "precio_hoy": 2930.0,
+    "diff_abs": 969.0,
+    "diff_pct": 49.41
   },
   {
     "ean": "7797581000132",
@@ -173,6 +164,15 @@
   {
     "ean": "2021780000002",
     "nombre": "perejil x kg.",
+    "categoria": "Frutas Y Verduras",
+    "precio_antes": 2990.0,
+    "precio_hoy": 3990.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 33.44
+  },
+  {
+    "ean": "2020120000009",
+    "nombre": "berengena negra x kg.",
     "categoria": "Frutas Y Verduras",
     "precio_antes": 2990.0,
     "precio_hoy": 3990.0,
